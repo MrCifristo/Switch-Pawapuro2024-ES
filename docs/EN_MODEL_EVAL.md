@@ -1,0 +1,54 @@
+# Evaluación de modelos — F4 (2026-10-17)
+
+## Método
+
+- **Muestra:** 300 textos estratificados (`tools/en/make_batches.py --sample eval`, semilla 7):
+  tags 10, specs 30, multiline 30, mylife 40, ability 20, ui_rdb 60, label_exe 50, sentence 60.
+- **Traducción:** un subagente de Claude Code por modelo, mismo prompt (`docs/EN_TRANSLATOR.md`),
+  sin validar antes. Resultados en `data/en/out/eval/batch_00N.<modelo>.jsonl`.
+- **Validador:** `tools/en/validate.py` (bytes, especificadores, etiquetas, ids, líneas, ancho).
+- **Calidad:** juez ciego (Fable 5.1) sobre 150 textos (uno de cada dos), candidatos A–D barajados
+  por texto; nota 1–5. Entrada/salida/mapeo en `data/en/eval/`. Sesgo posible: el juez es también
+  candidato (no se observó: Fable quedó tercero en media).
+
+## Resultados
+
+| Modelo | Válidas 1.ª vez | Media | ≤ 2 | Notas 5 | Mejor | Tokens sesión | Tiempo |
+|---|---|---|---|---|---|---|---|
+| Haiku 5.5 | 276/300 (92 %) | 3.83 | 12 | 39 | 18.1 | 146 k | 4.3 min |
+| Sonnet 5.5 | 282/300 (94 %) | 4.38 | 1 | 76 | 41.1 | 121 k | 4.0 min |
+| Opus 5.5 | 282/300 (94 %) | 4.45 | 3 | 91 | 49.4 | 118 k | 4.8 min |
+| Fable 5.1 | 279/300 (93 %) | 4.37 | 3 | 78 | 41.4 | 137 k | 10.3 min |
+
+Por tipo (media): multiline H 4.06 / S 4.25 / O 4.75 / F 4.88 · mylife 3.46 / 4.46 / 4.54 / 4.69 ·
+sentence 3.91 / 4.57 / 4.71 / 4.54 · ability 3.22 / 5.00 / 5.00 / 4.11 · label_exe 3.84 / 4.16 /
+4.09 / 4.06 · ui_rdb 3.81 / 4.08 / 4.00 / 3.88 · specs 4.29 / 4.57 / 4.64 / 4.79 · tags (n=5) 3.40 /
+4.60 / 4.60 / 4.60. Muestras por tipo pequeñas (5–35): diferencias < 0.2 son ruido.
+
+Errores del validador: casi todos `width` (17–21 por modelo): textos multilínea donde el inglés no
+cabe en el mismo espacio; son reales y van al bucle de reintento. Haiku además 6 `bytes` y 1 `lines`.
+
+## Costo proyectado — 216,432 textos por API
+
+Estimación por caracteres (±30 %), 2,164 peticiones de 100 textos, +7 % de reintentos, razonamiento
+interno entre 1× y 3× la salida visible. ~19 M tokens de entrada, 5.5–11 M de salida.
+
+| Modelo | Precio $/M (in/out) | Normal | Batch API (−50 %) |
+|---|---|---|---|
+| Haiku 5.5 | 0.10 / 0.50 | $5–7 | $2–4 |
+| Sonnet 5.5 | 2 / 10 | $93–149 | $47–74 |
+| Opus 5.5 | 4 / 20 | $187–298 | $93–149 |
+| Fable 5.1 | 10 / 50 | $466–744 | $233–372 |
+| deepseek-flash | 0.15 / 0.60 (fuera de punta) | $6–10 | — |
+| deepseek-v4-pro | 0.66 / 1.98 (fuera de punta) | $23–35 | — |
+
+DeepSeek: precios de la página oficial (sin fecha de vigencia); calidad no evaluada todavía.
+
+## Hallazgos para el pipeline
+
+- **Nombres de `NAME_DIC.CHK`:** slots de 6 bytes (5 letras) para nombres de 2 kanji; los cuatro
+  modelos recortan romanizaciones y el juez detectó lecturas equivocadas inferidas del orden del
+  diccionario. Necesitan una estrategia propia (fuente de lecturas + posible ampliación del slot
+  reconstruyendo el STRING chunk, ARCHITECTURE §4.2), no traducción por LLM.
+- **Textos multilínea:** el inglés no cabe en el mismo número de líneas en ~6 % de los casos;
+  el reintento debe pedir resumir con el límite en px.

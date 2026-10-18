@@ -25,3 +25,4 @@ __pycache__/
 # Derivados grandes de F2 (se regeneran con tools/en/build_units.py)
 data/en/units.jsonl
 data/en/unique.jsonl
+data/en/review/
