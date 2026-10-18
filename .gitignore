@@ -22,3 +22,6 @@ __pycache__/
 *.env
 # Claude Code local
 .claude/settings.local.json
+# Derivados grandes de F2 (se regeneran con tools/en/build_units.py)
+data/en/units.jsonl
+data/en/unique.jsonl

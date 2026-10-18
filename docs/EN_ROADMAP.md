@@ -1,6 +1,6 @@
 # Roadmap — Traducción al inglés de Pawapuro 2024-2025
 > Plan por fases · Proyecto personal de Milton
-> Estado: F0 y F1 cerradas (2026-10-17) · F2 siguiente · Actualizado: octubre 2026
+> Estado: F0, F1 y F2 cerradas (2026-10-17) · F3 siguiente · Actualizado: octubre 2026
 
 ## 1. Contexto
 
@@ -80,6 +80,13 @@ frases armadas por fragmentos (p. ej. `マイライフ` + `のヘルプをみま
 **Cierre:** `units.jsonl` con 100% del japonés recuperado y reporte de conteos
 (totales y únicos por sección).
 
+**Resultado (2026-10-17):** cerrada. `tools/en/recover_ext_jp.py` (japonés de `exe_ext` desde el
+binario, 5,243/5,243; furigana `漢字／よみ` separada; cruce por coreano con escenas 4,581, 52
+variantes de estilo/versión) y `tools/en/build_units.py` (`units.jsonl` 276,236 unidades,
+`unique.jsonl` 216,432 japoneses distintos, 2.37 M caracteres; 1,586 registros basura del RDB
+excluidos). Conteos en `data/en/units_stats.json`.
+Las coordenadas `ent_fpos` de las escenas son de la v1.8.0: no sirven para emparejar.
+
 ### F3 — Glosario y guía de estilo
 
 1. `glossary/abilities.tsv`: habilidades especiales (base: hoja comunitaria del Discord de
@@ -136,4 +143,5 @@ frases armadas por fragmentos (p. ej. `マイライフ` + `のヘルプをみま
 | Tail pool insuficiente para `exe_ext` | Oraciones de My Life omitidas | Traducción concisa de `exe`; medir el pool tras cada bloque; acortar las omitidas |
 | Pool de `exe_pool` no alcanza para el inglés | Strings largos cortados | Medir en F4; acortar los más largos |
 | Diálogos ramificados fragmentados | Frases sin sentido en algunas escenas | Fuera de alcance; anotar escenas afectadas en F5 |
+| **Frases armadas por fragmentos** (medido en F2) | 36,584 frases; sus fragmentos son el 31 % de los únicos del exe (55,744) y muchos se comparten entre frases. Solo ~5k (My Life) tienen frase completa redirigida | Diseñar antes de F4: traducir la frase completa y repartirla entre slots respetando fragmentos compartidos; evaluar ampliar la redirección a frase completa según espacio |
 | La Switch tiene una versión distinta de v1.15.0 | Nada aplica | Verificar antes de F0; bloquear actualizaciones |

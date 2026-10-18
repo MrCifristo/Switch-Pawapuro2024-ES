@@ -1,0 +1,33 @@
+{
+ "units": 276236,
+ "unique": 216432,
+ "excluded": {
+  "rdb": 1586
+ },
+ "by_section": {
+  "exe": {
+   "units": 182818,
+   "unique_jp": 180653,
+   "chars_jp_unique": 2081156
+  },
+  "exe_pool": {
+   "units": 34575,
+   "unique_jp": 34575,
+   "chars_jp_unique": 376048
+  },
+  "exe_ext": {
+   "units": 5243,
+   "unique_jp": 4728,
+   "chars_jp_unique": 111242
+  },
+  "rdb": {
+   "units": 53600,
+   "unique_jp": 33252,
+   "chars_jp_unique": 187466
+  }
+ },
+ "unique_chars_jp": 2372218,
+ "unique_with_maxb": 177249,
+ "unique_multiline": 1580,
+ "unique_with_specs": 1037
+}
