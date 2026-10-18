@@ -11,6 +11,8 @@ Salida:   maestro con ko = jp en todo (identidad) y, para cada clave traducida y
           data/en/merge_report.json — conteos y claves rechazadas.
 Valida:   cada traducción pasa tools/en/validate.check (tras fit_lines); las inválidas NO se
           escriben (queda el japonés) y se listan en el reporte.
+          Las claves con instancias en NAME_DIC.CHK o SEN_*.CHK (nombres de jugadores) no se
+          escriben: esperan su bloque propio (EN_NAMES.md).
 
 Uso:
     PAWA_ROOT=~/pawa/ws .venv/bin/python tools/en/merge.py data/en/out/<bloque>/ [...]
@@ -34,6 +36,8 @@ def results(paths):
                 r = json.loads(l); tr[r['key']] = r['en']
     return tr, files
 
+NAME_FILES = ('NAME_DIC', 'SEN_')   # diccionario de nombres y datos de jugadores
+
 def main():
     args = sys.argv[1:]
     lang = args[args.index('--lang') + 1] if '--lang' in args else 'en'
@@ -45,8 +49,18 @@ def main():
     tr, files = results(paths)
     uniq = V.load_unique()
 
+    # nombres de jugadores: una clave con alguna instancia en NAME_DIC o en los datos de jugadores
+    # (SEN_*) queda en japonés en todas sus instancias hasta su bloque propio (EN_NAMES.md). En F4-EXE1
+    # los nombres romanizados por claves compartidas con el exe corrompieron el marcador del partido
+    names = set()
+    for l in open(os.path.join(REPO, 'data', 'en', 'units.jsonl'), encoding='utf-8'):
+        u = json.loads(l)
+        if u['section'] == 'rdb' and (u['ctx'].get('file') or '').startswith(NAME_FILES): names.add(u['key'])
+
     good, bad = {}, {}
+    n_names = 0
     for k, en in tr.items():
+        if k in names: n_names += 1; continue
         u = uniq.get(k)
         if not u: bad[k] = [{'code': 'unknown', 'msg': 'clave inexistente'}]; continue
         en = V.fit_lines(u, en)
@@ -83,12 +97,14 @@ def main():
     m['meta']['note'] = f'EN generado por tools/en/merge.py desde {len(files)} archivo(s) de resultados'
     save_master(m, out)
     rep = {'files': files, 'translations': len(tr), 'valid': len(good), 'rejected': len(bad),
+           'deferred_names': n_names,
            'written_instances': dict(written), 'exe_ext_left_japanese': n_ext_jp,
            'rejected_codes': dict(Counter(e['code'] for v in bad.values() for e in v)),
            'rejected_keys': {k: v for k, v in list(bad.items())[:500]}}
     json.dump(rep, open(os.path.join(REPO, 'data', 'en', 'merge_report.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, indent=1)
-    print(f"traducciones {len(tr):,} · válidas {len(good):,} · rechazadas {len(bad):,} {rep['rejected_codes']}")
+    print(f"traducciones {len(tr):,} · válidas {len(good):,} · rechazadas {len(bad):,} {rep['rejected_codes']}"
+          f" · nombres diferidos {n_names:,}")
     print(f"instancias escritas {dict(written)} · exe_ext sin traducir (japonés) {n_ext_jp:,}  → {out}")
 
 if __name__ == '__main__':

@@ -5,12 +5,13 @@
   "data/en/out/dlg1/dlg1.keyed.jsonl"
  ],
  "translations": 126247,
- "valid": 126247,
+ "valid": 125033,
  "rejected": 0,
+ "deferred_names": 1214,
  "written_instances": {
-  "exe": 125296,
-  "exe_pool": 23074,
-  "rdb": 8800
+  "exe": 124001,
+  "exe_pool": 23072,
+  "rdb": 3723
  },
  "exe_ext_left_japanese": 5243,
  "rejected_codes": {},
