@@ -16,3 +16,9 @@ RES10.RDB
 # 파이썬
 __pycache__/
 *.pyc
+# Entorno local
+.venv/
+.env
+*.env
+# Claude Code local
+.claude/settings.local.json

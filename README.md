@@ -1,98 +1,87 @@
-# 실황 파워풀 프로야구 2024-2025 (Switch) 한국어 팬 번역
+# Jikkyou Powerful Pro Baseball 2024-2025 (Switch) — Fan translation EN / ES
 
-# 이제 더 이상 업데이트 하지 않습니다.
+Traducción de fans de 『実況パワフルプロ野球2024-2025』 para Nintendo Switch
+(title ID `0100d1c01c194000`, actualización **v1.15.0**). Primero al **inglés**; cuando el
+build en inglés funcione, se migra al **español**.
 
-Nintendo Switch 『実況パワフルプロ野球2024-2025』(타이틀 ID `0100d1c01c194000`)의 한국어 팬 번역
-프로젝트입니다. **게임 파일은 이 저장소에 포함되어 있지 않습니다.** 본인이 소유·덤프한 원본에
-xdelta 패치를 적용하는 방식이며, 이 저장소에는 **패치를 처음부터 다시 만들 수 있는 모든 것**
-(번역 데이터·폰트·도구·문서)이 들어 있습니다.
+> **Estado:** F0 cerrada — el build coreano de upstream se reproduce byte a byte y corre en
+> emulador. Siguiente: F1 (build identidad + inventario de fuente). Plan completo en
+> [docs/EN_ROADMAP.md](docs/EN_ROADMAP.md).
 
-## ⚠️ 주의사항
+**Este repositorio no contiene archivos del juego.** Cada quien necesita su propio dump.
 
-> **주의사항 : 이 게임의 대사는 일본어 단어를 조합하여 문장을 생성하는 부분이 있어 완벽한 한국어 문장으로 번역되지 못하는 한계가 있습니다. 이에 번역 품질에 대해서는 감안하고 플레이 하셔야 합니다.**
+## Origen
 
-- 기준 버전: 게임 업데이트 **v1.15.0**
-- 최신 릴리즈: [**v2.0**](../../releases/latest) — v1.15.0 대응, 2026 로스터 신규 선수·소개문 번역
-- ⚠ **구 게임 버전 v1.8.0 지원은 종료되었습니다.** 게임을 v1.15.0으로 업데이트한 뒤 사용하세요.
-  (v1.8.0 용 마지막 릴리즈는 [v1.4](../../releases/tag/v1.4) 이며 더 이상 갱신되지 않습니다.)
+Este proyecto es un fork del parche coreano de la comunidad,
+[snake7594/Switch-Pawapuro2024-KR](https://github.com/snake7594/Switch-Pawapuro2024-KR).
+Todo el trabajo de ingeniería inversa es suyo: formato del ejecutable NSO, archivos RDB/RDI
+cifrados, reconstrucción de fuentes y la técnica para mostrar diálogos fragmentados como
+oraciones completas. Aquí no se rehace nada de eso; se cambia el idioma destino y se agrega
+un pipeline de traducción con validación automática.
 
-## 무엇이 번역되어 있나
+El README original (en coreano) está en [docs/README_KR.md](docs/README_KR.md).
 
-| 영역 | 내용 |
-|---|---|
-| 실행파일 `main` | 메뉴·옵션·도움말·업적·능력/특수능력, 이벤트 대사 등 **182,818** 문자열 |
-| 실행파일 — 잘림 복구 | 제자리 예산을 넘는 문장 **34,575건**을 죽은 영역에 전체 문장으로 기록해 온전히 표시 |
-| 마이라이프 이벤트 대사 | 조각 조합이 아닌 **완성 문장 5,243개**로 표시 (아래 *조각 조합 문제* 참고) |
-| `RES00/RES10.RDB` | NPB 실존 선수명, 팀·구장명, 선수 소개문, UI 라벨 등 **55,186** 문자열 |
-| 폰트 | 한글 글리프로 재구축한 폰트 2종 (`COMMON_2D`, `COMMON_2D_2ND`) |
+## Requisitos
 
-### 조각 조합 문제란
+- Linux (probado en Fedora) con Python ≥ 3.10 y `numpy`
+- Dump propio de la v1.15.0: `main` (ExeFS de la actualización) y `RES00.RDB`, `RES00.RDI`,
+  `RES10.RDB` (RomFS `cdvdroot/`, con la actualización aplicada)
+- ≥ 25 GB libres
+- Emulador con carpeta de mods (probado en Eden) o Switch con Atmosphère
 
-이 게임의 이벤트 대사는 **단어 조각을 순서대로 이어붙여** 문장을 만듭니다. 일본어는 이 방식이
-자연스럽지만 한국어는 앞 단어에 따라 조사(은/는·이/가)가 바뀌어 `오늘은은 기다림에 기다림던
-입단회견` 같은 결과가 나옵니다. 이 프로젝트는 실행파일의 재배치 테이블(포인터)을 조작해
-**첫 조각 자리에 완성된 한 문장을 표시**하고 나머지 조각을 빈 문자열로 만드는 방식으로 해결했습니다.
-자세한 원리는 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+## Reproducir el build
 
-## 어떤 걸 하고 싶으신가요
+```bash
+python3 -m venv .venv && .venv/bin/pip install numpy
 
-| 목적 | 문서 |
-|---|---|
-| **게임에 패치만 적용**하고 싶다 | → [**docs/PATCH.md**](docs/PATCH.md) |
-| 번역 문구를 **직접 고치고 다시 빌드**하고 싶다 | → [docs/BUILD.md](docs/BUILD.md) · [docs/TRANSLATING.md](docs/TRANSLATING.md) |
-| 게임 파일 구조와 패치 **원리**가 궁금하다 | → [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
-| 과거에 **뭘 시도했고 왜 실패**했는지 알고 싶다 | → [docs/HISTORY.md](docs/HISTORY.md) |
-| 게임이 또 업데이트되면 **어떻게 이식**하나 | → [docs/PORTING.md](docs/PORTING.md) |
+# Verifica MD5 de los 4 originales, arma el workspace y genera la base del ejecutable
+.venv/bin/python tools/SETUP_WORKSPACE.py ~/pawa/ws --orig ~/pawa/dump --link
 
-## 저장소 구성
-
-```
-data/                        번역·폰트 원본 (이 프로젝트의 실질적 결과물)
-  번역_마스터.json            ★ 단일 소스. exe / exe_pool / exe_ext / rdb 네 섹션
-  hangul_to_hanja.tsv        한글↔한자 글리프 인코딩 테이블(폰트와 짝)
-  rdb_residual.pack          폰트 글리프·번역 이미지 등 텍스트로 표현 못 하는 차이
-  마이라이프_대사.json         마이라이프 씬 구조 + 일본어 원문 + 조각 매핑(참고용)
-  전체대사_재구성.json         전 모드 대사 씬 재구성본(참고용)
-tools/                       파이썬 도구 일체 (빌드·주입·추출·검증)
-  port/                      게임 업데이트 간 좌표 이식 도구(1.8.0 → 1.15.0 에 사용)
-patch/                       패치적용.bat, xdelta3.exe
-docs/                        문서
+PAWA_ROOT=~/pawa/ws .venv/bin/python tools/BUILD_EXE.py              # → inject_out/main-built
+PAWA_ROOT=~/pawa/ws .venv/bin/python tools/BUILD_RDB_FROM_MASTER.py --fresh   # → repack_out/
 ```
 
-> `번역_마스터.json` 하나만 고치면 실행파일과 RDB 양쪽에 반영됩니다.
-> **부트스트랩 바이너리가 더 이상 필요 없습니다** — 베이스 실행파일까지 마스터에서 결정적으로
-> 재생성됩니다(v1.4까지 있던 `bootstrap/main-safe28.xdelta`는 제거되었습니다).
+Verificación (desde el workspace):
 
-## 빠르게 확인하는 MD5
+```bash
+cd ~/pawa/ws
+<repo>/.venv/bin/python <repo>/tools/VERIFY_EXE.py main inject_out/main-built 번역_마스터.json '!exefs-작업/hangul_to_hanja.tsv'
+<repo>/.venv/bin/python <repo>/tools/VERIFY_RDB.py repack_out 번역_마스터.json '!exefs-작업/hangul_to_hanja.tsv'
+```
 
-| 파일 | 원본(패치 전, 게임 v1.15.0) | 한글판 v2.0 |
-|---|---|---|
-| `main` | `9164c7dc613bc2a447582ccee64c2256` | `feff0c268e9835d14c15a25e5409678f` |
-| `RES00.RDB` | `46ccf287fd62e9e2d51b193e788555a0` | (빌드 이력에 따라 달라짐 — 본문 비교로 검증) |
-| `RES00.RDI` | `3642336a108111be55a6851d3f2328db` | (동상) |
-| `RES10.RDB` | `f31f0418f0d6096d848fde10511c0878` | (동상) |
+Con el maestro coreano sin cambios, `main-built` debe dar MD5
+`feff0c268e9835d14c15a25e5409678f`. Si no coincide, algo está mal en el dump o en los datos.
 
-> RDB는 커진 파일을 어느 빈 섹터로 옮겼는지가 빌드 이력에 따라 달라져 MD5가 흔들립니다.
-> 담긴 내용은 같으며, `tools/VERIFY_RDB.py` 로 본문 단위 검증을 합니다.
+Estructura del mod (Eden):
 
-## 알려진 잔여 사항
+```
+load/0100D1C01C194000/<mod>/exefs/main                 ← inject_out/main-built
+load/0100D1C01C194000/<mod>/romfs/cdvdroot/RES00.RDB   ← repack_out/
+load/0100D1C01C194000/<mod>/romfs/cdvdroot/RES00.RDI
+load/0100D1C01C194000/<mod>/romfs/cdvdroot/RES10.RDB
+```
 
-- **분기 대사**: 조건에 따라 문장 중간부터 표시되는 대사는 아직 조각 조합으로 남아 있습니다
-  (진입점이 이벤트 바이트코드에 있어 정적 해독 실패 — [HISTORY](docs/HISTORY.md) 참고).
-- 마이라이프 완성문장 중 **4건**은 꼬리 풀 부족으로 조각 표시가 유지됩니다.
-- 그래픽에 구워진 텍스트(이미지) 일부 미번역.
-- 기존 세이브의 선수명은 세이브에 저장된 값이 표시될 수 있습니다 — 새로 시작을 권장합니다.
+## Cómo se organiza la traducción
 
-## 라이선스·면책
+- `data/번역_마스터.json` es la entrada del build. Su campo `ko` contiene el **texto destino
+  del idioma activo** (se conserva el nombre para no tocar los builders de upstream).
+- `data/ref/master_ko.json` es la copia inmutable del maestro coreano original.
+- Las traducciones viven por idioma en `data/en/` (y más adelante `data/es/`); el maestro se
+  regenera a partir de ellas.
+- Herramientas nuevas en `tools/en/`; glosario en `glossary/`.
+- El texto fuente para traducir es siempre el japonés (`jp`).
 
-- 번역 텍스트·도구·문서: 비영리 팬 번역 목적으로 자유롭게 사용·수정·재배포할 수 있습니다.
-  포크하거나 이어받아 작업하는 것을 환영합니다.
-- **게임 데이터는 일절 포함하지 않습니다.** 원본 게임 파일은 반드시 본인이 정품에서 덤프해야 합니다.
-- `patch/xdelta3.exe` 는 [xdelta](https://github.com/jmacd/xdelta) (GPL) 바이너리입니다.
-- © Konami Digital Entertainment. 본 프로젝트는 권리사와 무관한 비공식 팬 번역이며,
-  원본 게임 구매를 전제로 합니다.
+## Documentación
 
-## 크레딧
+| Documento | Contenido |
+|---|---|
+| [docs/EN_ROADMAP.md](docs/EN_ROADMAP.md) | Plan por fases, alcance y riesgos |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Formatos y reglas de inyección (coreano) |
+| [docs/HISTORY.md](docs/HISTORY.md) | Qué se intentó y por qué falló (coreano) |
+| [docs/BUILD.md](docs/BUILD.md) | Build detallado de upstream (coreano) |
+| [docs/PORTING.md](docs/PORTING.md) | Portar a nuevas versiones del juego (coreano) |
 
-- 한글 폰트·한자 매핑 테이블: 기존 한글화 커뮤니티 자료 기반
-- 번역·툴킷 제작: Claude (Anthropic) 협업
+## Aviso
+
+Proyecto personal sin fines de lucro, sin relación con KONAMI. 実況パワフルプロ野球 es marca
+de KONAMI. No se distribuyen archivos del juego.
