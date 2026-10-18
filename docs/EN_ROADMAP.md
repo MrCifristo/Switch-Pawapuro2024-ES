@@ -1,6 +1,6 @@
 # Roadmap — Traducción al inglés de Pawapuro 2024-2025
 > Plan por fases · Proyecto personal de Milton
-> Estado: F0 cerrada (2026-10-17) · F1 siguiente · Actualizado: octubre 2026
+> Estado: F0 cerrada · F1 en curso (fuente proporcional resuelta, ver `docs/EN_FONT.md`) · Actualizado: octubre 2026
 
 ## 1. Contexto
 
@@ -126,7 +126,7 @@ Milton.
 
 | Riesgo | Impacto | Mitigación |
 |---|---|---|
-| El ASCII se renderiza a ancho completo | Texto ocupa el doble; casi nada cabe | Se detecta en F1. Si pasa: evaluar métricas de glifo en `UNCDFONT` antes de traducir |
+| El ASCII se renderiza a ancho completo | Texto ocupa el doble; casi nada cabe | **Confirmado y resuelto en F1**: el juego respeta la métrica de `UNCDFONT`; glifos ancho completo reempaquetados a ancho proporcional (`docs/EN_FONT.md`) |
 | Tail pool insuficiente para `exe_ext` | Oraciones de My Life omitidas | Traducción concisa de `exe`; medir el pool tras cada bloque; acortar las omitidas |
 | Pool de `exe_pool` no alcanza para el inglés | Strings largos cortados | Medir en F4; acortar los más largos |
 | Diálogos ramificados fragmentados | Frases sin sentido en algunas escenas | Fuera de alcance; anotar escenas afectadas en F5 |
