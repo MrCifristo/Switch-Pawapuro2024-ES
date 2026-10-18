@@ -1,6 +1,6 @@
 # Roadmap — Traducción al inglés de Pawapuro 2024-2025
 > Plan por fases · Proyecto personal de Milton
-> Estado: F0, F1 y F2 cerradas (2026-10-17) · F3 siguiente · Actualizado: octubre 2026
+> Estado: F0–F2 cerradas · F3 en revisión (glosario y guía listos, falta aprobación) · Actualizado: octubre 2026
 
 ## 1. Contexto
 
@@ -89,8 +89,9 @@ Las coordenadas `ent_fpos` de las escenas son de la v1.8.0: no sirven para empar
 
 ### F3 — Glosario y guía de estilo
 
-1. `glossary/abilities.tsv`: habilidades especiales (base: hoja comunitaria del Discord de
-   Power Pros; `[PENDIENTE: Milton la descarga y la deja en glossary/]`).
+1. `glossary/abilities.tsv`: habilidades especiales. No hay hoja comunitaria pública (búsqueda
+   2026-10-17; la wiki de MLB Power Pros bloquea acceso automático): la lista sale del propio juego
+   (tablas de punteros del main + patrones de texto), 523 entradas con `en` y `en_short`.
 2. `glossary/terms.tsv`: posiciones, estadísticas, rangos, nombres de modos (Success,
    My Life, Pennant, Eikan Nine, Pawafes), menús recurrentes.
 3. `glossary/names.tsv`: romanización Hepburn para personajes ficticios; jugadores reales de

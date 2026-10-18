@@ -1,0 +1,114 @@
+# Términos recurrentes (F3): modos, posiciones, estadísticas, equipos, ligas, menús.
+# Regla: nombres originales romanizados (Success, My Life, Pawafes...), no localizaciones occidentales.
+# en_short: forma para slots estrechos (botones, tablas). source=claude: pendiente de revisión de Milton.
+jp	en	en_short	category	note	source
+サクセス	Success	Success	mode		claude
+マイライフ	My Life	My Life	mode		claude
+ペナント	Pennant	Pennant	mode		claude
+栄冠ナイン	Eikan Nine	Eikan 9	mode		claude
+栄冠ナインクロスロード	Eikan Nine Crossroad	Crossroad	mode		claude
+パワフェス	Pawafes	Pawafes	mode		claude
+パワフェスアドベンチャー	Pawafes Adventure	Pawafes Adv.	mode		claude
+対戦	Versus	VS	mode		claude
+チャンピオンシップ	Championship	Champ.	mode		claude
+ホームランアタック	Home Run Attack	HR Attack	mode		claude
+対決！レジェンドバトル	Showdown! Legend Battle	Legend Battle	mode		claude
+LIVEシナリオ	LIVE Scenario	LIVE Scen.	mode		claude
+パワプロ	Pawapuro	Pawapuro	brand	Nunca "Power Pros"	claude
+パワプロくん	Pawapuro-kun	Pawapuro-kun	character	Honorífico se conserva	claude
+パワポイント	Pawa Points	Pawa Pts	currency		claude
+パワアリーナ	Pawa Arena	Pawa Arena	mode		claude
+パワプロ辞典	Pawapuro Dictionary	Dictionary	menu		claude
+パワプロコレクション	Pawapuro Collection	Collection	menu		claude
+パワプロショップ	Pawapuro Shop	Shop	menu		claude
+新球種開発	New Pitch Lab	Pitch Lab	menu		claude
+アレンジ	Arrange	Arrange	menu	Editor de equipos	claude
+選手データ	Player Data	Players	menu		claude
+オリジナル選手	Original Player	Orig. Player	term		claude
+LIVE選手	LIVE Player	LIVE Player	term		claude
+経験点	Experience Points	XP	term		claude
+筋力	Muscle	Musc	exp-type	Tipo de experiencia (Success)	claude
+敏捷	Agility	Agil	exp-type		claude
+技術	Technique	Tech	exp-type		claude
+精神	Mind	Mind	exp-type		claude
+コツ	Tip	Tip	term	「X」のコツ = progreso para aprender X	claude
+特殊能力	Special Ability	Ability	term		claude
+金特	Gold Ability	Gold	term		claude
+投手	Pitcher	P	position		claude
+捕手	Catcher	C	position		claude
+一塁手	First Baseman	1B	position		claude
+二塁手	Second Baseman	2B	position		claude
+三塁手	Third Baseman	3B	position		claude
+遊撃手	Shortstop	SS	position		claude
+外野手	Outfielder	OF	position		claude
+左翼手	Left Fielder	LF	position		claude
+中堅手	Center Fielder	CF	position		claude
+右翼手	Right Fielder	RF	position		claude
+指名打者	Designated Hitter	DH	position		claude
+先発	Starter	SP	role		claude
+中継ぎ	Reliever	RP	role		claude
+抑え	Closer	CL	role		claude
+打率	Batting Average	AVG	stat		claude
+本塁打	Home Runs	HR	stat		claude
+打点	RBI	RBI	stat		claude
+安打	Hits	H	stat		claude
+二塁打	Doubles	2B	stat		claude
+三塁打	Triples	3B	stat		claude
+出塁率	On-Base Percentage	OBP	stat		claude
+長打率	Slugging Percentage	SLG	stat		claude
+防御率	ERA	ERA	stat		claude
+勝利	Wins	W	stat		claude
+敗戦	Losses	L	stat		claude
+セーブ	Saves	SV	stat		claude
+ホールド	Holds	HLD	stat		claude
+奪三振	Strikeouts	K	stat	Como estadística; como habilidad ver abilities.tsv	claude
+与四球	Walks Allowed	BB	stat		claude
+投球回	Innings Pitched	IP	stat		claude
+登板	Appearances	G	stat		claude
+完封	Shutout	SHO	stat		claude
+失策	Errors	E	stat		claude
+一軍	First Team	1st Team	term	Primer equipo profesional	claude
+二軍	Farm Team	Farm	term		claude
+セ・リーグ	Central League	Central	league		claude
+パ・リーグ	Pacific League	Pacific	league		claude
+日本シリーズ	Japan Series	Japan Series	league		claude
+クライマックスシリーズ	Climax Series	Climax Series	league		claude
+交流戦	Interleague	Interleague	league		claude
+オープン戦	Preseason	Preseason	league		claude
+ドラフト	Draft	Draft	league		claude
+甲子園	Koshien	Koshien	league	Torneo nacional de preparatorias	claude
+都道府県大会	Prefectural Tournament	Prefectural	league		claude
+読売ジャイアンツ	Yomiuri Giants	Giants	team	Nombre oficial en inglés	claude
+阪神タイガース	Hanshin Tigers	Tigers	team		claude
+中日ドラゴンズ	Chunichi Dragons	Dragons	team		claude
+横浜DeNAベイスターズ	Yokohama DeNA BayStars	BayStars	team		claude
+広島東洋カープ	Hiroshima Toyo Carp	Carp	team		claude
+東京ヤクルトスワローズ	Tokyo Yakult Swallows	Swallows	team		claude
+福岡ソフトバンクホークス	Fukuoka SoftBank Hawks	Hawks	team		claude
+北海道日本ハムファイターズ	Hokkaido Nippon-Ham Fighters	Fighters	team		claude
+千葉ロッテマリーンズ	Chiba Lotte Marines	Marines	team		claude
+東北楽天ゴールデンイーグルス	Tohoku Rakuten Golden Eagles	Eagles	team		claude
+埼玉西武ライオンズ	Saitama Seibu Lions	Lions	team		claude
+オリックス・バファローズ	Orix Buffaloes	Buffaloes	team		claude
+巨人	Giants	Giants	team-short		claude
+阪神	Tigers	Tigers	team-short	Abreviatura de equipo; en otro contexto puede ser la región	claude
+中日	Dragons	Dragons	team-short		claude
+広島	Carp	Carp	team-short	Si se refiere a la ciudad: Hiroshima	claude
+ヤクルト	Swallows	Swallows	team-short		claude
+ＤｅＮＡ	BayStars	BayStars	team-short		claude
+楽天	Eagles	Eagles	team-short		claude
+西武	Lions	Lions	team-short		claude
+オリックス	Buffaloes	Buffaloes	team-short		claude
+ロッテ	Marines	Marines	team-short		claude
+ソフトバンク	Hawks	Hawks	team-short		claude
+日本ハム	Fighters	Fighters	team-short		claude
+はい	Yes	Yes	menu		claude
+いいえ	No	No	menu		claude
+決定	OK	OK	menu		claude
+戻る	Back	Back	menu		claude
+キャンセル	Cancel	Cancel	menu		claude
+設定	Settings	Setup	menu		claude
+ヘルプ	Help	Help	menu		claude
+はじめから	New Game	New Game	menu		claude
+つづきから	Continue	Continue	menu		claude
+セーブ（保存）	Save	Save	menu	No confundir con セーブ (estadística)	claude

@@ -1,0 +1,41 @@
+# Nombres propios (F3). Personajes ficticios: Hepburn, orden japonés (apellido nombre), honoríficos
+# se conservan (Yabe-kun). Vocales largas sin macrón (Tojo, Ryo). Jugadores reales NPB: romanización
+# oficial de su club cuando exista (se añaden en F4 desde la sección rdb).
+# confidence: high = lectura canónica de la serie o furigana del juego; check = revisar.
+# Ampliar en F4 con los nombres que salgan; la furigana de data/en/exe_ext_jp.jsonl da lecturas.
+jp	en	reading	confidence	note	source
+パワプロ	Pawapuro	ぱわぷろ	high	Protagonista por defecto (Pawapuro-kun)	claude
+矢部明雄	Yabe Akio	やべあきお	high	Mejor amigo; tic verbal でやんす	claude
+矢部	Yabe	やべ	high		claude
+猪狩守	Ikari Mamoru	いかりまもる	high	Rival	claude
+猪狩進	Ikari Susumu	いかりすすむ	high	Hermano de Mamoru	claude
+猪狩	Ikari	いかり	high		claude
+友沢亮	Tomozawa Ryo	ともざわりょう	high		claude
+友沢	Tomozawa	ともざわ	high		claude
+早川あおい	Hayakawa Aoi	はやかわあおい	high		claude
+橘みずき	Tachibana Mizuki	たちばなみずき	high		claude
+阿畑やすし	Abata Yasushi	あばたやすし	high	Creador de la あばたボール	claude
+六道聖	Rokudo Hijiri	ろくどうひじり	high		claude
+東條小次郎	Tojo Kojiro	とうじょうこじろう	high		claude
+久遠ヒカル	Kuon Hikaru	くおんひかる	high		claude
+彩理	Sairi	さいり	high	Furigana del juego	claude
+熱盛	Atsumori	あつもり	high	Furigana del juego	claude
+美鈴	Misuzu	みすず	high	Furigana del juego	claude
+反町	Sorimachi	そりまち	high	Furigana del juego	claude
+西郷	Saigo	さいごう	high	Furigana del juego	claude
+田中山	Tanakayama	たなかやま	high	Furigana del juego	claude
+三浦	Miura	みうら	check		claude
+清本	Kiyomoto	きよもと	check		claude
+村雨	Murasame	むらさめ	check		claude
+掘杉	Horisugi	ほりすぎ	check		claude
+摩夕	Mayu	まゆ	check		claude
+京子	Kyoko	きょうこ	check		claude
+乙女	Otome	おとめ	check		claude
+レン	Ren	れん	high	Katakana: transcripción directa	claude
+タケル	Takeru	たける	high		claude
+カトー	Kato	かとう	high		claude
+ナゴミ	Nagomi	なごみ	high		claude
+ミヨ	Miyo	みよ	high		claude
+ゾノ	Zono	ぞの	high		claude
+カレン	Karen	かれん	high		claude
+サッたん	Sattan	さったん	high	Antagonista de Pawafes	claude
