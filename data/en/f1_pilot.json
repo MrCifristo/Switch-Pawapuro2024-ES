@@ -1,0 +1,357 @@
+{
+ "_nota": "F1 piloto: menú principal (barra inferior), diálogo de conexión, etiquetas y descripciones de opciones. 66862490 = prueba de salto de línea (sin \\n a propósito).",
+ "69767353": {
+  "jp": "友だちやＣＯＭとの対戦はここでできる！",
+  "en": "Play against friends or the CPU here!"
+ },
+ "69767411": {
+  "jp": "ペナントレースでチームを率いてリーグ優勝・日本一を目指そう！",
+  "en": "Lead your team to the league title and Japan Series!"
+ },
+ "65841721": {
+  "jp": "プロ入りから引退までプロ野球選手の人生を体験しよう！",
+  "en": "Live the life of a pro ballplayer, from your debut to retirement!"
+ },
+ "66948870": {
+  "jp": "メインの舞台はプロ編へ！　3つのシナリオでオリジナル選手を育成しよう！",
+  "en": "The main stage moves to the pros! Train original players in 3 scenarios!"
+ },
+ "70424304": {
+  "jp": "新生パワフェス！　個性あふれるキャラ達をスカウトしてクリアを目指そう！",
+  "en": "Power Fes is reborn! Scout colorful characters and go for the clear!"
+ },
+ "66065121": {
+  "jp": "全国のプレイヤーとオンラインの大会で勝負してみよう！",
+  "en": "Take on players nationwide in online tournaments!"
+ },
+ "66065297": {
+  "jp": "新たな球種を開発して、いろんなモードで取得しよう！",
+  "en": "Develop new pitches and learn them in other modes!"
+ },
+ "66065373": {
+  "jp": "好きな選手を集めて、自分だけのチームを作成しよう！",
+  "en": "Gather your favorite players and build your own team!"
+ },
+ "66065449": {
+  "jp": "試合設定の変更をしたり、データ引き継ぎができる！",
+  "en": "Change game settings or transfer your save data!"
+ },
+ "68253143": {
+  "jp": "音量・BGMの設定をしたり、自分だけの応援曲が作成できる！",
+  "en": "Adjust volume and BGM, or compose your own fight songs!"
+ },
+ "65621380": {
+  "jp": "選手の能力をじっくり見たり、オリジナル選手の設定を変更できる！",
+  "en": "Study player abilities or edit your original players!"
+ },
+ "68039191": {
+  "jp": "栄冠ナインクロスロードで育成した選手を連れてくることができる！",
+  "en": "Bring over players you trained in Eikan Nine Crossroad!"
+ },
+ "69117088": {
+  "jp": "実際に行われた試合をその日に配信！　自分だけのシナリオも作成できる！",
+  "en": "Real games, delivered the same day! You can even make your own scenarios!"
+ },
+ "69117191": {
+  "jp": "野球用語やパワプロ用語でわからない言葉を確認しよう！",
+  "en": "Look up baseball and Pawapuro terms you don't know!"
+ },
+ "70204091": {
+  "jp": "打撃、投球、守備など野球の基本操作をここで練習しよう！",
+  "en": "Practice the basics of batting, pitching and fielding here!"
+ },
+ "71071254": {
+  "jp": "友だちと大会を開いて優勝を目指そう！",
+  "en": "Host a tournament with friends and win it all!"
+ },
+ "68925904": {
+  "jp": "自分の詳細なプレイ記録や、達成したチャレンジ項目を確認しよう！",
+  "en": "Check your detailed play records and completed challenges!"
+ },
+ "66672092": {
+  "jp": "貯めたパワポイントで便利なアイテムと交換しよう！",
+  "en": "Trade your Power Points for handy items!"
+ },
+ "68835706": {
+  "jp": "パワポイントを使ってＬＩＶＥ選手を入手しよう！",
+  "en": "Use Power Points to get LIVE players!"
+ },
+ "65781173": {
+  "jp": "超精巧なミニチュアのような空間で試合を体験しよう！",
+  "en": "Play ball in a super-detailed miniature world!"
+ },
+ "65400760": {
+  "jp": "みんなが作成したオリジナルチームをゲットしよう！",
+  "en": "Get original teams made by other players!"
+ },
+ "66317325": {
+  "jp": "みんなが育成したオリジナル選手をゲットしよう！",
+  "en": "Get original players trained by others!"
+ },
+ "67542799": {
+  "jp": "シリアルコードを入力してアイテムを手に入れよう！",
+  "en": "Enter a serial code to get items!"
+ },
+ "67758568": {
+  "jp": "選手、チームデータをやりとりして楽しもう！",
+  "en": "Trade player and team data!"
+ },
+ "69274836": {
+  "jp": "自分のオリジナル選手をアップロードしよう！",
+  "en": "Upload your original players!"
+ },
+ "66862490": {
+  "jp": "オンラインに接続しますか？\n\n（サーバのプロフィールを確認します）",
+  "en": "Go online? This is a \"long\" test line with no line break, so we'll see how it wraps."
+ },
+ "68880083": {
+  "jp": "はい",
+  "en": "Yes"
+ },
+ "69112516": {
+  "jp": "いいえ",
+  "en": "No"
+ },
+ "70135138": {
+  "jp": "試合設定",
+  "en": "Game Rules"
+ },
+ "69052499": {
+  "jp": "サウンド設定",
+  "en": "Sound"
+ },
+ "69917428": {
+  "jp": "操作設定",
+  "en": "Controls"
+ },
+ "70773120": {
+  "jp": "データ引き継ぎ",
+  "en": "Data Transfer"
+ },
+ "67207248": {
+  "jp": "システム設定",
+  "en": "System"
+ },
+ "70340763": {
+  "jp": "ボイス",
+  "en": "Voice"
+ },
+ "65337245": {
+  "jp": "実況",
+  "en": "Calls"
+ },
+ "64909079": {
+  "jp": "応援曲作成",
+  "en": "Fight Songs"
+ },
+ "64696133": {
+  "jp": "ヘルプ",
+  "en": "Help"
+ },
+ "65991410": {
+  "jp": "決定",
+  "en": "OK"
+ },
+ "67965750": {
+  "jp": "戻る",
+  "en": "Back"
+ },
+ "65991916": {
+  "jp": "キャンセル",
+  "en": "Cancel"
+ },
+ "68614000": {
+  "jp": "設定",
+  "en": "Setup"
+ },
+ "68405613": {
+  "jp": "サウンド設定を変更します。",
+  "en": "Change the sound settings."
+ },
+ "66201189": {
+  "jp": "各サウンドの設定ができます。",
+  "en": "Adjust each sound setting."
+ },
+ "66669507": {
+  "jp": "サウンド設定を終了します。",
+  "en": "Exit sound settings."
+ },
+ "68616826": {
+  "jp": "サウンド設定をおすすめ設定にします。",
+  "en": "Reset sound to the recommended setup."
+ },
+ "64745806": {
+  "jp": "ＢＧＭ設定を変更します。",
+  "en": "Change the BGM settings."
+ },
+ "64908040": {
+  "jp": "設定を変更することができます。",
+  "en": "You can change the settings."
+ },
+ "65652537": {
+  "jp": "お知らせを確認できます。",
+  "en": "Check the latest news."
+ },
+ "67326860": {
+  "jp": "現在アンケートは行われていません。",
+  "en": "There are no surveys right now."
+ },
+ "64670942": {
+  "jp": "対戦に関するヘルプを見ることができます。",
+  "en": "View help for Versus mode."
+ },
+ "_ronda2": "Textos vistos en las capturas del piloto 1 (barra, submenú Versus, título de My Life).",
+ "68039285": {
+  "jp": "３０年分のアートコレクション！　パワプロの歴史を振り返ろう！",
+  "en": "30 years of art! Look back on Pawapuro's history!"
+ },
+ "68677962": {
+  "jp": "みんなが作成したオリジナル選手をゲットしよう！",
+  "en": "Get original players created by others!"
+ },
+ "70773392": {
+  "jp": "コンピュータと対戦します。強さを選んでうでだめしだ！",
+  "en": "Play against the CPU. Pick a level and test your skills!"
+ },
+ "66282771": {
+  "jp": "はじめからプレイします。",
+  "en": "Start a new game."
+ },
+ "69054312": {
+  "jp": "のヘルプをみますか？",
+  "en": ": View help?"
+ },
+ "rdb:VERSUS.CHK:24520": {
+  "jp": "ひとりで",
+  "en": "Solo"
+ },
+ "rdb:VERSUS.CHK:24568": {
+  "jp": "なりきり",
+  "en": "Be a Player"
+ },
+ "rdb:VERSUS.CHK:24616": {
+  "jp": "みんなで",
+  "en": "Multiplayer"
+ },
+ "rdb:VERSUS.CHK:24664": {
+  "jp": "監督試合",
+  "en": "Manager"
+ },
+ "rdb:VERSUS.CHK:24712": {
+  "jp": "ローカル対戦",
+  "en": "Local Play"
+ },
+ "rdb:VERSUS.CHK:24764": {
+  "jp": "観　戦",
+  "en": "Watch"
+ },
+ "rdb:VERSUS.CHK:24808": {
+  "jp": "ヘルプ",
+  "en": "Help"
+ },
+ "rdb:VERSUS.CHK:24876": {
+  "jp": "マイ設定",
+  "en": "Custom"
+ },
+ "rdb:VERSUS.CHK:24924": {
+  "jp": "フレッシュ設定",
+  "en": "Fresh"
+ },
+ "rdb:VERSUS.CHK:24980": {
+  "jp": "ルーキー設定",
+  "en": "Rookie"
+ },
+ "rdb:VERSUS.CHK:25032": {
+  "jp": "ノーマル設定",
+  "en": "Normal"
+ },
+ "rdb:VERSUS.CHK:25084": {
+  "jp": "エキスパート設定",
+  "en": "Expert"
+ },
+ "rdb:VERSUS.CHK:25168": {
+  "jp": "よわい",
+  "en": "Weak"
+ },
+ "rdb:VERSUS.CHK:25212": {
+  "jp": "ふつう",
+  "en": "Normal"
+ },
+ "rdb:VERSUS.CHK:25256": {
+  "jp": "つよい",
+  "en": "Strong"
+ },
+ "rdb:VERSUS.CHK:25300": {
+  "jp": "めちゃつよ",
+  "en": "Very Strong"
+ },
+ "rdb:VERSUS.CHK:25348": {
+  "jp": "パワフル",
+  "en": "Powerful"
+ },
+ "rdb:VERSUS.CHK:25396": {
+  "jp": "マイ設定",
+  "en": "Custom"
+ },
+ "rdb:VERSUS.CHK:21172": {
+  "jp": "DHあり",
+  "en": "DH On"
+ },
+ "rdb:VERSUS.CHK:21216": {
+  "jp": "DHなし",
+  "en": "DH Off"
+ },
+ "rdb:LIFE_TITLE.CHK:5808": {
+  "jp": "はじめから",
+  "en": "New Game"
+ },
+ "rdb:LIFE_TITLE.CHK:5856": {
+  "jp": "つづきから",
+  "en": "Continue"
+ },
+ "rdb:LIFE_TITLE.CHK:5904": {
+  "jp": "ヘルプ",
+  "en": "Help"
+ },
+ "rdb:LIVE_COMM.CHK:118264": {
+  "jp": "は　い",
+  "en": "Yes"
+ },
+ "rdb:LIVE_COMM.CHK:118308": {
+  "jp": "いいえ",
+  "en": "No"
+ },
+ "_wrap": "Prueba de salto de línea: misma frase sin \\n en los diálogos de error de red; [A]..[H] identifica cuál se ve.",
+ "67977476": {
+  "jp": "ネットワークに接続されていません。\nチャンピオンシップをご利用いただくにはネットワークへの接続が必要です。",
+  "en": "Wrap test [A]: this sentence is long on purpose and has no line breaks at all, so we can see exactly how the game splits it across lines in this box."
+ },
+ "67103443": {
+  "jp": "ネットワークの切断が発生しました。\nオンライン接続をご利用いただくには\nネットワークへの接続が必要です。",
+  "en": "Wrap test [B]: this sentence is long on purpose and has no line breaks at all, so we can see exactly how the game splits it across lines in this box."
+ },
+ "66450334": {
+  "jp": "プライバシーポリシーを確認するには\nネットワークへの接続が必要です。\n\nプライバシーポリシーを開きますか？",
+  "en": "Wrap test [C]: this sentence is long on purpose and has no line breaks at all, so we can see exactly how the game splits it across lines in this box."
+ },
+ "67758305": {
+  "jp": "コンテンツ利用規約を確認するには\nネットワークへの接続が必要です。\n\nコンテンツ利用規約を開きますか？",
+  "en": "Wrap test [D]: this sentence is long on purpose and has no line breaks at all, so we can see exactly how the game splits it across lines in this."
+ },
+ "64910397": {
+  "jp": "通信エラーが発生しました。\nオンライン接続を終了します。",
+  "en": "Wrap test [E]: this sentence is long on purpose and has no line breaks at all."
+ },
+ "64675252": {
+  "jp": "通信エラーの為、\n先ほどのプレイは無効となりました。",
+  "en": "Wrap test [F]: this sentence is long on purpose and has no line breaks at."
+ },
+ "65616309": {
+  "jp": "サーバとの接続に失敗しました。\n再接続しますか？",
+  "en": "Wrap test [G]: this sentence is long on purpose and has no line."
+ },
+ "68280272": {
+  "jp": "接続できませんでした。\nもう一度接続しますか？",
+  "en": "Wrap test [H]: this sentence is long on purpose and has no line."
+ }
+}

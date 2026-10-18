@@ -2,17 +2,19 @@
 """Pack de fuente propio (formato PWRES2 de BUILD_RDB_FROM_MASTER) para builds en inglés.
 
 Entrada:  RES00.RDI/RDB + RES10.RDB ORIGINALES en $PAWA_ROOT (lee COMMON_2D y COMMON_2D_2ND)
-          --mode metric-test   (único modo por ahora; F1 prueba 2)
+          --mode latin   (único modo por ahora)
 Salida:   $PAWA_ROOT/rdb_residual.pack  (reemplaza el pack coreano del workspace; el builder lo
           toma de ahí si se ejecuta SIN --no-residual). Contiene bitmaps derivados del juego:
           vive solo en el workspace, NO se commitea; este script lo regenera.
 Valida:   - mismo número de glifos, mismo tamaño de cuerpo (solo se tocan bytes existentes);
-          - modo metric-test: los glifos de ancho completo U+FF01–FF5E pasan a ancho proporcional W
+          - modo latin: los glifos de ancho completo U+FF01–FF5E pasan a ancho proporcional W
             (tinta + márgenes, par). El juego usa la métrica (met >> 8) como avance Y como ancho de
-            fila del bitmap (F1 prueba 2): el bitmap se reempaqueta en filas de W px contiguas.
+            fila del bitmap (docs/EN_FONT.md): el bitmap se reempaqueta en filas de W px contiguas.
+          - sustitutos (SUBST_GLYPHS): el ASCII `'` y `"` no tienen glifo; se dibujan ’ y ” sobre
+            ｛ y ＾ (el texto se escribe con `{` y `^`, ver tools/en/make_identity_master.py).
 
 Uso:
-    PAWA_ROOT=~/pawa/ws .venv/bin/python tools/en/build_font_pack.py --mode metric-test
+    PAWA_ROOT=~/pawa/ws .venv/bin/python tools/en/build_font_pack.py --mode latin
 """
 import os, sys, struct, zlib
 sys.stdout.reconfigure(encoding='utf-8')
@@ -23,6 +25,9 @@ from font_inventory import parse, pixels, ink_cols, DELTA
 
 FONTS = ('COMMON_2D.CHK', 'COMMON_2D_2ND.CHK')
 LEFT_PAD, RIGHT_PAD = 2, 2
+# destino ← glifo cuya forma se copia. Debe coincidir con SUBST de make_identity_master.py
+SUBST_GLYPHS = {0xFF5B: 0x2019,    # ｛ ← ’  (apóstrofe / comilla simple; texto `{`)
+                0xFF3E: 0x201D}    # ＾ ← ”  (comilla doble; texto `^`)
 
 def repack(raw, w, h, x0, W):
     """Bitmap 4bpp de filas de w px → filas contiguas de W px tomadas desde la columna x0 (par)."""
@@ -32,28 +37,30 @@ def repack(raw, w, h, x0, W):
         out[y * nb:(y + 1) * nb] = raw[y * rb + x0 // 2:y * rb + x0 // 2 + nb]
     return bytes(out)
 
-def metric_test(body):
+def latin(body):
     body = bytearray(body)
-    tabs = parse(bytes(body))
+    orig = bytes(body)
+    tabs = parse(orig)
     assert len(tabs) == 2
     n = 0
     for idx, t in enumerate(tabs):
         rec0 = t['base'] + 0x3C
-        cps = list(t['recs'])
-        for k, cp in enumerate(cps):
-            if not (0xFF01 <= cp <= 0xFF5E): continue
-            off, met = t['recs'][cp]
-            ic = ink_cols(pixels(bytes(body), t, idx, cp))
+        index = {cp: k for k, cp in enumerate(t['recs'])}
+        targets = [(cp, cp) for cp in t['recs'] if 0xFF01 <= cp <= 0xFF5E and cp not in SUBST_GLYPHS]
+        targets += [(dst, src) for dst, src in SUBST_GLYPHS.items()]
+        for dst, src in targets:
+            assert dst in t['recs'] and src in t['recs'], f"glifo {dst:x}/{src:x} ausente"
+            ic = ink_cols(pixels(orig, t, idx, src))
             if ic is None: continue
             x0 = max(0, (ic[0] - LEFT_PAD) // 2 * 2)
             W = min(t['w'] - x0, (ic[1] - x0 + 1 + RIGHT_PAD + 1) // 2 * 2)
-            p = t['base'] + off + DELTA[idx]
-            body[p:p + t['slot']] = repack(bytes(body[p:p + t['slot']]), t['w'], t['h'], x0, W)
-            adv = W
-            ro = rec0 + 12 * k
+            ps = t['base'] + t['recs'][src][0] + DELTA[idx]
+            pd = t['base'] + t['recs'][dst][0] + DELTA[idx]
+            body[pd:pd + t['slot']] = repack(orig[ps:ps + t['slot']], t['w'], t['h'], x0, W)
+            ro = rec0 + 12 * index[dst]
             u, o2, m2 = struct.unpack_from('<III', body, ro)
-            assert u == cp
-            struct.pack_into('<I', body, ro + 8, (adv << 8) | (m2 & 0xFF))
+            assert u == dst
+            struct.pack_into('<I', body, ro + 8, (W << 8) | (m2 & 0xFF))
             n += 1
     return bytes(body), n
 
@@ -69,13 +76,13 @@ def runs(orig, new):
 
 def main():
     mode = sys.argv[sys.argv.index('--mode') + 1] if '--mode' in sys.argv else None
-    assert mode == 'metric-test', "uso: --mode metric-test"
+    assert mode == 'latin', "uso: --mode latin"
     root = os.environ.get('PAWA_ROOT', os.getcwd())
     R = RDB(root)
     entries = []
     for f in FONTS:
         orig = R.read_body(f)
-        new, n = metric_test(orig)
+        new, n = latin(orig)
         assert len(new) == len(orig)
         rs = runs(orig, new)
         print(f"{f}: {n} glifos modificados, {len(rs)} runs, {sum(len(b) for _, b in rs):,} B")

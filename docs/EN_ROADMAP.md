@@ -1,6 +1,6 @@
 # Roadmap — Traducción al inglés de Pawapuro 2024-2025
 > Plan por fases · Proyecto personal de Milton
-> Estado: F0 cerrada · F1 en curso (fuente proporcional resuelta, ver `docs/EN_FONT.md`) · Actualizado: octubre 2026
+> Estado: F0 y F1 cerradas (2026-10-17) · F2 siguiente · Actualizado: octubre 2026
 
 ## 1. Contexto
 
@@ -55,6 +55,12 @@ en coreano arrancando en emulador. Si el MD5 no coincide, no se avanza.
 
 **Cierre:** build identidad jugable + reporte de glifos + capturas del piloto aprobadas por
 Milton.
+
+**Resultado (2026-10-17):** cerrada. Fuente proporcional (`docs/EN_FONT.md`), apóstrofe/comillas
+con glifos sustitutos, piloto de 88 textos (`data/en/f1_pilot.json`) en barra del menú, botones del
+RDB (`VERSUS.CHK`, `LIFE_TITLE.CHK`) y diálogos. Salto de línea: el pipeline inserta los `\n`.
+Hallazgos que cambian el plan: los botones de menú viven en el RDB (un CHK por pantalla) y hay
+frases armadas por fragmentos (p. ej. `マイライフ` + `のヘルプをみますか？`).
 
 ### F2 — Unidades de traducción
 

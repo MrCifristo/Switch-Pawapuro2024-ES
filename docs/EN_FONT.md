@@ -47,15 +47,23 @@ Para cada glifo U+FF01–FF5E, en las dos fuentes y las dos tablas:
 El pack resultante (formato `PWRES2`) se deja en `$PAWA_ROOT/rdb_residual.pack` y lo aplica
 `BUILD_RDB_FROM_MASTER.py` **sin** `--no-residual`. Contiene bitmaps del juego: no se commitea.
 
+## Apóstrofe y comillas (resuelto)
+
+`'` y `"` no tienen glifo de ancho completo. `build_font_pack.py` dibuja `’` sobre `｛` y `”` sobre
+`＾`; `make_identity_master.py` escribe el texto con `{` y `^` (1 byte). Verificado en pantalla:
+`Look up baseball and Pawapuro terms you don’t know!`.
+
+## Salto de línea (decisión)
+
+No se logró aislar en F1 (los diálogos accesibles sin red tienen ≤ 38 bytes). Lo observado: la caja
+de los diálogos se ajusta al ancho del texto. **Decisión:** el pipeline inserta siempre los `\n`
+(corte entre palabras por ancho en píxeles con las métricas del pack), así funciona tanto si el
+juego corta por píxeles, por caracteres o no corta. Confirmar con diálogos reales de My Life en F4.
+
 ## Pendiente
 
 - **Ajuste de espaciado (kerning):** `I:` y `W:` quedan algo justos; revisar márgenes por glifo.
 - **Ancho del espacio:** el espacio ASCII tiene métrica 0 y aun así deja un hueco; medir cuánto.
-- **Apóstrofe y comillas:** `'` y `"` no tienen glifo de ancho completo. Opción: dibujarlos sobre
-  un glifo ASCII que el inglés no use (p. ej. `` ` `` o `^`) y que el encoder los sustituya → sigue
-  costando 1 byte.
 - **Tildes para español:** dibujarlas en celdas de kanji poco usados (3 bytes c/u), igual que el
-  hangul de upstream, con el mismo formato proporcional.
-- **Salto de línea automático:** comprobar si el juego corta por píxeles (métrica) o por número de
-  caracteres. Define la regla de ancho del validador (`CLAUDE.md`: hoy "24 de ancho completo").
-- **Otras pantallas:** confirmar que diálogos, menús y nombres usan las mismas dos fuentes.
+  hangul de upstream, con el mismo formato proporcional (entrada en `data/en/encode_map.tsv`).
+- **Ancho máximo de línea por tipo de caja** (barra, diálogo, botones): medir con textos reales.
