@@ -78,3 +78,21 @@ Conclusiones:
   general; las violaciones de reglas las atrapa el validador y vuelven al traductor con el límite.
 - **Esfuerzo bajo perjudica a Sonnet en diálogo** (4.44 → 4.20) aunque ahorra ~24 % de tokens.
 - Opus sigue siendo el mejor en diálogo (4.67).
+
+## Piloto por API (Batch) — `tools/en/translate_api.py` (2026-10-18)
+
+Mismos 300 textos (formato compacto, prompt v2 + nota de salida JSON por structured outputs).
+Válidas según `validate.py`, frente a los subagentes de Claude Code:
+
+| Variante | Válidas | Fallos de bytes | Salida (tokens) | Costo 300 textos |
+|---|---|---|---|---|
+| Sonnet high, prompt v2 | 245 | 39 | 7.7 k | $0.07 |
+| Sonnet high + "cuenta los caracteres" | 255 | 27 | 16 k | $0.11 |
+| **Sonnet xhigh** + "cuenta" | **281** | 1 | 64 k | $0.34 |
+| Haiku medium, prompt v2 | 255 | 25 | 36 k | $0.01 |
+| **Haiku medium** + "cuenta" | **277** | 2 | 42 k | $0.01 |
+| Subagentes (referencia) | Sonnet 282 · Haiku 276 | 0 · 6 | — | — |
+
+- Por API Sonnet en `high` casi no razona (la salida es solo el JSON) e ignora `max`; la instrucción
+  de contar antes de responder (en `API_NOTE`) ayuda, y `xhigh` lo deja al nivel de los subagentes.
+- Proyección por texto: Haiku ≈ $0.00004 · Sonnet high ≈ $0.0004 · Sonnet xhigh ≈ $0.0011.

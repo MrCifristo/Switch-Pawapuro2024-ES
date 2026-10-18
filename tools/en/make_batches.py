@@ -3,8 +3,9 @@
 
 Entrada:  data/en/unique.jsonl, glossary/{abilities,terms,names}.tsv
           --sample <nombre>   muestra estratificada fija (semilla 7) para evaluar modelos: 300 textos
-          --block <nombre>    bloque de traducción (BLOCKS): genera <nombre>_sonnet/ (interfaz) y
-                              <nombre>_haiku/ (frases y multilínea), según el reparto de F4
+          --block <nombre>    bloque de traducción (BLOCKS: ui1, exe1, dlg1): genera <nombre>_sonnet/
+                              (interfaz) y <nombre>_haiku/ (frases y multilínea), según el reparto de F4
+          data/전체대사_재구성.json   escenas del exe (exe1/dlg1 excluyen los fragmentos)
           --size N            textos por lote (100)
 Salida:   data/en/batches/<nombre>/batch_NNN.jsonl — un texto por línea:
             key, jp, maxb (bytes máx. o null), lines (líneas del original), specs, tags, kind
@@ -43,9 +44,27 @@ def files_by_key():
 
 # Bloques (orden de F4). ui1 = textos que aparecen en alguna pantalla de menú del RDB (sin diccionario de
 # nombres ni datos de jugadores); si también están en el exe, se traducen allí igual (misma clave)
+_SCENES = None
+def scenes():
+    """(fragmentos, oraciones de conversación de un solo fragmento) de data/전체대사_재구성.json."""
+    global _SCENES
+    if _SCENES is None:
+        frag, convo = set(), set()
+        for sc in json.load(open(os.path.join(REPO, 'data', '전체대사_재구성.json'), encoding='utf-8'))['scenes']:
+            for s in sc['sentences']:
+                if s['n_frag'] > 1: frag.update(f['jp'] for f in s['frags'])
+                elif s.get('convo'): convo.add(s['jp'])
+        _SCENES = frag, convo
+    return _SCENES
+def exe_plain(u):   # del exe, sin My Life ni piezas de frases fragmentadas (diseño propio, EN_FRAGMENTS.md)
+    s = set(u['sections'])
+    return bool(s & {'exe', 'exe_pool'}) and 'exe_ext' not in s and u['jp'] not in scenes()[0]
 BLOCKS = {
     'ui1': lambda u, files: any(f and f.endswith('.CHK') and not f.startswith(('NAME', 'SEN'))
                                 for f in files),
+    # exe1: interfaz y descripciones del exe · dlg1: conversaciones del exe de un solo fragmento
+    'exe1': lambda u, files: exe_plain(u) and u['jp'] not in scenes()[1],
+    'dlg1': lambda u, files: exe_plain(u) and u['jp'] in scenes()[1],
 }
 def is_dialog(u): return u['lines'] > 1 or bool(END.search(u['jp'])) or len(u['jp']) >= 20
 
