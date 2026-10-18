@@ -1,0 +1,100 @@
+{"key": "90b2ce784193", "jp": "頭文字ジャンプ", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "たいとるは左詰め１２もじ", "next": "あ行"}, "ruby": [], "gloss": []}
+{"key": "43fa91fd3ae6", "jp": "あ行", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "頭文字ジャンプ", "next": "か行"}, "ruby": [], "gloss": []}
+{"key": "906205166dd2", "jp": "か行", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "あ行", "next": "さ行"}, "ruby": [], "gloss": []}
+{"key": "472bee1768e6", "jp": "さ行", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "か行", "next": "た行"}, "ruby": [], "gloss": []}
+{"key": "9eeabab9d19c", "jp": "た行", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "さ行", "next": "な行"}, "ruby": [], "gloss": []}
+{"key": "55249e886202", "jp": "な行", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "た行", "next": "は行"}, "ruby": [], "gloss": []}
+{"key": "5ccf405c0066", "jp": "は行", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "な行", "next": "ま行"}, "ruby": [], "gloss": []}
+{"key": "854328701762", "jp": "ま行", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "は行", "next": "や行"}, "ruby": [], "gloss": []}
+{"key": "a0b115a22e00", "jp": "や行", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "ま行", "next": "ら行"}, "ruby": [], "gloss": []}
+{"key": "ad0ad30796dc", "jp": "ら行", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "や行", "next": "わ行"}, "ruby": [], "gloss": []}
+{"key": "5dccf614364d", "jp": "わ行", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "ら行", "next": "絞り込み"}, "ruby": [], "gloss": []}
+{"key": "b319c0a5fda2", "jp": "野球用語", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "すべて", "next": "試合・ルール"}, "ruby": [], "gloss": []}
+{"key": "91f483d0edb0", "jp": "試合・ルール", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PAWADICT_MAIN.CHK", "prev": "野球用語", "next": "パワプロ"}, "ruby": [], "gloss": []}
+{"key": "5bafa87f644a", "jp": "収入予想", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "next": "現在のファン人数"}, "ruby": [], "gloss": []}
+{"key": "187d00debcfc", "jp": "現在のファン人数", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "prev": "収入予想", "next": "今オフの推定ファン人数"}, "ruby": [], "gloss": []}
+{"key": "7aa6d5347e20", "jp": "今オフの推定ファン人数", "maxb": 35, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "prev": "現在のファン人数", "next": "支出予想"}, "ruby": [], "gloss": []}
+{"key": "bf1e9598c897", "jp": "支出予想", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "prev": "今オフの推定ファン人数", "next": "所属選手の総年俸"}, "ruby": [], "gloss": []}
+{"key": "86ecea93c065", "jp": "所属選手の総年俸", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "prev": "支出予想", "next": "コーチの総年俸"}, "ruby": [], "gloss": []}
+{"key": "735a8000a067", "jp": "コーチの総年俸", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "prev": "所属選手の総年俸", "next": "スカウトの総年俸"}, "ruby": [], "gloss": []}
+{"key": "d9cb95fbe84c", "jp": "スカウトの総年俸", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "prev": "コーチの総年俸", "next": "ドラフト契約金"}, "ruby": [], "gloss": []}
+{"key": "11912dffaaaa", "jp": "ドラフト契約金", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "prev": "スカウトの総年俸", "next": "FA選手契約金"}, "ruby": [], "gloss": [["ドラフト", "Draft", "Draft"]]}
+{"key": "1c3174da86a8", "jp": "FA選手契約金", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "prev": "ドラフト契約金", "next": "推定残高"}, "ruby": [], "gloss": []}
+{"key": "070a274f292c", "jp": "推定残高", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "prev": "FA選手契約金", "next": "１００５０００人"}, "ruby": [], "gloss": []}
+{"key": "4a45fb3229f4", "jp": "１００５０００人", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "prev": "推定残高", "next": "1286943871人"}, "ruby": [], "gloss": []}
+{"key": "9a11cd68ed7c", "jp": "1286943871人", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_AC_REP.CHK", "prev": "１００５０００人"}, "ruby": [], "gloss": []}
+{"key": "07a7c307a2b1", "jp": "xx/xx ページ", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ALBUM.CHK", "next": "テキストサンプル"}, "ruby": [], "gloss": []}
+{"key": "1ffc8842e304", "jp": "テキストサンプル", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ALBUM.CHK", "prev": "xx/xx ページ", "next": "00000000年00月00日"}, "ruby": [], "gloss": []}
+{"key": "8373710b7c38", "jp": "00000000年00月00日", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ALBUM.CHK", "prev": "テキストサンプル", "next": "xx/xx ページ"}, "ruby": [], "gloss": []}
+{"key": "706bfa604724", "jp": "チーム記録100％", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ALBUM.CHK", "prev": "00000000年00月00日", "next": "四打席連続本塁打達成"}, "ruby": [], "gloss": []}
+{"key": "bdb270f27ce5", "jp": "四打席連続本塁打達成", "maxb": 31, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ALBUM.CHK", "prev": "チーム記録100％", "next": "単位"}, "ruby": [], "gloss": [["本塁打", "Home Runs", "HR"]]}
+{"key": "e9e46f2eb444", "jp": "単位", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ALBUM.CHK", "prev": "四打席連続本塁打達成"}, "ruby": [], "gloss": []}
+{"key": "b1dcce79c616", "jp": " I$钠", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_BG_EV06.CHK"}, "ruby": [], "gloss": []}
+{"key": "c502f60a6ac8", "jp": " REJY纠_.", "maxb": 10, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_BG_NW04.CHK"}, "ruby": [], "gloss": []}
+{"key": "d711c5eec119", "jp": " 顀", "maxb": 4, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_BG_SE07.CHK", "next": "\t溢px"}, "ruby": [], "gloss": []}
+{"key": "526629c695f3", "jp": "\t溢px", "maxb": 8, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_BG_SE07.CHK", "prev": " 顀", "next": "\rՀ袠"}, "ruby": [], "gloss": []}
+{"key": "210d8b5d7d5b", "jp": " ^盝+", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_BG_SE08.CHK"}, "ruby": [], "gloss": []}
+{"key": "5607fdf563d5", "jp": "年×", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_CO_BAR.CHK", "next": "あり"}, "ruby": [], "gloss": []}
+{"key": "2abc606d5834", "jp": "メイン画面背景テスト", "maxb": 31, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DEBUG.CHK", "prev": "背景テスト", "next": "モデル顔テスト"}, "ruby": [], "gloss": []}
+{"key": "f656684f91ed", "jp": "モデル顔テスト", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DEBUG.CHK", "prev": "メイン画面背景テスト", "next": "エンディングテスト"}, "ruby": [], "gloss": []}
+{"key": "f5360435f427", "jp": "エンディングテスト", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DEBUG.CHK", "prev": "モデル顔テスト", "next": "山本テスト"}, "ruby": [], "gloss": []}
+{"key": "18d3b84e5a88", "jp": "山本テスト", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DEBUG.CHK", "prev": "エンディングテスト", "next": "アルバムテスト"}, "ruby": [], "gloss": []}
+{"key": "eaef547f5f84", "jp": "アルバムテスト", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DEBUG.CHK", "prev": "山本テスト", "next": "成長カードあり"}, "ruby": [], "gloss": []}
+{"key": "312fa8aee4c6", "jp": "成長カードあり", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DEBUG.CHK", "prev": "アルバムテスト", "next": "試合カードあり"}, "ruby": [], "gloss": []}
+{"key": "92c1952e3080", "jp": "試合カードあり", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DEBUG.CHK", "prev": "成長カードあり", "next": "ユーザーチーム切替用\n左右キーで切り換えてこの画面を抜けると\nそのチームになっている"}, "ruby": [], "gloss": []}
+{"key": "3f8827752791", "jp": "濱見テスト", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DEBUG.CHK", "prev": "練習指示用\n決定でアイコンが切り替わり、\n選手にそのアイコンが指示セットされます。"}, "ruby": [], "gloss": []}
+{"key": "3b9308a3172a", "jp": "トミー", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DR_CON.CHK", "next": "投 手"}, "ruby": [], "gloss": []}
+{"key": "692a6e828b02", "jp": "投 手", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DR_CON.CHK", "prev": "トミー"}, "ruby": [], "gloss": []}
+{"key": "f64a3b610fab", "jp": "出身：", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DR_EXC.CHK", "prev": "年齢", "next": "年齢："}, "ruby": [], "gloss": []}
+{"key": "82ae14940eb9", "jp": "年齢：", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DR_EXC.CHK", "prev": "出身：", "next": "発掘する"}, "ruby": [], "gloss": []}
+{"key": "ddc4c828befd", "jp": "発掘する", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DR_EXC.CHK", "prev": "年齢：", "next": "全選手"}, "ruby": [], "gloss": []}
+{"key": "356ea52f788e", "jp": "冠名", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DR_EXC.CHK", "prev": "年齢", "next": "冠名"}, "ruby": [], "gloss": []}
+{"key": "65615686f902", "jp": "大会情報", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DR_EXC.CHK", "prev": "冠名", "next": "\f蠀?"}, "ruby": [], "gloss": []}
+{"key": "7ee1324895ab", "jp": "交渉予定", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DR_SEL.CHK", "next": "チーム"}, "ruby": [], "gloss": []}
+{"key": "70718d41e610", "jp": "競合球団", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DR_SEL.CHK", "prev": "チーム", "next": "チーム"}, "ruby": [], "gloss": []}
+{"key": "167704058659", "jp": "指名する", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_DR_SEL.CHK", "prev": "チーム"}, "ruby": [], "gloss": []}
+{"key": "c456fb8c8ed2", "jp": "◆投球回数", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "next": "◆投球回数"}, "ruby": [], "gloss": [["投球回", "Innings Pitched", "IP"]]}
+{"key": "a255e8dd4f7c", "jp": "３６歳", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "◆投球回数", "next": "タイトル01"}, "ruby": [], "gloss": []}
+{"key": "05d568a264b1", "jp": "タイトル01", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "３６歳", "next": "タイトル02"}, "ruby": [], "gloss": []}
+{"key": "72e13a2a6f4e", "jp": "タイトル02", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "タイトル01", "next": "タイトル03"}, "ruby": [], "gloss": []}
+{"key": "a23195ebb9ef", "jp": "タイトル03", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "タイトル02", "next": "タイトル04"}, "ruby": [], "gloss": []}
+{"key": "b861eb2959cc", "jp": "タイトル04", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "タイトル03", "next": "タイトル05"}, "ruby": [], "gloss": []}
+{"key": "257a8eaa65ef", "jp": "タイトル05", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "タイトル04", "next": "タイトル06"}, "ruby": [], "gloss": []}
+{"key": "2f6566c815c2", "jp": "タイトル06", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "タイトル05", "next": "タイトル07"}, "ruby": [], "gloss": []}
+{"key": "1c74eb04f592", "jp": "タイトル07", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "タイトル06", "next": "タイトル08"}, "ruby": [], "gloss": []}
+{"key": "7e4aa7ff3ea5", "jp": "タイトル08", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "タイトル07", "next": "タイトル09"}, "ruby": [], "gloss": []}
+{"key": "1abe9149979a", "jp": "タイトル09", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "タイトル08", "next": "タイトル10"}, "ruby": [], "gloss": []}
+{"key": "66ee73c5aeec", "jp": "タイトル10", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "タイトル09", "next": "数01"}, "ruby": [], "gloss": []}
+{"key": "a5d00ac2606d", "jp": "数01", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "タイトル10", "next": "数02"}, "ruby": [], "gloss": []}
+{"key": "bdd738d7f3d5", "jp": "数02", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "数01", "next": "数03"}, "ruby": [], "gloss": []}
+{"key": "d7b7b0e39746", "jp": "数03", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "数02", "next": "数04"}, "ruby": [], "gloss": []}
+{"key": "7d93ffcf7073", "jp": "数04", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "数03", "next": "数05"}, "ruby": [], "gloss": []}
+{"key": "c3f6135e3b03", "jp": "数05", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "数04", "next": "数06"}, "ruby": [], "gloss": []}
+{"key": "bff0de89351d", "jp": "数06", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "数05", "next": "数07"}, "ruby": [], "gloss": []}
+{"key": "987e2b85caba", "jp": "数07", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "数06", "next": "数08"}, "ruby": [], "gloss": []}
+{"key": "c1fc57edb2ef", "jp": "数08", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "数07", "next": "数09"}, "ruby": [], "gloss": []}
+{"key": "226a6e4616c8", "jp": "数09", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "数08", "next": "数10"}, "ruby": [], "gloss": []}
+{"key": "74969b262eb9", "jp": "数10", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_ENDING.CHK", "prev": "数09"}, "ruby": [], "gloss": []}
+{"key": "a9758a6a5c28", "jp": "現在20年目　最大継続年数あと20年", "maxb": 47, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_END_CON.CHK"}, "ruby": [], "gloss": []}
+{"key": "9b283a7b02f9", "jp": "書き出す", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_END_RLT.CHK", "prev": "終了", "next": "消す"}, "ruby": [], "gloss": []}
+{"key": "0dfb5c18b09b", "jp": "沢村賞評価設定", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_EVAL.CHK", "prev": "日本シリーズMVP評価設定", "next": "新人王評価設定"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "866a9a93cce2", "jp": "500人", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_EV_FAN.CHK", "next": "304850人"}, "ruby": [], "gloss": []}
+{"key": "2fb7a7387176", "jp": "304850人", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_EV_FAN.CHK", "prev": "500人", "next": "３ランホームラン"}, "ruby": [], "gloss": []}
+{"key": "8c660d8bb612", "jp": "2500人", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_EV_FAN.CHK", "prev": "３ランホームラン"}, "ruby": [], "gloss": []}
+{"key": "0cb0b36139d7", "jp": "ミートボール", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_EV_GROW.CHK", "next": "ミートボール"}, "ruby": [], "gloss": [["ミート", "Contact", "Contact"]]}
+{"key": "5279ada7861c", "jp": "他○名", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_EV_TTL.CHK", "next": "他○名"}, "ruby": [], "gloss": []}
+{"key": "f4c161ef6a10", "jp": "交渉する", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_FA.CHK", "next": "キャンセル"}, "ruby": [], "gloss": []}
+{"key": "a6bf5b13743a", "jp": "4年", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_FA.CHK", "prev": "キャンセル", "next": "4年"}, "ruby": [], "gloss": []}
+{"key": "ce1bd0b85f64", "jp": "日で一軍登録可能", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_FL_REG.CHK", "prev": "あと"}, "ruby": [], "gloss": [["一軍", "First Team", "1st Team"]]}
+{"key": "39546e7cb56a", "jp": "採用する", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_FREE.CHK", "next": "キャンセル"}, "ruby": [], "gloss": []}
+{"key": "95c64aba62ab", "jp": "確率０％", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_GROWTH.CHK", "prev": "データがありません", "next": "あり"}, "ruby": [], "gloss": []}
+{"key": "6838a4e41603", "jp": "トレード情報", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_MAIN_MENU.CHK"}, "ruby": [], "gloss": []}
+{"key": "24fb9dffd85e", "jp": "量産型しいたけ", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_MAIN_MN.CHK"}, "ruby": [], "gloss": []}
+{"key": "e16042061104", "jp": "先攻とか", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_MATCH_UNI_SEL.CHK", "next": "DHとか"}, "ruby": [], "gloss": []}
+{"key": "3a958166fd44", "jp": "DHとか", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_MATCH_UNI_SEL.CHK", "prev": "先攻とか", "next": "ユニフォーム選択"}, "ruby": [], "gloss": []}
+{"key": "40cbce21d283", "jp": "シーズンＭＶＰ", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_MEMBER.CHK", "prev": "ベストナイン", "next": "オールスター選出"}, "ruby": [], "gloss": []}
+{"key": "2fc4ac3b53ae", "jp": "指名選手", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_MEMBER_DR.CHK", "next": "平均"}, "ruby": [], "gloss": []}
+{"key": "d1454ec0221e", "jp": "平均", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_MEMBER_DR.CHK", "prev": "指名選手", "next": "投手平均"}, "ruby": [], "gloss": []}
+{"key": "96fb5720dda1", "jp": "投手平均", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_MEMBER_DR.CHK", "prev": "平均", "next": "野手平均"}, "ruby": [], "gloss": [["投手", "Pitcher", "P"]]}
+{"key": "88fc12aa9dd0", "jp": "野手平均", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_MEMBER_DR.CHK", "prev": "投手平均", "next": "最大"}, "ruby": [], "gloss": []}
+{"key": "ed690ebb15cc", "jp": "最大", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "PEN_MEMBER_DR.CHK", "prev": "野手平均", "next": "最小"}, "ruby": [], "gloss": []}

@@ -13,7 +13,8 @@ Valida:   por texto (todas sus instancias comparten la clave):
           bytes      len(enc(en)) <= maxb-1 (enc: ' → {, " → ^), con el maxb más estricto
           specs      mismos especificadores % en el mismo orden
           tags       mismas etiquetas de color <RED>… en el mismo orden
-          ids        mismos identificadores internos ASCII (SD_P_EVENTIN, BG_st05_…)
+          ids        los identificadores internos ASCII del original (SD_P_EVENTIN, _Left…) aparecen
+                     tal cual en la traducción
           lines      no más líneas que el original
           width      con \\n: cada línea <= 24 celdas (1056 px); sin \\n: total <= max(ancho
                      original, 3 líneas) — regla de upstream (ARCHITECTURE §11) en píxeles
@@ -93,8 +94,8 @@ def check(unit, en):
         e('specs', f'especificadores {SPEC.findall(en)} ≠ original {SPEC.findall(jp)} (mismo orden)')
     if TAG.findall(en) != TAG.findall(jp):
         e('tags', f'etiquetas {TAG.findall(en)} ≠ original {TAG.findall(jp)} (copiar tal cual)')
-    if sorted(IDENT.findall(en)) != sorted(IDENT.findall(jp)):
-        e('ids', f'identificadores internos {sorted(IDENT.findall(jp))} deben quedar sin traducir')
+    lost = [t for t in IDENT.findall(jp) if t not in en]
+    if lost: e('ids', f'copiar sin traducir los identificadores internos {lost}')
     jl, el = jp.count('\n') + 1, en.count('\n') + 1
     if el > jl: e('lines', f'{el} líneas, máximo {jl} (como el original)')
     plain = lambda s: TAG.sub('', s)

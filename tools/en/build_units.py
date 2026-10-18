@@ -21,8 +21,9 @@ Salida:   data/en/units.jsonl   una línea por registro:
             sections, lines, specs, ids (hasta 5), ctx (hasta 3 contextos)
           data/en/units_stats.json  conteos (totales, únicos, excluidos) por sección
 Valida:   cada jp no vacío; especificadores idénticos entre instancias de una misma clave;
-          los registros sin japonés o con bytes de control (basura binaria del RDB) se excluyen y
-          se cuentan; 100 % de exe_ext con japonés.
+          los registros sin japonés, con bytes de control, tabuladores, alfabetos ajenos al juego o
+          kanji sueltos pegados a un espacio (basura binaria del RDB) se excluyen y se cuentan;
+          100 % de exe_ext con japonés.
 
 Uso:
     .venv/bin/python tools/en/build_units.py
@@ -40,7 +41,19 @@ CTX_LEN = 60
 
 def key_of(jp): return hashlib.sha1(jp.encode('utf-8')).hexdigest()[:12]
 def short(s): return None if s is None else s[:CTX_LEN]
-def translatable(jp): return bool(jp) and JP.search(jp) and not CTRL.search(jp)
+# Caracteres que aparecen en texto real del juego: ASCII, \n, puntuación CJK, kana, kanji, ancho
+# completo y símbolos comunes (○◎×★♪→…). Todo lo demás (tabuladores, armenio, etc.) delata
+# bytes binarios del RDB detectados como texto por error.
+REAL = re.compile(r'[\x20-\x7e\n\u2000-\u27ff\u3000-\u30ff\u4e00-\u9fff\uff00-\uffef]+')
+LONE = re.compile(r'^\s?[\u4e00-\u9fff]\s?$')       # un kanji suelto pegado a un espacio
+TAGS = re.compile(r'<[A-Z_]{2,12}>')
+def junk(jp):
+    t = TAGS.sub('', jp)
+    return (not REAL.fullmatch(t)) or (LONE.match(t) and ' ' in t) or \
+        bool(re.search(r'[<>$@][\u4e00-\u9fff]|[\u4e00-\u9fff][<>$@]', t))
+def translatable(jp, rdb=False):
+    """rdb=True aplica además el filtro de basura binaria (solo el RDB tiene falsos strings)."""
+    return bool(jp) and JP.search(jp) and not CTRL.search(jp) and not (rdb and junk(jp))
 
 def main():
     m = json.load(open(D('ref', 'master_ko.json'), encoding='utf-8'))
@@ -56,7 +69,7 @@ def main():
     exe_jp = {r['off']: r['jp'] for r in m['exe']}
 
     def add(uid, section, jp, maxb, ko, ctx, shadowed=False):
-        if not translatable(jp):
+        if not translatable(jp, rdb=section == 'rdb'):
             excluded[section] += 1; return
         units.append({'id': uid, 'section': section, 'jp': jp, 'key': key_of(jp), 'maxb': maxb,
                       'shadowed': shadowed, 'lines': jp.count('\n') + 1, 'specs': SPEC.findall(jp),

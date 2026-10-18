@@ -1,0 +1,100 @@
+{"key": "41873449f3e2", "jp": "都道府県名", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_MAKE.CHK", "prev": "名前", "next": "学校名"}, "ruby": [], "gloss": []}
+{"key": "c7fdb1451dcc", "jp": "アルファベット１文字", "maxb": 31, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_MAKE.CHK", "prev": "学校名"}, "ruby": [], "gloss": []}
+{"key": "e2fb11323413", "jp": "名　前", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_NEW_MEM.CHK", "next": "容姿設定"}, "ruby": [], "gloss": []}
+{"key": "7577f4023ca6", "jp": "新入部員リスト", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_NEW_MEM.CHK", "prev": "容姿設定", "next": "性格"}, "ruby": [], "gloss": []}
+{"key": "3123e0bb7566", "jp": "27文字まで", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_ONLINE.CHK", "prev": "通算成績"}, "ruby": [], "gloss": []}
+{"key": "3fc7650cbead", "jp": "楽チン指示", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_P_LST.CHK", "prev": "野手", "next": "全員"}, "ruby": [], "gloss": []}
+{"key": "80c0055b19e7", "jp": "地区名", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_REGION.CHK", "prev": "九州地区", "next": "地区名"}, "ruby": [], "gloss": []}
+{"key": "4e6f1f3898ca", "jp": "現在の評判：", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_REP.CHK", "next": "そこそこ"}, "ruby": [], "gloss": []}
+{"key": "2a44c55a6b62", "jp": "スカウトする", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_SCOUT.CHK", "next": "見送る"}, "ruby": [], "gloss": []}
+{"key": "f4dbedc33a25", "jp": "見送る", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_SCOUT.CHK", "prev": "スカウトする"}, "ruby": [], "gloss": []}
+{"key": "77e0b2ae8e58", "jp": "ゲーム設定", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_SYSTEM.CHK", "next": "BGM設定"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "435020b42059", "jp": "練習３Ｄモデルの表示", "maxb": 31, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_SYSTEM.CHK", "prev": "環境音", "next": "転生選手の登場"}, "ruby": [], "gloss": []}
+{"key": "93e7b069007b", "jp": "転生選手の登場", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_SYSTEM.CHK", "prev": "練習３Ｄモデルの表示", "next": "留学生の登場"}, "ruby": [], "gloss": []}
+{"key": "39bdac47f1a0", "jp": "留学生の登場", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_SYSTEM.CHK", "prev": "転生選手の登場", "next": "試合中の選手自動交代"}, "ruby": [], "gloss": []}
+{"key": "4e10368113ab", "jp": "試合中の選手自動交代", "maxb": 31, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_SYSTEM.CHK", "prev": "留学生の登場", "next": "メイン画面の進行速度"}, "ruby": [], "gloss": []}
+{"key": "4b1779306f66", "jp": "メイン画面の進行速度", "maxb": 31, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_SYSTEM.CHK", "prev": "試合中の選手自動交代", "next": "あり"}, "ruby": [], "gloss": []}
+{"key": "5cef7017d299", "jp": "未開催", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_TAIKAI.CHK"}, "ruby": [], "gloss": []}
+{"key": "29fd6a92b240", "jp": "学　校　名", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_TITLE.CHK", "prev": "セーブ日時：２０１３年　１２月　２４日　１８時３０分", "next": "現在の日付"}, "ruby": [], "gloss": []}
+{"key": "6066e4abeddc", "jp": "現在の日付", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_TITLE.CHK", "prev": "学　校　名", "next": "学校の評判"}, "ruby": [], "gloss": []}
+{"key": "410e2a0ebf90", "jp": "ドラフト合格人数の合計", "maxb": 35, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_TITLE.CHK", "prev": "ランク", "next": "完全リセット"}, "ruby": [], "gloss": [["ドラフト", "Draft", "Draft"]]}
+{"key": "acf5aaf5ce1c", "jp": "完全リセット", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_TITLE.CHK", "prev": "ドラフト合格人数の合計"}, "ruby": [], "gloss": []}
+{"key": "f5f3bf144c36", "jp": "登録切り替え", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_TOUROKU.CHK", "prev": "地区名", "next": "詳細設定"}, "ruby": [], "gloss": []}
+{"key": "c451099704ac", "jp": "詳細設定", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_TOUROKU.CHK", "prev": "登録切り替え", "next": "球団設定"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "9742f3833282", "jp": "ドラフト合格選手リスト", "maxb": 35, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_TOUROKU.CHK", "prev": "球団設定"}, "ruby": [], "gloss": [["ドラフト", "Draft", "Draft"]]}
+{"key": "ca756239481b", "jp": "○○高校", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_TOWN.CHK", "prev": "街の人々", "next": "○○○○年度卒業"}, "ruby": [], "gloss": []}
+{"key": "a748b4f96670", "jp": "○○○○年度卒業", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_TOWN.CHK", "prev": "○○高校", "next": "テキストエリア"}, "ruby": [], "gloss": []}
+{"key": "f0628d327d6c", "jp": "テキストエリア", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_TOWN.CHK", "prev": "○○○○年度卒業"}, "ruby": [], "gloss": []}
+{"key": "9e87a818b506", "jp": "次週大会エントリーチーム", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "HSIM_UPLOAD.CHK"}, "ruby": [], "gloss": []}
+{"key": "c4313e0331b0", "jp": "確認しました", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "KEYBOARD.CHK", "prev": "検索結果", "next": "次回から確認を省略する"}, "ruby": [], "gloss": []}
+{"key": "1855a8e131ea", "jp": "次回から確認を省略する", "maxb": 35, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "KEYBOARD.CHK", "prev": "確認しました"}, "ruby": [], "gloss": []}
+{"key": "3d49bf4239ce", "jp": "次の対決へ", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LEG_COMMON_MENU.CHK", "prev": "エキスパート", "next": "セーブして中断"}, "ruby": [], "gloss": []}
+{"key": "a3b04514e7cd", "jp": "セーブして中断", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LEG_COMMON_MENU.CHK", "prev": "次の対決へ", "next": "選手登録して終了"}, "ruby": [], "gloss": [["セーブ", "Saves", "SV"]]}
+{"key": "4c2bf3797d2a", "jp": "選手登録して終了", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LEG_COMMON_MENU.CHK", "prev": "セーブして中断", "next": "選手登録せずに終了"}, "ruby": [], "gloss": []}
+{"key": "cafdc2248201", "jp": "選手登録せずに終了", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LEG_COMMON_MENU.CHK", "prev": "選手登録して終了", "next": "選手登録して終了"}, "ruby": [], "gloss": []}
+{"key": "bbea0bf30c91", "jp": "アイテム名前", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LEG_MAKING_CARRY.CHK", "next": "ペナント"}, "ruby": [], "gloss": []}
+{"key": "c1bd086feca0", "jp": "ヘルプ1行目", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LEG_MAKING_CARRY.CHK", "prev": "ペナント"}, "ruby": [], "gloss": [["ヘルプ", "Help", "Help"]]}
+{"key": "35a2df51b823", "jp": "OB選手の名前", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LEG_MATCH_OB_ACQ.CHK", "next": "選手紹介のテキストが入ります。\nサイズ４４で横１７文字最大１５\n×３行を想定しています。"}, "ruby": [], "gloss": []}
+{"key": "8ec7886e43dc", "jp": "福岡PayPayドーム", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LEG_MATCH_RESULT_HISTORY.CHK"}, "ruby": [], "gloss": []}
+{"key": "4a371ec674b0", "jp": "以下の報酬が手に入りました", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LEG_MATCH_RESULT_OBT.CHK", "next": "ロックオンバット"}, "ruby": [], "gloss": []}
+{"key": "af3fed86c8b0", "jp": "カウント別", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "next": "コース別"}, "ruby": [], "gloss": []}
+{"key": "fcb5d47018af", "jp": "コース別", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "カウント別", "next": "球種＆球速別"}, "ruby": [], "gloss": []}
+{"key": "175268884593", "jp": "球種＆球速別", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "コース別", "next": "ストレート系"}, "ruby": [], "gloss": [["球速", "Velocity", "Velo"]]}
+{"key": "12535351f0f2", "jp": "速い球", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "変化球", "next": "遅い球"}, "ruby": [], "gloss": []}
+{"key": "45c0d4d1c9af", "jp": "遅い球", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "速い球", "next": "その他"}, "ruby": [], "gloss": []}
+{"key": "eb5d1c956bbd", "jp": "ミート打ち", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "その他", "next": "強　振"}, "ruby": [], "gloss": [["ミート", "Contact", "Contact"]]}
+{"key": "efd3754c3dc8", "jp": "強　振", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "ミート打ち", "next": "打率"}, "ruby": [], "gloss": []}
+{"key": "78171ee7f65d", "jp": "芯率", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "打率", "next": "真芯率"}, "ruby": [], "gloss": []}
+{"key": "a81e7dce0100", "jp": "真芯率", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "芯率", "next": "打率"}, "ruby": [], "gloss": []}
+{"key": "8ca02f90d1d5", "jp": "使用率", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "真芯率", "next": "ストライク見逃し率"}, "ruby": [], "gloss": []}
+{"key": "6860f1fabb91", "jp": "打球分布", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "ボール球スイング率", "next": "球種別割合"}, "ruby": [], "gloss": []}
+{"key": "cd90a5ba04a7", "jp": "球種別割合", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "打球分布", "next": "ストレート系"}, "ruby": [], "gloss": []}
+{"key": "cd40858d458d", "jp": "投球内容", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "フォーク系", "next": "投球数"}, "ruby": [], "gloss": []}
+{"key": "835febbab8c9", "jp": "ストライク率", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "投球数", "next": "ボール率"}, "ruby": [], "gloss": []}
+{"key": "01b51a4575cf", "jp": "ボール率", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "ストライク率", "next": "ナイスピッチ"}, "ruby": [], "gloss": []}
+{"key": "7ccbdb6544df", "jp": "コース分布", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ANALY.CHK", "prev": "ナイスピッチ"}, "ruby": [], "gloss": []}
+{"key": "ae5d2000edcb", "jp": "週間", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_CALND.CHK", "next": "予定"}, "ruby": [], "gloss": []}
+{"key": "eb000e95440a", "jp": "予定", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_CALND.CHK", "prev": "週間"}, "ruby": [], "gloss": []}
+{"key": "0c59711a31e9", "jp": "月間", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_CALNDW.CHK"}, "ruby": [], "gloss": []}
+{"key": "59fd56b1d4f3", "jp": "現在の打席曲", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_CHE_MENU.CHK", "next": "通常演奏"}, "ruby": [], "gloss": []}
+{"key": "e0be7d663871", "jp": "技術型", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_CONSTITUTION.CHK"}, "ruby": [], "gloss": [["技術", "Technique", "Tech"]]}
+{"key": "3d2033da1b5c", "jp": "ヘルプテキスト１行目", "maxb": 31, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_CONTR.CHK", "prev": "交渉材料", "next": "ヘルプテキスト２行目"}, "ruby": [], "gloss": [["ヘルプ", "Help", "Help"]]}
+{"key": "44a6b0657b0c", "jp": "ヘルプテキスト２行目", "maxb": 31, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_CONTR.CHK", "prev": "ヘルプテキスト１行目"}, "ruby": [], "gloss": [["ヘルプ", "Help", "Help"]]}
+{"key": "0ea9dd1149a1", "jp": "打席記録１", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_D_REC.CHK", "next": "日程"}, "ruby": [], "gloss": []}
+{"key": "1c16b9d2a803", "jp": "日程", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_D_REC.CHK", "prev": "打席記録１", "next": "結果"}, "ruby": [], "gloss": []}
+{"key": "a9f1feddf9bb", "jp": "被本塁", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_D_REC.CHK", "prev": "被安打", "next": "奪三振"}, "ruby": [], "gloss": []}
+{"key": "ae3926c5a4b1", "jp": "１軍シーズン通算", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_D_REC.CHK", "prev": "先発", "next": "１軍シーズン記録"}, "ruby": [], "gloss": []}
+{"key": "f9e9f444e7bb", "jp": "経験値アップ条件", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_EXP.CHK", "next": "経験値ダウン条件"}, "ruby": [], "gloss": []}
+{"key": "46249b915d99", "jp": "経験値ダウン条件", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_EXP.CHK", "prev": "経験値アップ条件", "next": "あるいは"}, "ruby": [], "gloss": []}
+{"key": "68ebeae5e751", "jp": "あるいは", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_EXP.CHK", "prev": "経験値ダウン条件", "next": "特殊能力ファイル"}, "ruby": [], "gloss": []}
+{"key": "ec38566d97ae", "jp": "生まれ", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_FAMILY_DETAIL.CHK", "prev": "名前", "next": "変更する"}, "ruby": [], "gloss": []}
+{"key": "f5e6678751bf", "jp": "〇年〇月〇日に出会った", "maxb": 35, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_GIRLSFILE.CHK"}, "ruby": [], "gloss": []}
+{"key": "35e9fb44c46a", "jp": "全て", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_HIST.CHK", "next": "試合記録"}, "ruby": [], "gloss": []}
+{"key": "446e8a3d185b", "jp": "試合記録", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_HIST.CHK", "prev": "全て", "next": "その他"}, "ruby": [], "gloss": []}
+{"key": "29034963811f", "jp": "装　備", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ITEM.CHK", "prev": "装備品", "next": "装備品"}, "ruby": [], "gloss": []}
+{"key": "22eb56b14c2b", "jp": "クリスタル一覧", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_ITEM.CHK", "prev": "その他", "next": "データがありません"}, "ruby": [], "gloss": []}
+{"key": "fc1182df493e", "jp": "先発ローテ―ション", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "テキスト", "next": "プレイングコーチ"}, "ruby": [], "gloss": [["先発", "Starter", "SP"]]}
+{"key": "fe9b8203cafd", "jp": "〇〇年目〇〇歳", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "プレイングコーチ", "next": "〇〇年目〇〇歳"}, "ruby": [], "gloss": []}
+{"key": "720eac6c2e02", "jp": "投手起用", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "2軍監督", "next": "野手起用"}, "ruby": [], "gloss": [["投手", "Pitcher", "P"]]}
+{"key": "91d85f26d06c", "jp": "野手起用", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "投手起用", "next": "30歳/12年目"}, "ruby": [], "gloss": []}
+{"key": "d1da4633f777", "jp": "30歳/12年目", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "野手起用", "next": "若手/成長期"}, "ruby": [], "gloss": []}
+{"key": "522963c83fbd", "jp": "若手/成長期", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "30歳/12年目", "next": "開幕一軍"}, "ruby": [], "gloss": []}
+{"key": "25eed0f089cc", "jp": "開幕一軍", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "若手/成長期", "next": "1軍昇格"}, "ruby": [], "gloss": [["一軍", "First Team", "1st Team"]]}
+{"key": "280f763851fc", "jp": "2軍降格", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "1軍昇格", "next": "0000年00月00日"}, "ruby": [], "gloss": []}
+{"key": "bb85afbd22f3", "jp": "0000年00月00日", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "2軍降格", "next": "0000年00月00日"}, "ruby": [], "gloss": []}
+{"key": "cc6ad3fc10fd", "jp": "起用要望1", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "0000年00月00日", "next": "起用要望2"}, "ruby": [], "gloss": []}
+{"key": "b6cbe5fa0790", "jp": "起用要望2", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "起用要望1", "next": "先発"}, "ruby": [], "gloss": []}
+{"key": "108c210c30bb", "jp": "中〇日", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "先発", "next": "現在"}, "ruby": [], "gloss": []}
+{"key": "6edd6fbaee27", "jp": "がつけています", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "現在", "next": "から引き継いだ"}, "ruby": [], "gloss": []}
+{"key": "913759123435", "jp": "から引き継いだ", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_KIYO.CHK", "prev": "がつけています", "next": "先発"}, "ruby": [], "gloss": []}
+{"key": "bf34228d76d5", "jp": "基本連係", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_LINK_PRAC.CHK", "next": "特殊連係"}, "ruby": [], "gloss": []}
+{"key": "b39511ef7d15", "jp": "特殊連係", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_LINK_PRAC.CHK", "prev": "基本連係", "next": "球速"}, "ruby": [], "gloss": []}
+{"key": "b712e2ca56e3", "jp": "試合分析", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_LIST.CHK", "prev": "自分のデータ", "next": "所持品"}, "ruby": [], "gloss": []}
+{"key": "c9d7cc66c00a", "jp": "所持品", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_LIST.CHK", "prev": "試合分析", "next": "ヒストリー"}, "ruby": [], "gloss": []}
+{"key": "7b5808e62b73", "jp": "全記録", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_LIST.CHK", "prev": "記念室", "next": "チームデータ"}, "ruby": [], "gloss": []}
+{"key": "83b7780ebe88", "jp": "ラジコンサーキッド", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_MAPLIST.CHK", "next": "テキスト１行目"}, "ruby": [], "gloss": []}
+{"key": "211ad092e0d3", "jp": "テキスト１行目", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_MAPLIST.CHK", "prev": "ラジコンサーキッド", "next": "テキスト２行目"}, "ruby": [], "gloss": []}
+{"key": "dde35c4bba4f", "jp": "テキスト２行目", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_MAPLIST.CHK", "prev": "テキスト１行目", "next": "テキスト３行目"}, "ruby": [], "gloss": []}
+{"key": "122d6ded5c1c", "jp": "テキスト３行目", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_MAPLIST.CHK", "prev": "テキスト２行目", "next": "能力名"}, "ruby": [], "gloss": []}
+{"key": "1a28dba2ff8f", "jp": "能力名", "maxb": 11, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_MAPLIST.CHK", "prev": "テキスト３行目"}, "ruby": [], "gloss": []}
+{"key": "d5277406f3dc", "jp": "資産", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"file": "LIFE_PFILE.CHK", "prev": "プロフィール"}, "ruby": [], "gloss": []}

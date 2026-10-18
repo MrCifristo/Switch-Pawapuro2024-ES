@@ -1,8 +1,8 @@
 {
- "units": 276236,
- "unique": 216432,
+ "units": 276123,
+ "unique": 216379,
  "excluded": {
-  "rdb": 1586
+  "rdb": 1699
  },
  "by_section": {
   "exe": {
@@ -21,13 +21,13 @@
    "chars_jp_unique": 111242
   },
   "rdb": {
-   "units": 53600,
-   "unique_jp": 33252,
-   "chars_jp_unique": 187466
+   "units": 53487,
+   "unique_jp": 33198,
+   "chars_jp_unique": 187229
   }
  },
- "unique_chars_jp": 2372218,
- "unique_with_maxb": 177249,
- "unique_multiline": 1580,
- "unique_with_specs": 1037
+ "unique_chars_jp": 2371990,
+ "unique_with_maxb": 177196,
+ "unique_multiline": 1573,
+ "unique_with_specs": 1036
 }

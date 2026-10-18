@@ -32,6 +32,11 @@ count when > 1 · `k` kind · `c` context `"prev ‖ next"` (or the data file) �
 Placeholders and tags are not listed: keep every `%…` and `<TAG>` that appears in `jp`.
 Output in compact mode: `{"i": 1, "en": "..."}`.
 
+**Retry batches** add `d` (your previous translation) and `e` (why the validator rejected it, with
+the exact limit, e.g. `17 bytes, máximo 14: acortar 3` = "17 bytes, max 14: shorten by 3"). Write a
+corrected translation that fixes `e` while keeping the meaning; shorten by rephrasing or standard
+abbreviations, never by cutting words in half.
+
 ## Output
 
 Write a JSONL file, one line per input item, same order:
