@@ -52,3 +52,29 @@ DeepSeek: precios de la página oficial (sin fecha de vigencia); calidad no eval
   reconstruyendo el STRING chunk, ARCHITECTURE §4.2), no traducción por LLM.
 - **Textos multilínea:** el inglés no cabe en el mismo número de líneas en ~6 % de los casos;
   el reintento debe pedir resumir con el límite en px.
+
+## Ronda 2 — prompt v2, formato compacto y revisión (2026-10-17)
+
+Cambios: guía v2 (`EN_TRANSLATOR.md` → "Common mistakes to avoid", sacada de los errores de Haiku),
+formato compacto (`tools/en/compact.py`, −39 % de entrada), revisor (`docs/EN_REVIEWER.md`) que
+solo devuelve lo que cambia. Mismo juez ciego (Fable 5.1), mismos 150 textos, 6 candidatos.
+Sonnet y Opus son los de la ronda 1 (prompt v1, formato completo) como referencia.
+
+| Variante | Válidas | Media | ≤ 2 | Notas 5 | Diálogo | Interfaz | Técnico | Tokens sesión |
+|---|---|---|---|---|---|---|---|---|
+| Sonnet 5.5 (r1) | 94 % | 4.45 | 1 | 82 | 4.44 | 4.46 | 4.42 | 121 k |
+| Opus 5.5 (r1) | 94 % | **4.52** | 3 | 91 | **4.67** | 4.40 | 4.42 | 118 k |
+| Haiku 5.5 v2 | 94 % | 4.30 | 4 | 69 | 4.42 | 4.24 | 4.11 | 136 k |
+| Haiku v2 + revisión selectiva Sonnet | 94 % | 4.31 | 4 | 70 | 4.45 | 4.24 | 4.11 | +71 k |
+| Haiku v2 + revisión completa Sonnet | 94 % | 4.32 | 4 | 71 | 4.44 | 4.27 | 4.11 | +83 k |
+| Sonnet 5.5 esfuerzo bajo (compacto, v2) | 94 % | 4.31 | 1 | 67 | 4.20 | 4.40 | 4.32 | 92 k |
+
+Diálogo = sentence + mylife + multiline · Interfaz = label_exe + ui_rdb + ability · Técnico = specs + tags.
+
+Conclusiones:
+- **La guía v2 sube mucho a Haiku**: 3.83 → 4.30, y en diálogo iguala a Sonnet (4.42 vs 4.44).
+- **La revisión no aporta**: los revisores cambiaron 9/300 y 6/170 textos, no corrigieron ninguno
+  de los 19 rechazos del validador, y la media apenas se mueve (+0.01–0.02). Descartada como paso
+  general; las violaciones de reglas las atrapa el validador y vuelven al traductor con el límite.
+- **Esfuerzo bajo perjudica a Sonnet en diálogo** (4.44 → 4.20) aunque ahorra ~24 % de tokens.
+- Opus sigue siendo el mejor en diálogo (4.67).

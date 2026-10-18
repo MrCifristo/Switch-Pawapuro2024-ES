@@ -24,6 +24,14 @@ A JSONL batch file, one item per line:
 - `gloss`: glossary entries contained in `jp` as `[jp, en, en_short]`. Use them. Use `en_short`
   when the full form would break `maxb`.
 
+### Compact format (when the batch lines have `i` instead of `key`)
+
+`i` index · `jp` source · `max` max characters (already `maxb - 1`; absent = no limit) · `ln` line
+count when > 1 · `k` kind · `c` context `"prev ‖ next"` (or the data file) · `r` readings
+`base=reading` · `g` glossary `[jp, en]` (already the short form when there is a limit).
+Placeholders and tags are not listed: keep every `%…` and `<TAG>` that appears in `jp`.
+Output in compact mode: `{"i": 1, "en": "..."}`.
+
 ## Output
 
 Write a JSONL file, one line per input item, same order:
@@ -63,6 +71,24 @@ No comments, no extra fields, nothing else in the file.
 - Concise. UI labels and menu items short and in Title Case; sentences in sentence case.
 - Baseball terminology as used in the US (RBI, ERA, walk-off, pinch hitter), except Japan-specific
   concepts (Koshien, Climax Series).
+
+## Common mistakes to avoid (v2, from the model evaluation)
+
+- **UI/system messages ending in 〜します / 〜できます** are instructions or descriptions, not the
+  speaker's plans: imperative or impersonal, never "I'll …" or a gerund.
+  `「怪童」を習得します` → `Learn "Prodigy"` (not `Learning "Prodigy"`).
+  `スタミナがなくなるまで投げさせます` → `Keeps them pitching until their Stamina runs out.`
+- **Tags count toward the byte limit.** `(<RED>日<WHITE>)` with maxb 17 → `(<RED>Su<WHITE>)`.
+  Count every character of the whole string, tags included, before writing it.
+- **Day-of-week and calendar pieces:** `日月火水木金土` in parentheses or date lists are weekdays
+  (`土` = Sat, `日` = Sun), not words (`土` is not "Dirt").
+- **Fragments keep their joints.** If `jp` starts or ends with punctuation or a particle that
+  attaches to a neighbor (`」を…`, `…から`, `がないので`), keep the matching English joint: the
+  closing quote, a leading space, a trailing space, a dash. `がないので` → ` is lacking, so`.
+- **Templates with gaps:** when values are inserted around the text (`成長タイプがからになった`),
+  `から` / `に` mark "from … to …"; don't read から as 空 ("empty").
+- **Known characters:** use the reading from `gloss` or `ruby`; don't guess a different
+  romanization of a name that appears there.
 
 ## Special cases
 

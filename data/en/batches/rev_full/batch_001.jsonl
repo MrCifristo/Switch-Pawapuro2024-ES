@@ -1,0 +1,100 @@
+{"i":1,"jp":"%s高校から%sと%sが指名される","k":"specs","c":"%s、粘り及ばず敗退 ‖ 讃えよ　誇りし我が母校","d":"%s High: %s and %s drafted"}
+{"i":2,"jp":"Ｓランクイベント","max":23,"k":"label_exe","c":"パワスポ・もうすぐトレード締め ‖ ザコ女アナウンサー","d":"S-Rank Event"}
+{"i":3,"jp":"干城","max":5,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Kanjo"}
+{"i":4,"jp":"ねえ、ライブに行かない？","k":"sentence","c":"どうだ、よかっただろ？ ‖ ウチ、センターの子が一番推しなんだ！","d":"Hey, wanna go to the live show?"}
+{"i":5,"jp":"メインポジションの守備適性アップ練習をします。","max":68,"k":"sentence","c":"二塁手の練習をします。 ‖ 積極的に盗塁をするようになる。","d":"Practice to raise defensive aptitude at main position."}
+{"i":6,"jp":"そこに見えてるカフェに寄らない！？","max":50,"k":"sentence","c":"やったぜ。 ‖ あなたは何にするー？","d":"Let's stop at that cafe over there!?"}
+{"i":7,"jp":"男性女性とか別に関係ないですから。","k":"sentence","c":"手間をかけました。 ‖ コーチは安心したようだった。","d":"Male or female, it doesn't matter at all."}
+{"i":8,"jp":"まさか幽霊でやんすか！？","k":"mylife","c":"声まで聞こえだした！ ‖ 成仏してほしいでやんす～！","r":["幽霊=ゆうれい"],"d":"No way, a ghost...yansu!?"}
+{"i":9,"jp":"１枚の合格通知が目の前に何とすべり込みでプロ入りできた！","k":"mylife","c":"もうダメかと思ったそのとき、プロ入りカードがキラリと輝いた。 ‖ だんだん気分が落ち着いてきた・・・超ノリノリ状態が終わった。","d":"A single acceptance letter appeared before my eyes, and I barely slid in to go pro!"}
+{"i":10,"jp":"「強心臓」を習得します","k":"ability","c":"「ギアチェンジ」を習得します ‖ 「広角砲」を習得します","g":[["強心臓","Lion Heart"]],"d":"Learn \"Lion Heart\""}
+{"i":11,"jp":"「怪童」を習得します","k":"ability","c":"変化球ＵＰ（↙） ‖ 「カット打ち」を習得します","g":[["怪童","Prodigy"]],"d":"Learn \"Prodigy\""}
+{"i":12,"jp":"宮内","max":5,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Miyau"}
+{"i":13,"jp":"　主人公たちとの勝負を経て、その無念は昇華され、　クイーンココロは再び眠りについたのだった・・・きっと満足していると思います！","k":"mylife","c":"　海の魔物セイレーンの歌声によって　沈められた船に乗っていた ‖ 私の中で眠るクイーンも、きっと満足していると思います！","d":"After facing the protagonists, her regrets were laid to rest, and Queen Kokoro fell back into slumber... I'm sure she's satisfied!"}
+{"i":14,"jp":"龍美","max":5,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Tatsu"}
+{"i":15,"jp":"ずっと祖父の","k":"label_exe","c":"これを打てたら、オレはもっと強くなれるぞ！ ‖ キミとはスイーツ食べ歩きフレンドっていうだけで、","d":"Ever since Grandpa's"}
+{"i":16,"jp":"綾辺","max":5,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Ayabe"}
+{"i":17,"jp":"投手が何試合も連投したり、野手がフルイニング出場を続けると疲労とは別に蓄積疲労という赤いメーターがたまります。","k":"mylife","c":"疲労は調子やケガのしやすさなどに影響するのでベテラン選手や回 ‖ 蓄積疲労は普通に日を進めるだけでは回復せず、一定期間試合に出","g":[["投手","Pitcher"]],"d":"If a pitcher pitches in many games in a row, or fielders keep playing full innings, a red meter called Accumulated Fatigue builds up apart from normal fatigue."}
+{"i":18,"jp":"忠宏","max":5,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Tadah"}
+{"i":19,"jp":"応援曲データに空きがありません。\n「サウンド」の「応援曲作成」から\n「消す」を選び、応援曲データの\n空きを作って下さい。","ln":4,"k":"multiline","c":"劇的なサヨナラ勝ちを収めているようです。 ‖ 操作方法などを設定できます。","d":"No free slots for cheer song data.\nGo to Sound > Create Cheer Song,\nselect Delete, and free up\nspace in the cheer song data."}
+{"i":20,"jp":"い、いや、大丈夫だ。","k":"mylife","c":"実にリアルだ。 ‖ 私は頼れる警察官、この程度、恐れるわけにはいかない！","r":["大丈夫=だいじょうぶ"],"d":"N-no, I'm fine."}
+{"i":21,"jp":"大詰／おおづ","max":17,"k":"label_exe","c":"彼女がいる？ ‖ 決勝まで来られたね・・・","d":"Finals/Oozu"}
+{"i":22,"jp":"%d億円あれば、ここに別荘を建てられるらしい。","max":64,"k":"specs","c":"そろそろ設備は揃っただろうか。 ‖ アオダモは成長しているだろうか。","d":"Apparently, %d oku yen could build a villa here."}
+{"i":23,"jp":"もう１度だけわがままを言わせてもらった。","max":59,"k":"sentence","c":"氏と言えば、鉄人の愛称で ‖ 来年は今年以上にがんばって、","d":"I got to make one more selfish request."}
+{"i":24,"jp":"互井","max":8,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Tagai"}
+{"i":25,"jp":"雑巾がけの効果は絶大だな！","max":38,"k":"sentence","c":"増した気がするよ。 ‖ ハッ、おっとそういや日本のベースボールは","d":"Wiping floors really paid off!"}
+{"i":26,"jp":"くん・・・それに、自分で気づいてない？","k":"mylife","c":"オレはさんがさんだから大事なんだ！ ‖ さんはオレが質問する前に、自分から話しかけてくれることも多い","d":"-kun... And you haven't noticed yourself?"}
+{"i":27,"jp":"今日からセ・リーグが開幕です。","k":"sentence","c":"今日は自由契約選手採用の日です。 ‖ 打点王タイトルを獲得しました。","g":[["セ・リーグ","Central League"]],"d":"The Central League opens today."}
+{"i":28,"jp":"オレは自分のことに集中するか。","max":44,"k":"sentence","c":"まさか、体の正面でボールを ‖ パーフェクトだよ。","d":"I'll just focus on my own game."}
+{"i":29,"jp":"桝田","max":5,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Masud"}
+{"i":30,"jp":"全然捕まらないでやんす。","k":"mylife","c":"だ、ダメでやんす～。 ‖ 大はしゃぎしてる・・・鬼ごっこでもしてるつもりなのかも。","r":["捕=つか"],"d":"Can't catch them at all, yansu."}
+{"i":31,"jp":"まぁ、オレには関係ないか。","max":38,"k":"sentence","c":"練習がんばってね！ ‖ バレンタインのお返し。","d":"Well, it's none of my business."}
+{"i":32,"jp":"限定グッズなどの企画が行われ、自分のファンが集まってくれている。","k":"mylife","c":"日程はかなり前から決まっているので、その選手が試合に出るとは ‖ 今日ってのプレイヤーズデーなんだよな。","r":["限定=げんてい","企画=きかく","行=おこな","自分=じぶん","集=あつ"],"d":"Limited goods events are held, and my fans are gathering."}
+{"i":33,"jp":"世那","max":82,"k":"ui_rdb","c":"スティーブンソン ‖ 柘植","d":"Sena"}
+{"i":34,"jp":"と一緒に、へ行った。","k":"mylife","c":"一緒に行きましょうよ。 ‖ この間、いいを見つけたんだ！","r":["一緒=いっしょ"],"d":"Went with , to ."}
+{"i":35,"jp":"特賞／とくしょう","max":23,"k":"label_exe","c":"いいのか？　恩に着るぜ！ ‖ 強制熱血","d":"Special Prize/Tokushou"}
+{"i":36,"jp":"「ディレイドアーム」を習得します","max":47,"k":"ability","c":"「超投打躍動」を習得します ‖ 「内角無双」を習得します","g":[["ディレイドアーム","Delayed Arm"]],"d":"Learn \"Delayed Arm\""}
+{"i":37,"jp":"その選考理由をお伝えするッス！","k":"sentence","c":"オンライン大会にエントリーすると ‖ 安定した守備が評価されて、","d":"Let me tell you the reason for that selection, ssu!"}
+{"i":38,"jp":"お肉ばっかり食べてたでしょ。","max":41,"k":"sentence","c":"今のうちに必要な肉の量を計算しておくわ。 ‖ 今ならいくらでも食べられそうです！","d":"You were only eating meat, weren't you?"}
+{"i":39,"jp":"オレも高校時代は甲子園大会に出たな。","k":"sentence","c":"さんと高校球児の合同練習を見にいった。 ‖ 新人が入部して新たなチームでスタートですわ。","g":[["甲子園","Koshien"]],"d":"I played in the Koshien tournament in my high school days too."}
+{"i":40,"jp":"下克上！%s進出なるか！","max":31,"k":"specs","c":"パリーグ ‖ %s　決勝Ｔ","d":"Upset! Will %s advance?"}
+{"i":41,"jp":"あったけど・・・","max":23,"k":"label_exe","c":"もうひとつだけ言っていいか？ ‖ 分っかりましたー！！","d":"There was, though..."}
+{"i":42,"jp":"追川","max":6,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Oikawa"}
+{"i":43,"jp":"戦国時代からやってきたくの一。\n忍法「サクラフブキ」は強力だが\nすぐにバテてしまうのが弱点。","max":133,"ln":3,"k":"multiline","c":"オクトスモークを決め球とする女子投手。\n普段は金と権力で周り ‖ 知性派を自称する戦略・戦術マニア。\n作戦好きで、立てる作戦自","d":"A kunoichi from the Sengoku era.\nHer ninjutsu, Sakura Fubuki, is strong but\ntires out quickly, which is her weakness."}
+{"i":44,"jp":"真木柱","max":10,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Makibas"}
+{"i":45,"jp":"初野　歩","max":11,"k":"label_exe","c":"「新島 早紀(高校)」の ‖ [サンタ]橘　みずき","d":"Hatsuno Ayu"}
+{"i":46,"jp":"折岡","max":7,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Orioka"}
+{"i":47,"jp":"最新のデータが見つかりました。\nメイン画面へ移動します。","max":81,"ln":2,"k":"multiline","c":"【打】蛇島桐人２ ‖ 更新はありません","d":"Latest data found.\nMoving to the main screen."}
+{"i":48,"jp":"もいよいよ準決勝です！","k":"mylife","c":"全世界の注目が集まります！ ‖ と、どちらが決勝へコマを進めるのか！","d":"...The semifinals are finally here!"}
+{"i":49,"jp":"風薙豹","max":8,"k":"label_exe","c":"水野魔太郎 ‖ 覆水武明","d":"Kazanagi"}
+{"i":50,"jp":"栄冠ナインのデータ全てが削除されますがよろしいですか？\n　・栄冠ナインのプレイデータ\n　・選手村＆街の人々\n　・卒業アルバム\n　・日本地図\n　・ヘルプ情報など","ln":6,"k":"multiline","c":"でなくなった ‖ カーブ方向の第２球種を覚えます。","g":[["栄冠ナイン","Eikan Nine"],["ヘルプ","Help"]],"d":"Delete all Eikan Nine data? Are you sure?\n  - Eikan Nine play data\n  - Village & townspeople\n  - Graduation album\n  - Japan map\n  - Help info, etc."}
+{"i":51,"jp":"「逆襲」を習得します。","max":32,"k":"ability","c":"「対変化球○」を習得します。 ‖ 「渾身の決勝打」を習得します。","g":[["逆襲","Rally"]],"d":"Learn \"Rally\"."}
+{"i":52,"jp":"なディナーってやつですか？","max":38,"k":"sentence","c":"あ、これアタシが気になってたやつです！ ‖ いってことですかー！？","d":"Is that the fancy dinner thing?"}
+{"i":53,"jp":"白根","max":8,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Shirane"}
+{"i":54,"jp":"ルーアつゆはアイリューコやっぱりやめるエラー！！","k":"mylife","c":"・・・でも誰と遊ぼうかな？ ‖ デート出来る女の子がいません！！","g":[["エラー","Errors"]],"d":"Ruaa Tsuyu wa Airyuko, quit after all! Errors!!"}
+{"i":55,"jp":"「精神的支柱」を習得します","k":"ability","c":"「プレッシャーラン」を習得します ‖ ４５０本塁打","g":[["精神的支柱","Pillar of Strength"]],"d":"Learn \"Pillar of Strength\""}
+{"i":56,"jp":"長きに渡る眠りから目覚めた、女吸血鬼。\n貴族的な振る舞いを見せるが、その年齢は\n人間に換算するとまだまだ少女のようだ。","max":172,"ln":3,"k":"multiline","c":"エミリ ‖ 日和　ミヨ","d":"A female vampire who woke from a long sleep.\nShe acts like a noblewoman, but in human years\nshe's still just a young girl."}
+{"i":57,"jp":"自分の獲得スコアが１．５倍になり\n全員のパワーが上がります。※自動発動","max":102,"ln":2,"k":"multiline","c":"完全試合継続中 ‖ ナイスバッティング！\n\n今、動かしたカーソルを【ミートカーソ","g":[["パワー","Power"]],"d":"Your acquired score is multiplied by 1.5\nand everyone's Power goes up. *Auto-activates"}
+{"i":58,"jp":"これを食べて、大活躍しちゃってくださいっ！","k":"mylife","c":"今日はのために、おいしいものを用意したんですよっ。 ‖ プレゼントを持ってきたんですっ。","r":["食=た","大活躍=だいかつやく"],"d":"Eat this and go out there and be a superstar!"}
+{"i":59,"jp":"このままセーブをせずに終了しますか？\n<RED>※セーブをせずに終了した場合、\n栄冠ナインプレイデータに\nペナルティが発生します。","max":178,"ln":4,"k":"tags","c":"栄冠ナインのゲーム設定を変更します。 ‖ おまかせで新たに球種を覚えます。","g":[["栄冠ナイン","Eikan 9"],["セーブ","SV"]],"d":"Quit without saving?\n<RED>*If you quit without saving,\nyour Eikan Nine play data\nwill be penalized."}
+{"i":60,"jp":"正解したご","max":14,"k":"label_exe","c":"きゅんの自伝 ‖ きゅんはもっと","d":"Right answer"}
+{"i":61,"jp":"れる","max":5,"k":"label_exe","c":"カンペキナあいてむノ開発ニ成功シマシタ！\n医学ガマタ一歩前進 ‖ %d点差と","d":"Able"}
+{"i":62,"jp":"(<BLUE>土<DC>)","max":14,"k":"tags","c":"盗塁死 ‖ 応援曲","d":"(<BLUE>Sa<DC>)"}
+{"i":63,"jp":"喫茶店で、\n変装した彼女と出会った。","max":51,"ln":2,"k":"multiline","c":"奥居と合コンを開いてみよう ‖ 彼女が出演しているテレビ番組に\n生出演した。","d":"At a cafe,\nI met my girlfriend in disguise."}
+{"i":64,"jp":"ウチ、また相手はんとお話ししてきてんけど、なんや意外にみなさん話せるお人やわぁ。","k":"mylife","c":"うおー！！ ‖ なんや気ぃつこてくれはりそうな雰囲気やったわぁ。","d":"I talked with the other side again, and honestly, everyone's easy to talk to, y'know?"}
+{"i":65,"jp":"そーぷらんど","max":17,"k":"label_exe","c":"すぺるま ‖ だっち","d":"Soupland"}
+{"i":66,"jp":"クライマックス順位：%d位","max":34,"k":"specs","c":"%sが%d歳の誕生日 ‖ 練習を設定する選手を選んでください。（","d":"Climax Standing: %d place"}
+{"i":67,"jp":"石徳","max":7,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Ishito"}
+{"i":68,"jp":"「あばたボール」を習得します","max":41,"k":"ability","c":"「カーブ」を習得します ‖ 「ブレッドシュート」を習得します","g":[["あばたボール","Abata Ball"]],"d":"Learn \"Abata Ball\""}
+{"i":69,"jp":"スライダー方向変化レベルが%d増えました。","max":58,"k":"specs","c":"コーチ潜在能力獲得アイテム見極め ‖ 所持金が不足しているため選択できません。","g":[["スライダー","Slider"]],"d":"Slider movement level increased by %d."}
+{"i":70,"jp":"ここを通すわけにはいかないわね！","max":47,"k":"sentence","c":"二度と出来ない気がします・・・ ‖ おっそいわーーーー！！","g":[["はい","Yes"]],"d":"I can't let you through here!"}
+{"i":71,"jp":"尚昭","max":5,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Naoak"}
+{"i":72,"jp":"元長","max":7,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Motona"}
+{"i":73,"jp":"奥村　光舟","max":14,"k":"label_exe","c":"「天宮　コノハ」の ‖ 「天久　光聖」の","d":"Okumura Koshu"}
+{"i":74,"jp":"横倉","max":7,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Yokoku"}
+{"i":75,"jp":"いいぜ、仲間になってやる。","max":38,"k":"sentence","c":"ただじゃ帰さねえぞ、そこに直りな！！ ‖ このまま","d":"Fine, I'll join you guys."}
+{"i":76,"jp":"攻守で優秀な能力を見せつける遊撃手。\n大学球界トップクラスの実力を誇るものの\nその高すぎるプライドと言動が難点だ。","ln":3,"k":"multiline","c":"本場あんこ ‖ チャレンジャーズの快進撃に心動かされ、\n自身も生まれ変わる必","g":[["遊撃手","Shortstop"]],"d":"A shortstop who shows off excellent offense and defense.\nProud of top-class skill in college baseball,\nbut his sky-high pride and attitude are his flaws."}
+{"i":77,"jp":"キャッチャーが%d","max":22,"k":"specs","c":"一筋 ‖ 弾道4の人数%d以下","g":[["キャッチャー","Catcher Lead"]],"d":"Catchers: %d"}
+{"i":78,"jp":"すまないが別れてくれ。","k":"mylife","c":"今のお前といると、自分がわからなくなってしまう。 ‖ なあ・・・最近のお前は少し冷たくないか？","r":["別=わか"],"d":"Sorry, but let's break up."}
+{"i":79,"jp":"すことが多い","max":17,"k":"label_exe","c":"れていたランナーは元々いた ‖ られる三角形の優勝旗のこと","d":"often"}
+{"i":80,"jp":"成宮とバッテリーを組む稲城実業の捕手。\n努力を重ね成宮も認める相棒に。成宮の為\nに考えたネタはよくダメ出しされている。","ln":3,"k":"multiline","c":"とってもパワフルな、ロボット外野手。\n両側頭部にドリルが付い ‖ 天才と称される市大三高のエース。強気の\n投球スタイルで落差の","g":[["捕手","Catcher"]],"d":"The catcher from Inagi Jitsugyo who forms a battery with Narumiya.\nThrough hard work, he became a partner Narumiya acknowledges.\nHis gags meant for Narumiya are often shot down."}
+{"i":81,"jp":"設定した応援曲は本プレイ中のみ有効です。\n試合中に応援曲を再生するには「ＢＧＭ設定」から各試合の設定を\n「設定した応援曲を再生」に変更してください。","max":217,"ln":3,"k":"multiline","c":"すでにコツをつかんでいます。 ‖ 感謝するのじゃー！","g":[["設定","Setup"]],"d":"The cheer song you set is valid for this play session only.\nTo play cheer songs during a game, change each game's BGM Setup\nto \"Play Set Cheer Song\"."}
+{"i":82,"jp":"さん・・・・・・","max":23,"k":"label_exe","c":"あざーーーッス！ ‖ 火を見るより明らかだった・・・","d":"-san..."}
+{"i":83,"jp":"おるがずむ","max":14,"k":"label_exe","c":"おっぱぃ ‖ すけこまし","d":"Orgasm"}
+{"i":84,"jp":"輝之","max":5,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Teruy"}
+{"i":85,"jp":"捕手にはデータ収集は必須ですからね。","max":53,"k":"sentence","c":"キミはたしか１軍正捕手の ‖ さんはピンチになると","g":[["捕手","C"]],"d":"Data collection is a must for catchers, you know."}
+{"i":86,"jp":"伊木","max":5,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Iki"}
+{"i":87,"jp":"スクリューの本","max":20,"k":"label_exe","c":"「ツーシームファスト」を習得します ‖ 「完全燃焼」を習得します","g":[["スクリュー","Screwball"]],"d":"Screwball Book"}
+{"i":88,"jp":"%d年連続４０ホールドポイント","max":40,"k":"specs","c":"チームの方針を設定します。 ‖ アナル","g":[["ホールド","HLD"]],"d":"%d straight years, 40 HLD"}
+{"i":89,"jp":"少しはトレーニングっぽいことでもしますか？","max":62,"k":"sentence","c":"野球部ですし、 ‖ くん、プールに行きましょ！","d":"Want to do some training or something?"}
+{"i":90,"jp":"ナイスピッチング！\n\n試合では様々なコースに投球し、打者に\n的を絞らせないことが重要です。","ln":4,"k":"multiline","c":"注目する選手を選択します。 ‖ 打たれたらすぐにLスティックを打球の方向に倒しましょう。\n ","d":"Nice pitching!\n\nIn games, it's important to pitch to various spots\nso batters can't focus on one target."}
+{"i":91,"jp":"翔汰","max":8,"k":"label_exe","c":"翔生 ‖ そら","d":"Shota"}
+{"i":92,"jp":"　時には呼んでもらえることもあるのだとか。","max":62,"k":"sentence","c":"自分の名前が聞こえたんで、呼ばれたかと思って。 ‖ すんなり打ち取られちゃう。","d":"Sometimes they even get called, apparently."}
+{"i":93,"jp":"勲男","max":5,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Isao"}
+{"i":94,"jp":"克司","max":5,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Katsu"}
+{"i":95,"jp":"はないが勝つのはオレたちだ！","max":41,"k":"sentence","c":"こっちもだ、負けないぞ！ ‖ でも、いい勝負だったぜ！","d":"Maybe not, but we're the ones who win!"}
+{"i":96,"jp":"＆%d勝到達","max":13,"k":"specs","c":"＆%d勝一番乗り ‖ %s %s選手\n%s","d":"& %d Wins!"}
+{"i":97,"jp":"民平","max":7,"k":"ui_rdb","c":"NAME_DIC.CHK","d":"Tamihei"}
+{"i":98,"jp":"選手調子を指定しません。","k":"sentence","c":"投球の強さを「ふつう」にします。 ‖ 他のスターティングオーダーの選手です\nあきにすることはできま","d":"Player condition is not specified."}
+{"i":99,"jp":"、さっき、送球が","max":23,"k":"label_exe","c":"いいとこ見せなきゃな！ ‖ それを見て、勝手に学ばせてもらうよ。","g":[["送球","Throw"]],"d":", earlier, the throw"}
+{"i":100,"jp":"われていて、","k":"label_exe","c":"はそう ‖ ければ","d":"being called,"}

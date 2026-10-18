@@ -1,0 +1,57 @@
+{"i":1,"jp":"野球部の練習になれてきたようだ。","max":47,"k":"sentence","c":"みんなちょっぴり陽気になった。 ‖ もうすぐ１年生が入ってくる。","d":"They seem to be getting used to practice."}
+{"i":3,"jp":"%s 第%d試合","max":13,"k":"specs","c":"サクセスプロ野球12球団データ ‖ 外野手","d":"%s Game %d"}
+{"i":4,"jp":"仲良く２人でがんばるんだぞ。","k":"mylife","c":"プロポーズのときから応援していたよ。 ‖ 先輩、機長、ありがとうございます！","r":["仲良=なかよ"],"d":"Be good to each other and do your best, you two."}
+{"i":6,"jp":"「好き」って気持ちは理屈じゃないんだね。","k":"mylife","c":"はー・・・相手のカッコ悪い姿を見ても結婚したいと思うものなん ‖ 理解・・・できませんわ。","r":["理屈=りくつ"],"d":"Feelings of \"love\" aren't about logic, are they?"}
+{"i":7,"jp":"世界の野球に触れてみたい。","k":"sentence","c":"自分の野球人生を考えて、 ‖ アレンジ書き出し","d":"I want to experience baseball around the world."}
+{"i":8,"jp":"け、結婚・・・！？","k":"mylife","c":"・・・わ、私とがけ、結婚・・・！？ ‖ これって・・・プロポーズですか！？","r":["結婚=けっこん"],"d":"M-marriage...!?"}
+{"i":9,"jp":"アベレージヒッター人数%d人以下","max":43,"k":"specs","c":"ミート%d以下 ‖ シーズンサヨナラ安打","g":[["アベレージヒッター","Average Hitter"]],"d":"Average Hitter count: %d or less"}
+{"i":13,"jp":"メインポジションを変更します。","max":44,"k":"sentence","c":"守備力が１ダウンします。 ‖ 盗塁がダウンしました。","d":"Changes the main position."}
+{"i":16,"jp":"早くグラウンドに行こう！","max":35,"k":"sentence","c":"こんな大事な日に部室で ‖ 一言でスパッと決められていいね・・・","d":"Let's head to the field already!"}
+{"i":23,"jp":"されたから、明日も元気に練習できるね！","k":"sentence","c":"いいね、そうしようか。 ‖ はは、そんなの","d":"Since that's settled, we can practice again tomorrow, too!"}
+{"i":25,"jp":"チームメイトと\n料亭『加賀美』を訪れた。","max":57,"ln":2,"k":"multiline","c":"怪しい視線 ‖ おもてなし","d":"Visited the ryotei 'Kagami'\nwith teammates."}
+{"i":30,"jp":"さまざまなグッズがあるので、開発できるようになる条件を見つけてみてください。","k":"mylife","c":"さらに、グッズの発売後にその選手が試合で活躍した場合には、ボ ‖ 所持金を確認しながら、購入するかどうか検討しましょう。","d":"There are all kinds of goods, so try to find the conditions needed to develop them."}
+{"i":32,"jp":"%s%d年ぶり甲子園出場なるか","k":"specs","c":"校章・旗デザインを設定します ‖ %s、格上の%s校破る","g":[["甲子園","Koshien"]],"d":"%s returns to Koshien after %d years?"}
+{"i":35,"jp":"うん、いくらでも待つよー。","max":38,"k":"sentence","c":"お前が今覚えている ‖ 雲見て待ってるからー。","d":"Yeah, I'll wait as long as it takes."}
+{"i":36,"jp":"今回は特別日本一バージョンだ。","max":44,"k":"sentence","c":"くんは何やら、思うところがあるようだった。 ‖ やっておかないといけないこと？","d":"This time it's the special Japan Champs version."}
+{"i":39,"jp":"%d点を先制","max":13,"k":"specs","c":"でる ‖ 勝ち越しの%d点を奪","d":"Lead by %d"}
+{"i":41,"jp":"ゆっくり昼寝がしたいな。","max":35,"k":"sentence","c":"それで、何をするの？ ‖ 緑はやはりリラックス効果がありますね。","d":"I'd like a nice leisurely nap."}
+{"i":42,"jp":"入団会見で面白い選手が来たって話題になっていたんだったな。","k":"mylife","c":"スマン、スマン。 ‖ やあ、キミが・・・・・・・・・そう、くんだ！","r":["入団会見=にゅうだんかいけん","面白=おもしろ","選手=せんしゅ","来=き","話題=わだい"],"d":"Wasn't there talk about that interesting player who showed up at the press conference?"}
+{"i":43,"jp":"野球に悩む人がいれば、駆けつける味方。\nその正体は早川あおい。本人はあくまで、\n別人として振る舞っている。","ln":3,"k":"multiline","c":"郡司 ‖ 宮田","g":[["早川あおい","Hayakawa Aoi"]],"d":"An ally who rushes to help anyone troubled by baseball.\nHer true identity is Hayakawa Aoi. She insists she's\nacting as a different person."}
+{"i":44,"jp":"青色のパネルに止まると、チームに\nとってプラスになるイベントが\n起こります。\n積極的に狙っていきましょう。\n\n\n\n\n\n\n","max":159,"ln":11,"k":"multiline","c":"スケジュール進行について ‖ チーム頭文字を設定します","d":"Landing on a blue panel triggers an event\nthat benefits your team.\n\nBe sure to aim for them actively!"}
+{"i":45,"jp":"勉強に持ってこいのお店だよね。","max":44,"k":"sentence","c":"あ、注文するのを忘れていたわ。 ‖ するかもしれませんけど～。","d":"This place is perfect for studying, right?"}
+{"i":48,"jp":"采配ズバリ！%s代打起用にこたえる","k":"specs","c":"%sが%d回%d失点の好投みせる ‖ %s 勝利決める","d":"Bold Call! %s's pinch hit pays off"}
+{"i":51,"jp":"レイヴン本社でやんすよ！","max":35,"k":"sentence","c":"というわけだァ！ ‖ 爆睡／ばくすい","d":"At Raven HQ, yansu!"}
+{"i":54,"jp":"%sの性格が%sになった。","max":30,"k":"sentence","c":"全員の体力が２回復した。 ‖ ポーカーフェイスになった。","d":"%s's personality became %s."}
+{"i":56,"jp":"ＰＰは、各モードをプレイすることで獲得できます。","max":71,"k":"sentence","c":"メタヤンシーが１００％以上だと、練習時に ‖ ぜひ挑んでみましょう！","d":"PP can be earned by playing each mode."}
+{"i":57,"jp":"本当に宇宙遊泳をしてみたかったでやんすねえ。","max":65,"k":"sentence","c":"そっか、「 ‖ ナメんじゃないよ！","d":"So you really wanted to try space swimming, yansu, huh?"}
+{"i":58,"jp":"『器材で上げることのできるＬＶ』\nと『土で上げることのできるＬＶ』\nが合わさって『グラウンドＬＶ』に\nなります。\n一方を最高の状態にしただけでは\nグラウンドＬＶはＭＡＸには\nなりません。\n\n\n\n","max":270,"ln":11,"k":"multiline","c":"タイヤ ‖ 起用方法の設定をします","d":"'Equipment LV' and 'Soil LV' combine to form\n'Ground LV'.\nMaxing just one of them\ndoes not max out Ground LV."}
+{"i":59,"jp":"ねえ、よかったら海に泳ぎに行かない？","k":"sentence","c":"待っててね、動物たち～。 ‖ なあ、海に行かないか？","d":"Hey, want to go swim in the ocean?"}
+{"i":60,"jp":"ナイス選球眼うりゃ、おいっ！","k":"mylife","c":"しゃ～こ～い！ ‖ レーザービーム送球！","g":[["選球眼","Batting Eye"]],"d":"Nice Batting Eye! Hey, you!"}
+{"i":61,"jp":"でもくんだけうらやましいでやんす！","k":"mylife","c":"口を挟む暇もなかったでやんす。 ‖ オイラもたっぷり甘やかされたいでやんすー！","d":"But I'm so jealous of you, -kun, yansu!"}
+{"i":62,"jp":"【厄友】　やくゆう、と読む。","k":"mylife","c":"ヌシらはワレ考案の遊戯、「厄友」にて勝利せねば、この島から出 ‖ 　魔王サッたんが考案した、世にも恐ろしき遊戯。","d":"[Yakuyu] Pronounced 'yakuyu.'"}
+{"i":63,"jp":"%s<L_BLUE>方向<DC>に","max":22,"k":"tags","c":"9周 ‖ 中エ","d":"To %s<L_BLUE>Dir<DC>"}
+{"i":64,"jp":"そうよね・・・ごめんなさい、急にこんな話驚くのも当たり前よね。","k":"mylife","c":"ありがとう、・・・私の気持ちを尊重してくれて。 ‖ と夫婦になって今まで以上にの活躍を願うようになったの。","r":["急=きゅう","話=はなし","驚=おどろ","当=あ","前=まえ"],"d":"Yeah... I'm sorry. Of course you'd be surprised by such sudden news."}
+{"i":66,"jp":"学校の所在地を変更します。<RED>（年に１回変更することができます）","max":94,"k":"tags","c":"はじめからプレイします。 ‖ 中国地区（鳥取、島根、岡山、広島、山口）","d":"Change school location.<RED>(Can be changed once a year)"}
+{"i":67,"jp":"明日、ランニングにつきあってもらえませんか？","max":65,"k":"sentence","c":"おごらないってことはないですよね？ ‖ いえいえ。またあのお店のプリンを買って来て","d":"Could you go running with me tomorrow?"}
+{"i":68,"jp":"オレたちと一緒に遊びに行こうか。","k":"mylife","c":"さぁ、エンジェル。 ‖ それだけは許さん！","r":["一緒=いっしょ"],"d":"Shall we go hang out together?"}
+{"i":69,"jp":"初期設定の１塁ベースコーチ\n「%s」\nは使用されています。","max":78,"ln":3,"k":"multiline","c":"表示するポジションを選択してください。 ‖ ID野球コマンドが使用可能になる。","g":[["設定","Setup"]],"d":"The default first base coach\n'%s'\nis already in use."}
+{"i":70,"jp":"チームごと、および球界全体の歴代最高記録を確認できます。","max":83,"k":"sentence","c":"違います ‖ スペシャルデー設定を設定できるのは自分のチームだけで","d":"You can check all-time best records for each team and the entire league."}
+{"i":72,"jp":"なかなかのツキっぷりだな！","max":38,"k":"sentence","c":"甲子園優勝経験を持つ大物高卒ルーキー、 ‖ のヤツどうしたんだよー！","d":"Quite the lucky streak you've got!"}
+{"i":75,"jp":"チームカテゴリー【%s】限定","max":37,"k":"specs","c":"応援曲をローカル通信で受け取ります。 ‖ \n　対象チーム：プロ野球選抜","d":"Team Category [%s] Only"}
+{"i":76,"jp":"そういうのじゃないからね！","max":38,"k":"sentence","c":"あなたからどうぞー。 ‖ ちゃんと腹から声を出すんですよ。","d":"It's not like that, you know!"}
+{"i":81,"jp":"い改めるのは相手のほうじゃ！","max":41,"k":"sentence","c":"選手、チーム ‖ る上、","d":"It's them who should repent!"}
+{"i":83,"jp":"いや、被験者だとは驚いたな。","max":41,"k":"sentence","c":"他にはおらんのだ！ ‖ ・・・かっこ良くないじゃないか！","d":"No way, you're the test subject?"}
+{"i":85,"jp":"%04u年　%u月　%u日　%02u：%02u更新","max":42,"k":"specs","c":"超人気シナリオ！！ ‖ お気に入りリストから削除できませんでした。","d":"Updated %04u-%u-%u %02u:%02u"}
+{"i":86,"jp":"オレはさんがさんだから大事なんだ！","k":"mylife","c":"さんがＡＩかどうかなんて関係ないよ！ ‖ くん・・・それに、自分で気づいてない？","d":"You're you, -san, and that's why I value you!"}
+{"i":87,"jp":"５億回踏むぞ、つぶれまんじゅう！","k":"mylife","c":"乙女の秘密を覗くとは何事じゃー！ ‖ こんなに広い場所で秘密って・・・ワレは、まだせねばならぬ準備","r":["億=おく"],"d":"I'll step on you 500 million times, you squashed bun!"}
+{"i":89,"jp":"もうすぐ離陸ですよ！ワクワクしますね！","k":"mylife","c":"ちょっと付き合ってほしいんです！ ‖ あ・・・はしゃぎすぎでしたか？","r":["離陸=りりく"],"d":"We're about to take off! I'm so excited!"}
+{"i":90,"jp":"野球部の歴史の重さを感じるでやんすね。","max":56,"k":"sentence","c":"出身のプロ選手はこれで ‖ それではアピール用の写真を","d":"Feels like the weight of baseball club history, yansu."}
+{"i":91,"jp":"\n　　　チームカテゴリー【プロ野球１２球団】のチーム","max":75,"ln":2,"k":"multiline","c":"公式の ‖ 走塁操作：オート","d":"\n      Team from Team Category [Pro Baseball 12 Teams]"}
+{"i":92,"jp":"(<P_BLUE>土<WHITE>)","max":19,"k":"tags","c":"選手特性[ ‖ ビジター試合勝利","d":"(<P_BLUE>Sa<WHITE>)"}
+{"i":93,"jp":"捕球が%d増えました。","max":28,"k":"specs","c":"通算%d奪三振 ‖ コーチ転身したときに育成力がＡになります。","g":[["捕球","Catch"]],"d":"Catch increased by %d."}
+{"i":94,"jp":"どすこい酒造を率いる超重量級エース。\n重い速球は回を追うごとに力を発揮する。\nなぜか『おいどん』『ごわす』と薩摩弁。","ln":3,"k":"multiline","c":"真の男を養成するという仏契大学の総代。\n野球部の剛球エースに ‖ 番堂長児","d":"Super-heavyweight ace leading Dosukoi Brewery.\nHis heavy fastball gains power with each inning.\nFor some reason, he speaks Satsuma dialect with 'Oidon' and 'Gowasu'."}
+{"i":95,"jp":"甘い顔したら負けだ、買わない！","max":44,"k":"sentence","c":"イモを買えば、３回分の恩返しか・・・どうしよう？ ‖ うぎゃおぅーっ！！！","d":"Giving in is losing; I won't buy!"}
+{"i":96,"jp":"それでクヨクヨしておったのか。","max":44,"k":"sentence","c":"おぇ～、すごい味だ・・・ ‖ だから、今のピンチを克服して、はい上がってこい！","d":"So that's why you've been moping, huh?"}
+{"i":97,"jp":"キャンプ中のお忙しい時期にわざわざお電話いただけるなんて！","k":"mylife","c":"まぁ、キャンプ中のお忙しい時期にわざわざお電話いただけるなん ‖ 遠征先からわざわざお電話いただいけるなんて！","r":["忙=いそが","時期=じき","電話=でんわ"],"d":"You called me even though camp is such a busy time!"}
+{"i":99,"jp":"次の試合も楽しみにしてますヨ！","max":44,"k":"sentence","c":"勝負でいかせてもらいまス！ ‖ 次はアタシの打席かー。","d":"Looking forward to the next game too!"}
+{"i":100,"jp":"通算完封回以上、シーズン完封回以上達成！","k":"mylife","c":"回以上訪問した施設が以上達成！ ‖ 評価★以上の交友選手が人以上達成！","g":[["完封","Shutout"]],"d":"Career Shutout milestone and Season Shutout milestone reached!"}
