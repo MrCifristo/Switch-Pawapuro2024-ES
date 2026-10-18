@@ -1,0 +1,8 @@
+{"key": "5e4abbedd64f", "jp": "五竜郭！", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "西宮球場", "next": "赤とんぼ！"}, "ruby": [], "gloss": []}
+{"key": "3ff0b10c5d1f", "jp": "赤とんぼ！", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "五竜郭！", "next": "ワールド！"}, "ruby": [], "gloss": []}
+{"key": "9dfa65a1b867", "jp": "ワールド！", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "赤とんぼ！", "next": "激闘"}, "ruby": [], "gloss": []}
+{"key": "55d55c1ccf9a", "jp": "古代！", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "激　闘", "next": "ガールズ！"}, "ruby": [], "gloss": []}
+{"key": "43e107174f34", "jp": "ガールズ！", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "古代！", "next": "桃鉄"}, "ruby": [], "gloss": []}
+{"key": "fa1d32a9d845", "jp": "巨人！", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "金　剛", "next": "相手が準備中です。\nしばらくお待ちください。"}, "ruby": [], "gloss": [["巨人", "Giants", "Giants"]]}
+{"key": "6a94782d7762", "jp": "相手が準備中です。\nしばらくお待ちください。", "maxb": 64, "lines": 2, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "巨人！", "next": "継承選手デッキ２"}, "ruby": [], "gloss": []}
+{"key": "bfaef2f59209", "jp": "検索タグは何？", "maxb": 67, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "青山太郎くん", "next": "未登録"}, "ruby": [], "gloss": []}

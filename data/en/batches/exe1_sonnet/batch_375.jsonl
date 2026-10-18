@@ -1,0 +1,100 @@
+{"key": "5d68222d7e97", "jp": "投球制限", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "だいれくときゃっち", "next": "とうこん"}, "ruby": [], "gloss": []}
+{"key": "4666e0b40a97", "jp": "とうこん", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "投球制限", "next": "にげだま"}, "ruby": [], "gloss": []}
+{"key": "bb3fcb28ce6e", "jp": "にげだま", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "とうこん", "next": "ぱわー"}, "ruby": [], "gloss": []}
+{"key": "ded031d7d37a", "jp": "ぱわー", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "にげだま", "next": "飛球"}, "ruby": [], "gloss": []}
+{"key": "4571e910578e", "jp": "飛球", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ぱわー", "next": "びじたー"}, "ruby": [], "gloss": []}
+{"key": "db092a0e3d52", "jp": "びじたー", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "飛球", "next": "左キラー（特殊能力）"}, "ruby": [], "gloss": []}
+{"key": "f7478645cca6", "jp": "左キラー（特殊能力）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "びじたー", "next": "ふぃーるでぃんぐ"}, "ruby": [], "gloss": [["左キラー", "Lefty Killer", "Lefty Killer"], ["特殊能力", "Special Ability", "Ability"]]}
+{"key": "9c913bb79510", "jp": "ふぃーるでぃんぐ", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "左キラー（特殊能力）", "next": "フルカウント"}, "ruby": [], "gloss": []}
+{"key": "ff84369997ae", "jp": "フルカウント", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ふぃーるでぃんぐ", "next": "へっどすらいでぃんぐ"}, "ruby": [], "gloss": []}
+{"key": "9d9ed05e1507", "jp": "へっどすらいでぃんぐ", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "フルカウント", "next": "ほーるどぽいんと"}, "ruby": [], "gloss": []}
+{"key": "5bae07a9d08f", "jp": "ほーるどぽいんと", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "へっどすらいでぃんぐ", "next": "まいちーむはい"}, "ruby": [], "gloss": []}
+{"key": "49b924446da5", "jp": "まいちーむはい", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ほーるどぽいんと", "next": "みーとかーそる"}, "ruby": [], "gloss": [["はい", "Yes", "Yes"]]}
+{"key": "84b7b90b93ef", "jp": "みーとかーそる", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "まいちーむはい", "next": "みのがしさんしん"}, "ruby": [], "gloss": []}
+{"key": "00e49e45f2b8", "jp": "みのがしさんしん", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "みーとかーそる", "next": "ハイタッチ会"}, "ruby": [], "gloss": []}
+{"key": "103445727a18", "jp": "ハイタッチ会", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "みのがしさんしん", "next": "悲観という名の予防策"}, "ruby": [], "gloss": []}
+{"key": "27cf5e3ba55e", "jp": "悲観という名の予防策", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ハイタッチ会", "next": "１軍１年オープン戦　試合前"}, "ruby": [], "gloss": []}
+{"key": "34b1611e8969", "jp": "１軍１年オープン戦　試合前", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "悲観という名の予防策", "next": "２年日本シリーズ　試合前"}, "ruby": [], "gloss": [["オープン戦", "Preseason", "Preseason"]]}
+{"key": "50f8b6eec2cc", "jp": "２年日本シリーズ　試合前", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１軍１年オープン戦　試合前", "next": "井野コーチに呼ばれる"}, "ruby": [], "gloss": [["日本シリーズ", "Japan Series", "Japan Series"]]}
+{"key": "a3acc69d78be", "jp": "井野コーチに呼ばれる", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "２年日本シリーズ　試合前", "next": "更新の行方Ｂ"}, "ruby": [], "gloss": []}
+{"key": "daedf1c8a7cb", "jp": "更新の行方Ｂ", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "井野コーチに呼ばれる", "next": "インタビューＤ"}, "ruby": [], "gloss": []}
+{"key": "92490f8cb477", "jp": "インタビューＤ", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "更新の行方Ｂ", "next": "オススメ商品Ａ"}, "ruby": [], "gloss": []}
+{"key": "6f6c0f26d17e", "jp": "オススメ商品Ａ", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "インタビューＤ", "next": "一緒に練習２　投手１ＮＧ"}, "ruby": [], "gloss": []}
+{"key": "e9930d37d771", "jp": "一緒に練習２　投手１ＮＧ", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オススメ商品Ａ", "next": "オリ変２Ａ"}, "ruby": [], "gloss": [["投手", "Pitcher", "P"]]}
+{"key": "0dbf4ddf3237", "jp": "オリ変２Ａ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "一緒に練習２　投手１ＮＧ", "next": "阿畑を尾行Ｄ"}, "ruby": [], "gloss": []}
+{"key": "33a58da8da1d", "jp": "阿畑を尾行Ｄ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オリ変２Ａ", "next": "運命の登板　敗戦"}, "ruby": [], "gloss": []}
+{"key": "240ea1f4a6fd", "jp": "運命の登板　敗戦", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "阿畑を尾行Ｄ", "next": "シーメ行こうかＡ"}, "ruby": [], "gloss": [["敗戦", "Losses", "L"], ["登板", "Appearances", "G"]]}
+{"key": "ace3b8f56957", "jp": "シーメ行こうかＡ", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "運命の登板　敗戦", "next": "海を越えやって来た期待の彼女３　野手失敗"}, "ruby": [], "gloss": []}
+{"key": "592d4b04c0da", "jp": "十全たる理由３　野手失敗", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ここ一番の底力！３　野手成功", "next": "古畑オーナー順位であれこれ１位Ｂ"}, "ruby": [], "gloss": []}
+{"key": "0fc0cbc397e1", "jp": "古畑オーナー順位であれこれ１位Ｂ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "十全たる理由３　野手失敗", "next": "梅上復活！鷹の怪物！"}, "ruby": [], "gloss": []}
+{"key": "1eaee5bf9807", "jp": "ＴＶ出演Ａ", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "梅上復活！鷹の怪物！", "next": "１軍昇格後　未入院"}, "ruby": [], "gloss": []}
+{"key": "826ed8251840", "jp": "１軍昇格後　未入院", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ＴＶ出演Ａ", "next": "熱血特訓１　球速"}, "ruby": [], "gloss": []}
+{"key": "20d15568610e", "jp": "熱血特訓１　球速", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１軍昇格後　未入院", "next": "ファンの明暗Ａ"}, "ruby": [], "gloss": [["球速", "Velocity", "Velo"]]}
+{"key": "a40f18b2c6bd", "jp": "ファンの明暗Ａ", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "熱血特訓１　球速", "next": "ゲンの苦い過去"}, "ruby": [], "gloss": []}
+{"key": "eee8691babf6", "jp": "ゲンの苦い過去", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ファンの明暗Ａ", "next": "大事件発生"}, "ruby": [], "gloss": []}
+{"key": "5b81987f9588", "jp": "大事件発生", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ゲンの苦い過去", "next": "餃子Ｃ　Ｂａｄ"}, "ruby": [], "gloss": []}
+{"key": "827b9a87caad", "jp": "餃子Ｃ　Ｂａｄ", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "大事件発生", "next": "居残り練習Ｂ１"}, "ruby": [], "gloss": []}
+{"key": "82174e16ddcd", "jp": "居残り練習Ｂ１", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "餃子Ｃ　Ｂａｄ", "next": "見られていると人は"}, "ruby": [], "gloss": []}
+{"key": "50e14b96d13f", "jp": "見られていると人は", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "居残り練習Ｂ１", "next": "お邪魔虫　真琴"}, "ruby": [], "gloss": []}
+{"key": "54f006a0fbda", "jp": "お邪魔虫　真琴", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "見られていると人は", "next": "秘めたる二面性３野手成功"}, "ruby": [], "gloss": []}
+{"key": "c10f5d1b31b1", "jp": "秘めたる二面性３野手成功", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "お邪魔虫　真琴", "next": "当代風告白っしょ！"}, "ruby": [], "gloss": []}
+{"key": "66f3cf6373fe", "jp": "カレンデート２　新チーム発動", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "当代風告白っしょ！", "next": "基本能力がランダムで下がります。"}, "ruby": [], "gloss": [["カレン", "Karen", "Karen"]]}
+{"key": "a7cb42845c4d", "jp": "ＶＲボールキング", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "「レクイエム」ステージ発生！", "next": "%sを覚える"}, "ruby": [], "gloss": []}
+{"key": "e62ddaf57a31", "jp": "%sを覚える", "maxb": 14, "lines": 1, "specs": ["%s"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ＶＲボールキング", "next": "三塁手もできるようになる"}, "ruby": [], "gloss": []}
+{"key": "ffe13e4df538", "jp": "三塁手もできるようになる", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "%sを覚える", "next": "チャンスのときに強くなる"}, "ruby": [], "gloss": [["三塁手", "Third Baseman", "3B"]]}
+{"key": "ce2617f66dd3", "jp": "チャンスのときに強くなる", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "三塁手もできるようになる", "next": "エース級投手との対戦時に能力が上がる"}, "ruby": [], "gloss": [["チャンス", "Clutch", "Clutch"]]}
+{"key": "17b182d354d0", "jp": "エース級投手との対戦時に能力が上がる", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チャンスのときに強くなる", "next": "スライダー（２）"}, "ruby": [], "gloss": [["対戦", "Versus", "VS"], ["投手", "Pitcher", "P"]]}
+{"key": "5248e228e506", "jp": "スライダー（２）", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "エース級投手との対戦時に能力が上がる", "next": "Ｈスライダー（２）"}, "ruby": [], "gloss": [["スライダー", "Slider", "Slider"]]}
+{"key": "0c9a76c9b549", "jp": "Ｈスライダー（２）", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スライダー（２）", "next": "新球種(スロット2)"}, "ruby": [], "gloss": [["Ｈスライダー", "H-Slider", "H-Slider"]]}
+{"key": "98225cd7fbce", "jp": "新球種(スロット2)", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "Ｈスライダー（２）", "next": "流し打ちがとてもうまい"}, "ruby": [], "gloss": [["新球種", "New Pitch", "New Pit"]]}
+{"key": "52006a1416b4", "jp": "流し打ちがとてもうまい", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "新球種(スロット2)", "next": "終盤にリードしているとき打力が上がるようになる"}, "ruby": [], "gloss": [["流し打ち", "Opposite Field", "Oppo Field"]]}
+{"key": "8943738f3fce", "jp": "勝利のかかった大事な場面で能力が上がる", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "成長タイプが早熟になる（ペナント・マイライフ）", "next": "至高のテクニックを求めて"}, "ruby": [], "gloss": [["勝利", "Wins", "W"]]}
+{"key": "d5db04c9d1b2", "jp": "至高のテクニックを求めて", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "勝利のかかった大事な場面で能力が上がる", "next": "ミックの大和魂"}, "ruby": [], "gloss": []}
+{"key": "5e9f251b3fdd", "jp": "ミックの大和魂", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "至高のテクニックを求めて", "next": "「監督にアピール！」を%d回行う"}, "ruby": [], "gloss": []}
+{"key": "2987a71a5f96", "jp": "完全試合をする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "「監督にアピール！」を%d回行う", "next": "期間中1回もケガをしない"}, "ruby": [], "gloss": []}
+{"key": "7129d53a5c49", "jp": "期間中1回もケガをしない", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "完全試合をする", "next": "練習での技術経験点が増える"}, "ruby": [], "gloss": []}
+{"key": "496636cec635", "jp": "練習での技術経験点が増える", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "期間中1回もケガをしない", "next": "変化球ボーナス"}, "ruby": [], "gloss": [["経験点", "Experience Points", "XP"], ["技術", "Technique", "Tech"]]}
+{"key": "f18f3977b361", "jp": "変化球ボーナス", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "練習での技術経験点が増える", "next": "練習での変化球経験点が少し増える"}, "ruby": [], "gloss": [["変化球", "Breaking Ball", "Breaking"]]}
+{"key": "490544ba9f17", "jp": "練習での変化球経験点が少し増える", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "変化球ボーナス", "next": "チームやる気＋＋"}, "ruby": [], "gloss": [["変化球", "Breaking Ball", "Breaking"], ["経験点", "Experience Points", "XP"]]}
+{"key": "ba4c396791e6", "jp": "チームやる気＋＋", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "練習での変化球経験点が少し増える", "next": "ニーズの発生確率がアップする"}, "ruby": [], "gloss": []}
+{"key": "bfd68015c15e", "jp": "ニーズの発生確率がアップする", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チームやる気＋＋", "next": "ショップでのアイテム購入金額が大きく減額する"}, "ruby": [], "gloss": []}
+{"key": "e464d59f98db", "jp": "チームメイト評価＋＋", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ショップでのアイテム購入金額が大きく減額する", "next": "練習での筋力経験点がさらに大きく増える"}, "ruby": [], "gloss": []}
+{"key": "c93ce13eb1e7", "jp": "練習での筋力経験点がさらに大きく増える", "maxb": 57, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チームメイト評価＋＋", "next": "金運　絆"}, "ruby": [], "gloss": [["経験点", "Experience Points", "XP"], ["筋力", "Muscle", "Musc"]]}
+{"key": "c5a9df85ee99", "jp": "金運　絆", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "練習での筋力経験点がさらに大きく増える", "next": "お小遣いやアルバイトでの金額がさらに大きく増える"}, "ruby": [], "gloss": []}
+{"key": "383261425b73", "jp": "金特", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "お小遣いやアルバイトでの金額がさらに大きく増える", "next": "継承選手デッキ編集画面に移ります。"}, "ruby": [], "gloss": [["金特", "Gold Ability", "Gold"]]}
+{"key": "a0a728bc7648", "jp": "受注したミッションがありません", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "個購入しました。", "next": "説明イベント"}, "ruby": [], "gloss": []}
+{"key": "abd2cfcd3b65", "jp": "守備力練習のレベルが%dアップする", "maxb": 47, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "アクティブパワリン", "next": "根性○が身につく"}, "ruby": [], "gloss": [["守備力", "Fielding", "Fielding"]]}
+{"key": "e427ef101a48", "jp": "モブ太郎", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "相手投手の球種が見えるようになる　※試合と勝負で有効、複数所持していても効果は重複しません。", "next": "なべすけ"}, "ruby": [], "gloss": []}
+{"key": "1a7c13b4e160", "jp": "なべすけ", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "モブ太郎", "next": "とよまる"}, "ruby": [], "gloss": []}
+{"key": "6078cbe14390", "jp": "とよまる", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "なべすけ", "next": "ケレス"}, "ruby": [], "gloss": []}
+{"key": "59cc73c8f13f", "jp": "ケレス", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "とよまる", "next": "トロヤ"}, "ruby": [], "gloss": []}
+{"key": "18671f7b52ec", "jp": "トロヤ", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ケレス", "next": "一時"}, "ruby": [], "gloss": []}
+{"key": "dd703f84d803", "jp": "一時", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "トロヤ", "next": "試合後に野手チームメイトの経験値が上がりやすくなる"}, "ruby": [], "gloss": []}
+{"key": "3a7fdefba7e7", "jp": "野手成長++", "maxb": 14, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "試合後に野手チームメイトの経験値が上がりやすくなる", "next": "バーガーショップ"}, "ruby": [], "gloss": []}
+{"key": "93c66d0f10d1", "jp": "バーガーショップ", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野手成長++", "next": "アバタボール%d号"}, "ruby": [], "gloss": []}
+{"key": "5d27d3a03d36", "jp": "アバタボール%d号", "maxb": 23, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "バーガーショップ", "next": "ランダムいべんとてすとなり。"}, "ruby": [], "gloss": []}
+{"key": "8d1a9f28683f", "jp": "大成功", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "今日はゆっくりしよう。", "next": "夏の地区大会　決勝"}, "ruby": [], "gloss": []}
+{"key": "577c435c9e2e", "jp": "夏の地区大会　決勝", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "大成功", "next": "第１球種"}, "ruby": [], "gloss": []}
+{"key": "7cc43a703e0a", "jp": "第１球種", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "夏の地区大会　決勝", "next": "勝負に敗北"}, "ruby": [], "gloss": []}
+{"key": "3795d312c55c", "jp": "勝負に敗北", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "第１球種", "next": "野手の場合"}, "ruby": [], "gloss": []}
+{"key": "5686d495722f", "jp": "野手の場合", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "勝負に敗北", "next": "設定失敗　存在しないREG："}, "ruby": [], "gloss": []}
+{"key": "0fbb6cdb9822", "jp": "設定失敗　存在しないREG：", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野手の場合", "next": "【１】２回以降"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "39f5042c12d8", "jp": "【１】２回以降", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "設定失敗　存在しないREG：", "next": "賢蔵／けんぞう"}, "ruby": [], "gloss": []}
+{"key": "4aba34c4ce80", "jp": "賢蔵／けんぞう", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "【１】２回以降", "next": "秀那／しゅうな"}, "ruby": [], "gloss": []}
+{"key": "bd4369ffa5c8", "jp": "秀那／しゅうな", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "賢蔵／けんぞう", "next": "拓馬／たくま"}, "ruby": [], "gloss": []}
+{"key": "cf0b49443fe6", "jp": "拓馬／たくま", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "秀那／しゅうな", "next": "露羽／つゆは"}, "ruby": [], "gloss": []}
+{"key": "f1bd46ee92f3", "jp": "露羽／つゆは", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "拓馬／たくま", "next": "スターズ"}, "ruby": [], "gloss": []}
+{"key": "141fcf016546", "jp": "善座／ぜんざ", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スターズ", "next": "海月学院選手Ｂ"}, "ruby": [], "gloss": []}
+{"key": "f798ea9aec60", "jp": "海月学院選手Ｂ", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "善座／ぜんざ", "next": "草野球敵チーム員Ａ"}, "ruby": [], "gloss": []}
+{"key": "94f8c5c6d072", "jp": "草野球敵チーム員Ａ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "海月学院選手Ｂ", "next": "父親"}, "ruby": [], "gloss": []}
+{"key": "67f67a3f0721", "jp": "父親", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "草野球敵チーム員Ａ", "next": "スーツの男Ｂ"}, "ruby": [], "gloss": []}
+{"key": "18a7e0753f89", "jp": "スーツの男Ｂ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "父親", "next": "スーツの男Ｃ"}, "ruby": [], "gloss": []}
+{"key": "e02ba0bb6386", "jp": "スーツの男Ｃ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スーツの男Ｂ", "next": "工場の人Ａ"}, "ruby": [], "gloss": []}
+{"key": "3b0d1439ac2a", "jp": "工場の人Ａ", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スーツの男Ｃ", "next": "女Ａ"}, "ruby": [], "gloss": []}
+{"key": "ae7c5447c303", "jp": "女Ａ", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "工場の人Ａ", "next": "学長"}, "ruby": [], "gloss": []}
+{"key": "29c1c01fcbdf", "jp": "学長", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "女Ａ", "next": "オランダ代表選手"}, "ruby": [], "gloss": []}
+{"key": "213adf0aa9c4", "jp": "オランダ代表選手", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "学長", "next": "そこのお前"}, "ruby": [], "gloss": []}
+{"key": "bef96df518ac", "jp": "そこのお前", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オランダ代表選手", "next": "軽音部員Ａ"}, "ruby": [], "gloss": []}
+{"key": "5dee23129a59", "jp": "軽音部員Ａ", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "そこのお前", "next": "中学生Ｂ"}, "ruby": [], "gloss": []}
+{"key": "0fb9c1c9a7fa", "jp": "中学生Ｂ", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "軽音部員Ａ", "next": "取り巻きＣ"}, "ruby": [], "gloss": []}
+{"key": "a5d837b29145", "jp": "取り巻きＣ", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "中学生Ｂ", "next": "病院で、いろいろと"}, "ruby": [], "gloss": []}

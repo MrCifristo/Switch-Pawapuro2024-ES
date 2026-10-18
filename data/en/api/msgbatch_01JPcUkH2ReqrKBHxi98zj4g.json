@@ -1,0 +1,342 @@
+{
+ "id": "msgbatch_01JPcUkH2ReqrKBHxi98zj4g",
+ "created": "2026-10-18 00:16:06",
+ "requests": {
+  "exe1-r1-sonnet-batch_001": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_001.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_001.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_002": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_002.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_002.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_003": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_003.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_003.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_004": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_004.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_004.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_005": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_005.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_005.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_006": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_006.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_006.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_007": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_007.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_007.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_008": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_008.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_008.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_009": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_009.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_009.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_010": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_010.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_010.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_011": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_011.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_011.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_012": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_012.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_012.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_013": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_013.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_013.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_014": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_014.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_014.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_015": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_015.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_015.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_016": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_016.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_016.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_017": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_017.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_017.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_018": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_018.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_018.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_019": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_019.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_019.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_020": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_020.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_020.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_021": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_021.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_021.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_022": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_022.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_022.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_023": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_023.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_023.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_024": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_024.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_024.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_025": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_025.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_025.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_026": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_026.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_026.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_027": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_027.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_027.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_028": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_028.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_028.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_029": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_029.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_029.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_030": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_030.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_030.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_031": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_031.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_031.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_032": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_032.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_032.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 100
+  },
+  "exe1-r1-sonnet-batch_033": {
+   "src": "data/en/batches/exe1_retry_1_sonnet_c/batch_033.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_033.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 49
+  },
+  "dlg1-r1-sonnet-batch_001": {
+   "src": "data/en/batches/dlg1_retry_1_sonnet_c/batch_001.jsonl",
+   "dst": "data/en/out/dlg1/retry1_batch_001.sonnet.jsonl",
+   "model": "sonnet",
+   "effort": "xhigh",
+   "n": 2
+  }
+ },
+ "fetched": "2026-10-18 00:27:20",
+ "usage": {
+  "sonnet": [
+   333306,
+   103191,
+   3127,
+   996073
+  ],
+  "haiku": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "cost_usd": 5.3279,
+ "failed": [
+  [
+   "exe1-r1-sonnet-batch_027",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_031",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_005",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_030",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_004",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_009",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_011",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_021",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_019",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_003",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_029",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_018",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_026",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_028",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_016",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_008",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_025",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_001",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_022",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-sonnet-batch_023",
+   "max_tokens"
+  ]
+ ]
+}

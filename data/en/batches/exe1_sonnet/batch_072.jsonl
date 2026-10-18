@@ -1,0 +1,100 @@
+{"key": "054963f42c2a", "jp": "プロ入り人数７０人", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "評判が「中堅」になる", "next": "公式戦通算２００勝"}, "ruby": [], "gloss": []}
+{"key": "608d16bb55ca", "jp": "公式戦通算２００勝", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "プロ入り人数７０人", "next": "通算戦績ポイント１００突破"}, "ruby": [], "gloss": []}
+{"key": "83fca9674795", "jp": "通算戦績ポイント１００突破", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "公式戦通算２００勝", "next": "アオハル学園で選手を３人作成"}, "ruby": [], "gloss": []}
+{"key": "0b3e16c3280c", "jp": "アオハル学園で選手を３人作成", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "通算戦績ポイント１００突破", "next": "アオハル学園で選手を１００人作成"}, "ruby": [], "gloss": []}
+{"key": "575949a3e883", "jp": "アオハル学園で選手を１００人作成", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "アオハル学園で選手を３人作成", "next": "千将高校　ドラフト７位以上入団"}, "ruby": [], "gloss": []}
+{"key": "7dd3fe9689c5", "jp": "千将高校　ドラフト７位以上入団", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "アオハル学園で選手を１００人作成", "next": "佐部利　保英のレベルを１０にする"}, "ruby": [], "gloss": [["ドラフト", "Draft", "Draft"]]}
+{"key": "2658ab189ec2", "jp": "佐部利　保英のレベルを１０にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "千将高校　ドラフト７位以上入団", "next": "「怪童」取得"}, "ruby": [], "gloss": []}
+{"key": "de3792b8dbdf", "jp": "「怪童」取得", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "佐部利　保英のレベルを１０にする", "next": "「悪球打ち」取得"}, "ruby": [], "gloss": [["怪童", "Prodigy", "Prdgy"]]}
+{"key": "d10b575ca02d", "jp": "「悪球打ち」取得", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "「怪童」取得", "next": "「ささやき戦術」取得"}, "ruby": [], "gloss": [["悪球打ち", "Bad-Ball Hitter", "Bad-Ball"]]}
+{"key": "25b9eadaca90", "jp": "「ささやき戦術」取得", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "「悪球打ち」取得", "next": "「対エース○」取得"}, "ruby": [], "gloss": [["ささやき戦術", "Whisper Tactics", "Whisper Tactics"]]}
+{"key": "4deae8db83ab", "jp": "「対エース○」取得", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "「ささやき戦術」取得", "next": "「完全燃焼」取得"}, "ruby": [], "gloss": [["対エース○", "vs. Ace +", "vs. Ace +"]]}
+{"key": "7235d65fa761", "jp": "「完全燃焼」取得", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "「対エース○」取得", "next": "一塁手を作成"}, "ruby": [], "gloss": [["完全燃焼", "Burn It All", "Burn It All"]]}
+{"key": "b182e83acf0b", "jp": "一塁手を作成", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "「完全燃焼」取得", "next": "野球マン３号と遭遇する"}, "ruby": [], "gloss": [["一塁手", "First Baseman", "1B"]]}
+{"key": "08f0f50a8274", "jp": "野球マン３号と遭遇する", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "一塁手を作成", "next": "選手を５人作成"}, "ruby": [], "gloss": []}
+{"key": "b886351487d2", "jp": "選手を５人作成", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野球マン３号と遭遇する", "next": "代表決定戦突破"}, "ruby": [], "gloss": []}
+{"key": "1a0c43569d1e", "jp": "代表決定戦突破", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選手を５人作成", "next": "RAVEN本社ビル周辺のコントロールセンターを散策"}, "ruby": [], "gloss": [["決定", "OK", "OK"]]}
+{"key": "899b6ea99ef7", "jp": "石野まさ夫を仲間にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "RAVEN本社ビル周辺のスタジアムを散策", "next": "水狐光世を仲間にする"}, "ruby": [], "gloss": []}
+{"key": "80fb7012ae41", "jp": "水狐光世を仲間にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "石野まさ夫を仲間にする", "next": "美園千花を仲間にする"}, "ruby": [], "gloss": []}
+{"key": "0b54a30891d1", "jp": "美園千花を仲間にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "水狐光世を仲間にする", "next": "霧崎礼里を仲間にする"}, "ruby": [], "gloss": []}
+{"key": "df6fbd32c2bf", "jp": "霧崎礼里を仲間にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "美園千花を仲間にする", "next": "伍歩倫人を仲間にする"}, "ruby": [], "gloss": []}
+{"key": "e28daea54046", "jp": "伍歩倫人を仲間にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "霧崎礼里を仲間にする", "next": "ゼンザイを仲間にする"}, "ruby": [], "gloss": []}
+{"key": "055e208ee2b9", "jp": "ゼンザイを仲間にする", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "伍歩倫人を仲間にする", "next": "男・矢部明雄を仲間にする"}, "ruby": [], "gloss": []}
+{"key": "8b6004d15e09", "jp": "男・矢部明雄を仲間にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ゼンザイを仲間にする", "next": "野球マン２号を仲間にする"}, "ruby": [], "gloss": [["矢部明雄", "Yabe Akio", "Yabe Akio"]]}
+{"key": "24869917373d", "jp": "野球マン２号を仲間にする", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "男・矢部明雄を仲間にする", "next": "芹沢茜を仲間にする"}, "ruby": [], "gloss": []}
+{"key": "7fc917e15e63", "jp": "芹沢茜を仲間にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野球マン２号を仲間にする", "next": "三ツ沢環を仲間にする"}, "ruby": [], "gloss": []}
+{"key": "38a2054a3683", "jp": "三ツ沢環を仲間にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "芹沢茜を仲間にする", "next": "蛇島桐人をレベル１０にする"}, "ruby": [], "gloss": []}
+{"key": "6fe6d823e23d", "jp": "蛇島桐人をレベル１０にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "三ツ沢環を仲間にする", "next": "香本富久雄をレベル１０にする"}, "ruby": [], "gloss": []}
+{"key": "253bbcb153ae", "jp": "香本富久雄をレベル１０にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "蛇島桐人をレベル１０にする", "next": "純決太郎をレベル１０にする"}, "ruby": [], "gloss": []}
+{"key": "6d0c306ea970", "jp": "純決太郎をレベル１０にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "香本富久雄をレベル１０にする", "next": "覆水武明をレベル１０にする"}, "ruby": [], "gloss": []}
+{"key": "dc2eb9ccec1a", "jp": "覆水武明をレベル１０にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "純決太郎をレベル１０にする", "next": "内藤明瑠をレベル１０にする"}, "ruby": [], "gloss": []}
+{"key": "81878fc5b5e0", "jp": "内藤明瑠をレベル１０にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "覆水武明をレベル１０にする", "next": "佐藤太郎をレベル１０にする"}, "ruby": [], "gloss": []}
+{"key": "f17130f0b2ed", "jp": "佐藤太郎をレベル１０にする", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "内藤明瑠をレベル１０にする", "next": "文武高校に勝利"}, "ruby": [], "gloss": []}
+{"key": "b68a5c6ef128", "jp": "文武高校に勝利", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "佐藤太郎をレベル１０にする", "next": "大会獲得CP３０００以上"}, "ruby": [], "gloss": [["勝利", "Wins", "W"]]}
+{"key": "3910f29d13d0", "jp": "大会獲得CP３０００以上", "maxb": 32, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "文武高校に勝利", "next": "通算獲得CP８０００"}, "ruby": [], "gloss": []}
+{"key": "92a190f4762f", "jp": "通算獲得CP８０００", "maxb": 26, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "大会獲得CP３０００以上", "next": "パワコロ・コロシアム決闘の章を10回クリア"}, "ruby": [], "gloss": []}
+{"key": "e99dc474afc4", "jp": "最多ヒット賞を獲得する", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワコロ・コロシアム決闘の章を10回クリア", "next": "最多ホームラン賞を１０回獲得する"}, "ruby": [], "gloss": []}
+{"key": "c4bcd9bbbd42", "jp": "最多ホームラン賞を１０回獲得する", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "最多ヒット賞を獲得する", "next": "です。）"}, "ruby": [], "gloss": []}
+{"key": "5526670fef7e", "jp": "久根", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "矢部", "next": "紺野"}, "ruby": [], "gloss": []}
+{"key": "c199a24b2fd9", "jp": "紺野", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "久根", "next": "四条　澄香"}, "ruby": [], "gloss": []}
+{"key": "a6956db65dc1", "jp": "四条　澄香", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "紺野", "next": "ヒーローサークルを作り、\nリーダーを務めている。家事は一通り\nこなし、特に料理はプロ級の腕前。"}, "ruby": [], "gloss": []}
+{"key": "4429c8596dc5", "jp": "猿山武", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スイッチヒッターの内野手。\n高校時代は甲子園への情熱を燃やし\n後輩の指導に明け暮れていた。", "next": "鷹野"}, "ruby": [], "gloss": []}
+{"key": "8b0c4d1768c9", "jp": "鷹野", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "猿山武", "next": "レギュラーリーグ最高峰のスラッガー。\n広角にホームランを放つ脅威の打者だが、\n礼儀正しく、親日家のジェントルマンだ。"}, "ruby": [], "gloss": []}
+{"key": "b04c0679827b", "jp": "哀樹", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "イレブン工科大学のサッカー部所属。\n本来のポジションはゴールキーパーで、\nその捕球技術を活かして捕手をこなす。", "next": "灰凶四天王におけるもう一人の投手。\n落書きが趣味で、常にヘルメット姿。\n自分のことをオレと言わずオッレと言う。"}, "ruby": [], "gloss": []}
+{"key": "158faf017e4b", "jp": "雷轟", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "老け顔だがれっきとした高校球児の投手。\n高い制球力と剛速球に加え、タイミングを\n完全に狂わせる超スローボールをも持つ。", "next": "男勝りの性格で周りに厳しい練習を強いる\nアマゾネス主将。幕末にハマった事があり\n怒ると『てんちゅう～！』と叫ぶ。"}, "ruby": [], "gloss": []}
+{"key": "f7ba9e465da5", "jp": "北斗八雲", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "小嵐リョウ", "next": "伊貫大和"}, "ruby": [], "gloss": []}
+{"key": "363f0c533a3d", "jp": "伊貫大和", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "北斗八雲", "next": "人の話を聞かない、子供っぽいいたずらを\nするなどの欠点はあるが、運動神経抜群の\n『ガッキー』。将来の夢はレンジャー。"}, "ruby": [], "gloss": []}
+{"key": "c2d68dfa1fa8", "jp": "沖野", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "巨体だが、細かいことを気にする一塁手。\n誓いを立て、自らを追い込むことによって\nモチベーションを上げるのがルーティン。", "next": "変化球が得意な、いたずら好きの投手。\nあきっぽいが、手先が器用で\n意表を突く行動で活躍する。"}, "ruby": [], "gloss": []}
+{"key": "8f8c9e373532", "jp": "Ｒー０７", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "攻守ともにハイレベルで、優秀な捕手。\n生真面目で、極端に無駄を嫌う性格。\n姉の君子にはよく振り回されている。", "next": "スネーク"}, "ruby": [], "gloss": []}
+{"key": "565519778d69", "jp": "イポちゅ", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スネーク", "next": "御幸一也"}, "ruby": [], "gloss": []}
+{"key": "ea7a8970c8b5", "jp": "御幸一也", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "イポちゅ", "next": "成宮鳴"}, "ruby": [], "gloss": []}
+{"key": "057bfa6d13de", "jp": "成宮鳴", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "御幸一也", "next": "真田俊平"}, "ruby": [], "gloss": []}
+{"key": "a60a3f53cc3e", "jp": "真田俊平", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "成宮鳴", "next": "その剛球で巨摩大藤巻を全国制覇に導いた\n怪物エース。同じ北海道出身で剛腕と言わ\nれる降谷を意識している。愛想が超悪い。"}, "ruby": [], "gloss": []}
+{"key": "c9b7d642b0f2", "jp": "アーチストのコツLv5を得る", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "左キラーのコツを完璧につかんだ。", "next": "銅のつるはし"}, "ruby": [], "gloss": [["アーチスト", "Artist", "Artist"], ["コツ", "Tip", "Tip"]]}
+{"key": "a98b37432a57", "jp": "銅のつるはし", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "アーチストのコツLv5を得る", "next": "発掘の成功率がすごく上がった。"}, "ruby": [], "gloss": []}
+{"key": "8a0003609076", "jp": "遠慮のう勝たしてもらいましょ", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "発掘の成功率がすごく上がった。", "next": "ムフムハァァァーー！"}, "ruby": [], "gloss": []}
+{"key": "dafb4d4bb80e", "jp": "敵のやる気が上がりにくい", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "狙いを絞って…振りましょう！", "next": "主人公と一部味方のスタミナが上がる"}, "ruby": [], "gloss": []}
+{"key": "e5343ebd3ea0", "jp": "主人公と一部味方のスタミナが上がる", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "敵のやる気が上がりにくい", "next": "チャレンジャーズ"}, "ruby": [], "gloss": [["スタミナ", "Stamina", "Stamina"]]}
+{"key": "d26ff55930d9", "jp": "アオハル学園高校", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チャレンジャーズ", "next": "カグヤ＆タマモ"}, "ruby": [], "gloss": []}
+{"key": "50ea4a32e2d9", "jp": "カグヤ＆タマモ", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "アオハル学園高校", "next": "九十九＆しぐれ"}, "ruby": [], "gloss": []}
+{"key": "b2f5d12e1262", "jp": "九十九＆しぐれ", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "カグヤ＆タマモ", "next": "パワ子＆神成"}, "ruby": [], "gloss": []}
+{"key": "fdd6c845cc70", "jp": "パワ子＆神成", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "九十九＆しぐれ", "next": "梶＆掘杉"}, "ruby": [], "gloss": []}
+{"key": "661a80b4401a", "jp": "梶＆掘杉", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワ子＆神成", "next": "金原＆ヴィクター"}, "ruby": [], "gloss": [["掘杉", "Horisugi", "Horisugi"]]}
+{"key": "ed735a66c058", "jp": "金原＆ヴィクター", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "梶＆掘杉", "next": "大西＆少豪月"}, "ruby": [], "gloss": []}
+{"key": "b3c3c433fefc", "jp": "大西＆少豪月", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "金原＆ヴィクター", "next": "金丸　信二＆千代姫"}, "ruby": [], "gloss": []}
+{"key": "0bdabc07abea", "jp": "金丸　信二＆千代姫", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "大西＆少豪月", "next": "個人エントリーのサポート選手。"}, "ruby": [], "gloss": []}
+{"key": "0e865a30a88c", "jp": "（こんな時、", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "個人エントリーのサポート選手。", "next": "私でよければ、ぜひ！"}, "ruby": [], "gloss": []}
+{"key": "5d148c5e5164", "jp": "（最初からそう言ってるのに・・・）", "maxb": 51, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "怪／あや", "next": "移籍／いせき"}, "ruby": [], "gloss": []}
+{"key": "303e8d707950", "jp": "ついた物を入れないと", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "頭に血が上ってるでやんす。", "next": "サッたんは、普通に探した方が早そうだね。"}, "ruby": [], "gloss": []}
+{"key": "faf4cc0cbb04", "jp": "いえ・・・しばらくおじさんと", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "一緒に行くに決まってます。", "next": "オイラたちに気をつかってるんでやんすかね？"}, "ruby": [], "gloss": []}
+{"key": "527616f05b62", "jp": "パワーで", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "犯罪者／はんざいしゃ", "next": "るなら、"}, "ruby": [], "gloss": [["パワー", "Power", "Power"]]}
+{"key": "a1088bf874b2", "jp": "るなら、", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワーで", "next": "漆黒／しっこく"}, "ruby": [], "gloss": []}
+{"key": "4b594e466a8f", "jp": "漆黒／しっこく", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "るなら、", "next": "しに、オレたちと勝負してみないか？"}, "ruby": [], "gloss": []}
+{"key": "f2a62c847f2d", "jp": "（まさか、月に", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "重力圏／じゅうりょくけん", "next": "くんの大好きな"}, "ruby": [], "gloss": []}
+{"key": "4868bf3d8ae2", "jp": "相容／あいい", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "という面ではあまり", "next": "すから安心して。"}, "ruby": [], "gloss": []}
+{"key": "530612f5e3c3", "jp": "自分を変えたいとは思ってるんですけど、", "maxb": 57, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "だが、お前こそ本物のヒーローなのか？", "next": "小筆ちゃんが"}, "ruby": [], "gloss": []}
+{"key": "d4eaa7eff867", "jp": "を高めるし、", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "し活始めたらどうですか？　ケガ", "next": "眉唾／まゆつば"}, "ruby": [], "gloss": []}
+{"key": "6b0164f13e76", "jp": "　ダメ元でやってみてもいいか・・・）", "maxb": 54, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "眉唾／まゆつば", "next": "【べりすぅ】"}, "ruby": [], "gloss": []}
+{"key": "516a00463b28", "jp": "しちゃうかもだけど、", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "持っていなければ、そのことがはっきりする。", "next": "マッサージとはそういうものでぇす☆"}, "ruby": [], "gloss": []}
+{"key": "f1005fd74481", "jp": "（コイツ、どこまでつかんでいる・・・）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "子供のふりをして", "next": "通りすがり"}, "ruby": [], "gloss": []}
+{"key": "369439b87f69", "jp": "　他のヤツはたいてい", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "このヒゲだけでも", "next": "り込み、"}, "ruby": [], "gloss": []}
+{"key": "2430af25c694", "jp": "えられるどころか、", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "り込み、", "next": "お待たせでぇす！"}, "ruby": [], "gloss": []}
+{"key": "5d5452f911be", "jp": "というわけで、みんなに無理やり", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "あいにく", "next": "強制／きょうせい"}, "ruby": [], "gloss": []}
+{"key": "25f4f4ec2e67", "jp": "オイラも神様なんだから、", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "あっ、水あめがある！", "next": "（あっ、この子両手を合わせてる。"}, "ruby": [], "gloss": []}
+{"key": "0b5c77d0e438", "jp": "のお米は", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "その分練習がんばってくれれば。", "next": "亜希／あき"}, "ruby": [], "gloss": []}
+{"key": "345e51e5ffaf", "jp": "チームメイトの方々からも", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ボク手作りのプロテインバーなら・・・。", "next": "そうやってイライラしていたら、"}, "ruby": [], "gloss": []}
+{"key": "315d93caac5c", "jp": "見つければいいんじゃないかな・・・", "maxb": 51, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ってやつだね。", "next": "ああ、パパの行方を"}, "ruby": [], "gloss": []}
+{"key": "ef7025c4bfcb", "jp": "バス停前高校　勝った会話", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "よくもオレたちのことを忘れたなー。", "next": "目の前にいるのか。"}, "ruby": [], "gloss": []}
+{"key": "17ea338a65fb", "jp": "反感／はんかん", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "いつも通りだけどいつもと", "next": "学院は高校も大学も、"}, "ruby": [], "gloss": []}
+{"key": "c6d2168d4645", "jp": "神帝学園高校　勝った会話", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "勝負は見た目だけじゃ分からないんだぞ！", "next": "みんな、"}, "ruby": [], "gloss": []}
+{"key": "e2fa40b8ee2e", "jp": "のしもべと", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ありがとうございましたー！", "next": "どこまでマジメなんだ・・・"}, "ruby": [], "gloss": []}
+{"key": "4ec2056cedc0", "jp": "ドリルモグラーズ　負けた会話", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "長居／ながい", "next": "イエロー"}, "ruby": [], "gloss": []}
+{"key": "d7c371ac8a92", "jp": "ダン＆ジョン高校　負けた会話", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "カモンマッスル体操", "next": "さては"}, "ruby": [], "gloss": []}
+{"key": "58ae0be7f6ce", "jp": "【クロン】", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ハッ・・・シン・・・", "next": "まさか、"}, "ruby": [], "gloss": []}
+{"key": "4d1a087586f8", "jp": "２つを組み合わせ、", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "りなさい。", "next": "　このローレルで作ったとも言われている。"}, "ruby": [], "gloss": []}
+{"key": "fa3d3d6072a3", "jp": "最／もっと", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "期待しておりますわ", "next": "わたくし、人のためにがんばれる"}, "ruby": [], "gloss": []}
+{"key": "e7473ce1d680", "jp": "しておりますのに・・・", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "わたくし、人のためにがんばれる", "next": "曇／くも"}, "ruby": [], "gloss": []}
+{"key": "9295dff98001", "jp": "曇／くも", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "しておりますのに・・・", "next": "うまくいくかわかりませんけど・・・"}, "ruby": [], "gloss": []}
+{"key": "3a5856c8e0ed", "jp": "る太陽系制圧専用ロボット、", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "黒獅子のおじさま、うちのおじい様と", "next": "私のような素人をもうならせていただけますこと？"}, "ruby": [], "gloss": []}
+{"key": "46d6a0b29737", "jp": "でＩＮＦＩＮＥＴが", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "これを持っていくといいよ～。", "next": "私もキミたちと一緒に行くわ！"}, "ruby": [], "gloss": []}
+{"key": "ccb63f276802", "jp": "（ズズッ・・・）", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "が作り出したもの・・・", "next": "したねぇ。"}, "ruby": [], "gloss": []}

@@ -52,7 +52,7 @@ def main():
         en = V.fit_lines(u, en)
         errs = V.check(u, en)
         if errs: bad[k] = errs
-        else: good[k] = V.enc(en)
+        else: good[k] = V.enc(en, u['jp'])
 
     m = load_master(os.path.join(REPO, 'data', 'ref', 'master_ko.json'))
     exe = {r['off']: r for r in m['exe']}

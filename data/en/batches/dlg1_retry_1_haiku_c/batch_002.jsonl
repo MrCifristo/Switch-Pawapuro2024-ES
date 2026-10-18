@@ -1,0 +1,100 @@
+{"i":1,"jp":"天才なんだろ？","max":20,"k":"dialog","c":"お前ならきっとできるよ。 ‖ 帰れ！　帰りなさい！","d":"You're a genius, right?","e":"23 bytes, máximo 20: acortar 3"}
+{"i":2,"jp":"助かったわ。","max":17,"k":"dialog","c":"ああ、そうか。 ‖ そんじゃ、なんかあったらまた聞きに来るわ。","d":"That helped, thanks.","e":"20 bytes, máximo 17: acortar 3"}
+{"i":3,"jp":"ちょっと神社で練習してくるぜ。","max":44,"k":"dialog","c":"今日は神社で練習しようよ。 ‖ ちょっと神社まで散歩してきますね。","d":"I'm gonna go practice at the shrine for a bit.","e":"46 bytes, máximo 44: acortar 2"}
+{"i":4,"jp":"バントに失敗してしまいました。\n\nＬスティックでバットの向きや高さを調整して\nもう1回やってみましょう！","max":147,"ln":4,"k":"dialog","c":"【強振】でボールを打ちましょう。\nミートカーソルから強振に切 ‖ ストレートになってしまいました。\n\nBボタンで投げる前にＬス","d":"You failed the bunt.\n\nUse the L Stick to adjust the bat's angle and height\nand try again!","e":"líneas [3] superan 24 celdas (1056 px)"}
+{"i":5,"jp":"さん、すごいネ～。","max":26,"k":"dialog","c":"お前たちのやる気は伝わった。 ‖ この島の主みたいになってるけど。","d":"...Wow, that's amazing, nee~.","e":"29 bytes, máximo 26: acortar 3"}
+{"i":6,"jp":"仲間にできたら心強いでやんすよ。","max":47,"k":"dialog","c":"そう ‖ もちろんです。","d":"Having them on our side would be reassuring, yansu.","e":"51 bytes, máximo 47: acortar 4"}
+{"i":7,"jp":"ここは黒衛と、真剣勝負だ！","max":38,"k":"dialog","c":"せん！ ‖ やはり私がいなくてはならないようですね。","d":"This is a serious match against Kokuei!","e":"39 bytes, máximo 38: acortar 1"}
+{"i":8,"jp":"とんでもないことになったね。","max":41,"k":"dialog","c":"サッたんとは、アタシが話をつけてくるさ。 ‖ ふっふっふっ","d":"Things have gotten out of hand, haven't they.","e":"45 bytes, máximo 41: acortar 4"}
+{"i":9,"jp":"口は悪いが面倒見のいい、いいヤツでやんす！","max":62,"k":"dialog","c":"って球、ストレート系なら ‖ だから自信をもってグラウンドに立ってるよ。","d":"He's got a rough mouth, but he's a good guy who looks out for people, yansu!","e":"76 bytes, máximo 62: acortar 14"}
+{"i":10,"jp":"・・・太るよ？","max":20,"k":"dialog","c":"考えてもみろ。 ‖ ほら、立って。","d":"...You'll get fat, you know?","e":"28 bytes, máximo 20: acortar 8"}
+{"i":11,"jp":"大丈夫か九州！","max":20,"k":"dialog","c":"まったく・・・ ‖ けのこと以外目に入らないんだな・・・","d":"Are you okay, Kyushu!","e":"21 bytes, máximo 20: acortar 1"}
+{"i":12,"jp":"怖い思いはしたくないでやんす。","max":44,"k":"dialog","c":"お前そのカーブ、どうやって投げてるんだ？ ‖ ん～、思ったより曲がらないな。","d":"I don't want to go through something scary, yansu.","e":"50 bytes, máximo 44: acortar 6"}
+{"i":13,"jp":"それが一番の問題だよ。","max":32,"k":"dialog","c":"うははは、そうじゃろそうじゃろ。 ‖ するゆえ持っとけと","d":"That's the biggest problem, though.","e":"35 bytes, máximo 32: acortar 3"}
+{"i":14,"jp":"気持ちよさそうでやんす。","max":35,"k":"dialog","c":"うわあ、本当に雨が！！ ‖ がいなくなっちゃったらなんて、","d":"Looks like they're enjoying it, yansu.","e":"38 bytes, máximo 35: acortar 3"}
+{"i":15,"jp":"兄ちゃんのわからず屋ー！","max":35,"k":"dialog","c":"えっ、あたしがついていくんですか！？ ‖ ま・・・まあ、どんな形でも","d":"Big brother, you're so unreasonable!","e":"36 bytes, máximo 35: acortar 1"}
+{"i":16,"jp":"取り付く島もないでやんすね。","max":41,"k":"dialog","c":"なんでボクなのか、わからないんだなー ‖ ししないと！","d":"There's no getting through to them, yansu.","e":"42 bytes, máximo 41: acortar 1"}
+{"i":17,"jp":"いつも樹の下にいるでやんすね。","max":44,"k":"dialog","c":"現れて、 ‖ 矢部／やべ","d":"You're always under the tree, yansu, aren't you?","e":"48 bytes, máximo 44: acortar 4"}
+{"i":18,"jp":"試練と言ってもルールは簡単！","max":41,"k":"dialog","c":"すまない。 ‖ チョロいね、","d":"Though it's a trial, the rules are simple!","e":"42 bytes, máximo 41: acortar 1"}
+{"i":19,"jp":"練習器材に「ベンチプレス」を追加します。\nグラウンドレベルが４上がります。","max":108,"ln":2,"k":"dialog","c":"１選手のスカウト評価が上がります。 ‖ 練習器材に「ノックバット」を追加します。\nグラウンドレベルが","d":"Added 'Bench Press' to the training equipment.\nGround Level increases by 4.","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":20,"jp":"練習器材に「ノックバット」を追加します。\nグラウンドレベルが３上がります。","max":108,"ln":2,"k":"dialog","c":"練習器材に「ベンチプレス」を追加します。\nグラウンドレベルが ‖ 練習器材に「スピードガン」を追加します。\nグラウンドレベルが","d":"Added 'Knock Bat' to the training equipment.\nGround Level increases by 3.","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":21,"jp":"練習器材に「スピードガン」を追加します。\nグラウンドレベルが３上がります。","max":108,"ln":2,"k":"dialog","c":"練習器材に「ノックバット」を追加します。\nグラウンドレベルが ‖ 全ての器材のうち、１つをランダムに追加します。","d":"Added 'Speed Gun' to the training equipment.\nGround Level increases by 3.","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":22,"jp":"あれ、串に何か書いてあるぞ。","max":41,"k":"dialog","c":"飲みすぎて、気持が悪くなった。 ‖ 優勝くらいしてくれよ。","d":"Huh, there's something written on the skewer.","e":"45 bytes, máximo 41: acortar 4"}
+{"i":23,"jp":"よう、今年もあえたな。","max":32,"k":"dialog","c":"なったがだがお前が活躍して ‖ 我慢して聞いてくれよ。","d":"Hey, good to see you again this year.","e":"37 bytes, máximo 32: acortar 5"}
+{"i":24,"jp":"休みだからって遊びすぎたな。","max":41,"k":"dialog","c":"フォーク（第２球種） ‖ 新しくオープンしたのか。","d":"Playing too much just because it's a day off.","e":"45 bytes, máximo 41: acortar 4"}
+{"i":25,"jp":"もう夜だよ。","max":17,"k":"dialog","c":"１メートルはあるぞ！　すごすぎるー！ ‖ しかもホカホカの熱々・・・！","d":"It's already night.","e":"19 bytes, máximo 17: acortar 2"}
+{"i":26,"jp":"木場、勝負だ！","max":20,"k":"dialog","c":"うわっ、サッたんそっくり！ ‖ でもさー、","d":"Kiba, let's face off!","e":"21 bytes, máximo 20: acortar 1"}
+{"i":27,"jp":"戦士って言ってたけど、元はやっぱりゲームとか？","max":68,"k":"dialog","c":"ここまでやってダメなら、ムリなのかな。 ‖ それから、お金も貯めて、","d":"You said you were a warrior, but were you really into games or something?","e":"73 bytes, máximo 68: acortar 5"}
+{"i":28,"jp":"・・・あおりますね。","max":29,"k":"dialog","c":"なら何でちゃんと投げねーんだ！ ‖ 僕は・・・","d":"...You're really fanning the flames.","e":"36 bytes, máximo 29: acortar 7"}
+{"i":29,"jp":"元気なときに声をかけてみるでやんす。","max":53,"k":"dialog","c":"あまり体が ‖ （カプッ）","d":"I'll try talking to them when they're in good spirits, yansu.","e":"61 bytes, máximo 53: acortar 8"}
+{"i":30,"jp":"どんな手を使ったでやんす？","max":38,"k":"dialog","c":"それどころか、もう一生 ‖ 何人／なんぴと","d":"What did you do to pull that off, yansu?","e":"40 bytes, máximo 38: acortar 2"}
+{"i":31,"jp":"島で手に入れた魚や肉を分けてあげるよ。","max":56,"k":"dialog","c":"今、サルより速く木々を移動したよね！？ ‖ ちゃん・・・名前も","d":"I'll share the fish and meat I got on the island with you.","e":"58 bytes, máximo 56: acortar 2"}
+{"i":32,"jp":"追いかけなきゃ！","max":23,"k":"dialog","c":"あ、あんなに高く・・・ ‖ 不思議な光景ね・・・","d":"I have to chase after it!","e":"25 bytes, máximo 23: acortar 2"}
+{"i":33,"jp":"いよいよ代表決定戦だね！","max":35,"k":"dialog","c":"ヘイ、ストップストップ！ ‖ 発進！！","g":[["決定","OK"]],"d":"Finally, the Representative Showdown!","e":"37 bytes, máximo 35: acortar 2"}
+{"i":34,"jp":"布教大成功だったでやんす！","max":38,"k":"dialog","c":"アニメですし、 ‖ チームを快勝に導きました。","d":"Spreading the word was a big success, yansu!","e":"44 bytes, máximo 38: acortar 6"}
+{"i":35,"jp":"甲子園大会ですよね。","max":29,"k":"dialog","c":"甲子園大会で優勝し、 ‖ 速い球の投げ込み","g":[["甲子園","Koshien"]],"d":"The Koshien tournament, right?","e":"30 bytes, máximo 29: acortar 1"}
+{"i":36,"jp":"ＦＡ権を行使する！","max":26,"k":"dialog","c":"ちをつけてやれてよかったよ。 ‖ おせっかいかもしれんが、","d":"Exercise free agency rights!","e":"28 bytes, máximo 26: acortar 2"}
+{"i":37,"jp":"〈ルール〉\n期間中にパワフェスで\nチームメイトにしたサクセスキャラの\n数で競争します！\nチームメイトをたくさん集めて\nランキング上位を目指しましょう！","max":214,"ln":6,"k":"dialog","c":"〈対象となるモード〉\n以下のモードでの盗塁が記録対象です。\n ‖ 〈記録についての注意〉\nランキング開始前から始めていた\n途中","g":[["パワフェス","Pawafes"],["サクセス","Success"]],"d":"[Rules]\nDuring the period, compete by the number of\nSuccess characters you've made teammates\nin Pawafes!\nCollect as many teammates as you can and\naim for the top of the rankings!","e":"líneas [2, 3] superan 24 celdas (1056 px)"}
+{"i":38,"jp":"あー、そこはもう覚えてるね。","max":41,"k":"dialog","c":"んでしっかり決めろよ。 ‖ ゲームで過ごす","d":"Ah, you've already memorized that part, huh.","e":"44 bytes, máximo 41: acortar 3"}
+{"i":39,"jp":"が特に有名だな。","max":23,"k":"dialog","c":"務めて参ります。 ‖ しかも、そいつら並みのやつが","d":"is especially famous, huh.","e":"26 bytes, máximo 23: acortar 3"}
+{"i":40,"jp":"遊びに行かない？","max":23,"k":"dialog","c":"受け取ってね！ ‖ うーん、連続で同じところは","d":"Want to go out somewhere?","e":"25 bytes, máximo 23: acortar 2"}
+{"i":41,"jp":"答え！　運命を感じたから！","max":38,"k":"dialog","c":"ヨロシク！ ‖ サヨナラ～！","d":"The answer! Because I felt it was fate!","e":"39 bytes, máximo 38: acortar 1"}
+{"i":42,"jp":"頭を使うゲームだが、楽しいと思うぞ。","max":53,"k":"dialog","c":"２人でお ‖ トレーニングについての本なんだけど、","d":"It's a game that makes you think, but I think it's fun.","e":"55 bytes, máximo 53: acortar 2"}
+{"i":43,"jp":"夜景でも見に行こうよ。","max":32,"k":"dialog","c":"どう、キレイでしょ。 ‖ はい、レッツゴーです！","d":"Let's go see the night view or something.","e":"41 bytes, máximo 32: acortar 9"}
+{"i":44,"jp":"出たか！？","max":14,"k":"dialog","c":"が出るって・・・ ‖ あっちです！","d":"Did it show up!?","e":"16 bytes, máximo 14: acortar 2"}
+{"i":45,"jp":"明日は練習もないし、山へ行かない？","max":50,"k":"dialog","c":"・・・この場面で、あなたならどうしますか？ ‖ では、必要な情報を後でメールしますね。","d":"No practice tomorrow, so want to go to the mountains?","e":"53 bytes, máximo 50: acortar 3"}
+{"i":46,"jp":"予報通り晴れてるね！","max":29,"k":"dialog","c":"特におすすめだからね。 ‖ 今そんな気分なので。","d":"Clear skies, just like the forecast!","e":"36 bytes, máximo 29: acortar 7"}
+{"i":47,"jp":"くん、守備練習しない？","max":32,"k":"dialog","c":"打つときは球が来るってわかってますけど、 ‖ また同じ顔の人が来たでやんす。","d":"...kun, want to practice fielding?","e":"34 bytes, máximo 32: acortar 2"}
+{"i":48,"jp":"勝負をすると、人間性が出るからな。","max":50,"k":"dialog","c":"目標の ‖ ミッキーは","d":"A match reveals a person's true character, you know.","e":"52 bytes, máximo 50: acortar 2"}
+{"i":49,"jp":"じゃあ、やるんだな。","max":29,"k":"dialog","c":"オレがいなくてどう戦うってんだよ。 ‖ やってやるよ！","d":"So, you're really doing it, huh?","e":"32 bytes, máximo 29: acortar 3"}
+{"i":50,"jp":"おっ、飛ばしてるな。","max":29,"k":"dialog","c":"どうしたの？　兄さん。 ‖ このきんつばを４分の１・・・","d":"Whoa, you're really hitting them far.","e":"37 bytes, máximo 29: acortar 8"}
+{"i":51,"jp":"ま、似たようなもんやろ。","max":35,"k":"dialog","c":"普通に食べますよ。 ‖ 糖分／とうぶん","d":"Well, it's pretty much the same, yeah?","e":"38 bytes, máximo 35: acortar 3"}
+{"i":52,"jp":"予想的中でやんす！","max":26,"k":"dialog","c":"くんもいるでやんすね。 ‖ すみませんでした！","d":"Just as I predicted, yansu!","e":"27 bytes, máximo 26: acortar 1"}
+{"i":53,"jp":"野球選手育成サポートシステムですね。","max":53,"k":"dialog","c":"改めて整理すると、 ‖ だから、私たちと試合してくれないだろうか？","d":"So it's the baseball player development support system, right?","e":"62 bytes, máximo 53: acortar 9"}
+{"i":54,"jp":"こんなところに落ちてるなんて！","max":44,"k":"dialog","c":"形跡／けいせき ‖ 回す機械がなけりゃ意味ないよな・・・","d":"Didn't expect to find this lying around here!","e":"45 bytes, máximo 44: acortar 1"}
+{"i":55,"jp":"練習器材の手入れですね。","max":35,"k":"dialog","c":"スケジュールパネルです。 ‖ 年生がたるんでいたので","d":"Taking care of the practice equipment, right?","e":"45 bytes, máximo 35: acortar 10"}
+{"i":56,"jp":"小学校の幼馴染の○○だよ！","max":38,"k":"dialog","c":"とても美味しかった。 ‖ しまったな。","d":"I'm your childhood friend ++ from elementary school!","e":"52 bytes, máximo 38: acortar 14"}
+{"i":57,"jp":"よう、元気か？","max":20,"k":"dialog","c":"しまったな。 ‖ 専務になったぜ。","d":"Hey, how've you been?","e":"21 bytes, máximo 20: acortar 1"}
+{"i":58,"jp":"何か食べたい？","max":20,"k":"dialog","c":"すまんな、あの ‖ になりました・・・","d":"Want to eat something?","e":"22 bytes, máximo 20: acortar 2"}
+{"i":59,"jp":"これからも、よろしくね！","max":35,"k":"dialog","c":"いきなりすみません、 ‖ あたしも・・・ずっと、","d":"Looking forward to working with you!","e":"36 bytes, máximo 35: acortar 1"}
+{"i":60,"jp":"どうするんだ？","max":20,"k":"dialog","c":"年だな。 ‖ されていないようだが。","d":"What are you going to do?","e":"25 bytes, máximo 20: acortar 5"}
+{"i":61,"jp":"両手笑い。","max":14,"k":"dialog","c":"とほほ ‖ ４人向き逆","d":"Laughing with both hands.","e":"25 bytes, máximo 14: acortar 11"}
+{"i":62,"jp":"〈ルール〉\n期間中にプレイしたサクセスで集めた\n彼女候補キャラの好感度の総合値で\n競争します！\nいろんな子と仲良くなって\nランキング上位を目指しましょう！","max":220,"ln":6,"k":"dialog","c":"ランキングの報酬がプレゼントに送られました。 ‖ 〈ルール〉\n期間中にサクセスで作成した\n選手の所持特殊能力数","g":[["サクセス","Success"]],"d":"[Rules]\nRanking is based on the total affection\nof girlfriend candidates collected in Success\nduring the event period.\nGet close to lots of girls and\naim for the top of the rankings!","e":"líneas [3] superan 24 celdas (1056 px)"}
+{"i":63,"jp":"そうかな？","max":14,"k":"dialog","c":"れているだけで、 ‖ うわあ、相変わらず切れ味","d":"Do you think so?","e":"16 bytes, máximo 14: acortar 2"}
+{"i":64,"jp":"何が「遊んでほしかったら」じゃ！","max":47,"k":"dialog","c":"人間、できてるからな！ ‖ もっとワシの","d":"What's this 'if you want to play with me' nonsense!","e":"51 bytes, máximo 47: acortar 4"}
+{"i":65,"jp":"もう十分なほど、もらってるよ。","max":44,"k":"dialog","c":"うっ、野球と ‖ アレを親父にも話したら、すげえ","d":"I've already gotten more than enough, you know.","e":"47 bytes, máximo 44: acortar 3"}
+{"i":66,"jp":"ここは特に人が多いわね。","max":35,"k":"dialog","c":"０：５０００円より少ない ‖ 私の行動を観察していたのね。","d":"There sure are a lot of people here.","e":"36 bytes, máximo 35: acortar 1"}
+{"i":67,"jp":"どんなお店なのか楽しみだわ。","max":41,"k":"dialog","c":"私の行動を観察していたのね。 ‖ 経験してきたけど・・・","d":"I'm looking forward to seeing what kind of shop it is.","e":"54 bytes, máximo 41: acortar 13"}
+{"i":68,"jp":"全速力で向かうわ！","max":26,"k":"dialog","c":"行き先を教えてください！ ‖ 新年一発目のあいさつは気持ちよく、ね！","d":"I'm heading there at full speed!","e":"32 bytes, máximo 26: acortar 6"}
+{"i":69,"jp":"あれはただの風の音よ。","max":32,"k":"dialog","c":"いているのよ。 ‖ なかなかいい寒気がするね！","d":"That was just the sound of the wind.","e":"36 bytes, máximo 32: acortar 4"}
+{"i":70,"jp":"そういうのも悪くないな。","max":35,"k":"dialog","c":"じゃあ、フォームを見るぐらいはしてあげますよ。 ‖ 集中できるってのはわかります。","d":"That kind of thing isn't bad either.","e":"36 bytes, máximo 35: acortar 1"}
+{"i":71,"jp":"ナイスプレー！\n\n今、行った【ダイビングキャッチ】はボールとの\n距離感をよく見て、使用しましょう。","max":140,"ln":4,"k":"dialog","c":"アウトにならなかったようです。\n\nＬスティックで打球の方向に ‖ オススメです。","d":"Nice play!\n\nFor the [Diving Catch] you just used, watch the ball\nclosely to judge the distance before using it.","e":"líneas [3, 4] superan 24 celdas (1056 px)"}
+{"i":72,"jp":"本当ですよね。","max":20,"k":"dialog","c":"ウサギと ‖ 実・・・み、","d":"That's true, isn't it.","e":"22 bytes, máximo 20: acortar 2"}
+{"i":73,"jp":"・・・まあこうなるよな。","max":35,"k":"dialog","c":"指示／しじ ‖ 前言撤回／ぜんげんてっかい","d":"...Yeah, I figured it'd end like this.","e":"38 bytes, máximo 35: acortar 3"}
+{"i":74,"jp":"ナメんじゃねぇぞ！！","max":29,"k":"dialog","c":"全国の ‖ 調子にもよるでやんすから、","d":"Don't you dare look down on us!!","e":"32 bytes, máximo 29: acortar 3"}
+{"i":75,"jp":"誰がカネマールだ！","max":26,"k":"dialog","c":"気合で勝つでやんすよ、 ‖ 中学全国ベスト４の","d":"Who're you calling Kanemaru!","e":"28 bytes, máximo 26: acortar 2"}
+{"i":76,"jp":"それだけだと思うんですがね。","max":41,"k":"dialog","c":"・・・お気持ち、わかります。 ‖ オレと組まないか？","d":"I don't think that's all there is to it, though.","e":"48 bytes, máximo 41: acortar 7"}
+{"i":77,"jp":"やっぱり基本は笑顔だな。","max":35,"k":"dialog","c":"機械を直す時の ‖ る・・・。","d":"Smiling is still the basics, after all.","e":"39 bytes, máximo 35: acortar 4"}
+{"i":78,"jp":"ガンコだなー！","max":20,"k":"dialog","c":"のトップに立つってことじゃない。 ‖ きませんね。","d":"Stubborn, aren't you!","e":"21 bytes, máximo 20: acortar 1"}
+{"i":79,"jp":"どうかな。","max":14,"k":"dialog","c":"きませんね。 ‖ あ、すみません。","d":"Well, I don't know.","e":"19 bytes, máximo 14: acortar 5"}
+{"i":80,"jp":"　次はきっと打てるぞ。","max":32,"k":"dialog","c":"早く元の世界に戻って、 ‖ 　って誰かが言ってたらしいよ。","d":" Next time, you'll surely hit it.","e":"33 bytes, máximo 32: acortar 1"}
+{"i":81,"jp":"強いんだろ！","max":17,"k":"dialog","c":"薬師高校　ADVのみ ‖ は強い！","d":"You're strong, right!","e":"21 bytes, máximo 17: acortar 4"}
+{"i":82,"jp":"こんなところで何してるの？","max":38,"k":"dialog","c":"してくるね！ ‖ はっ、しかと心得ました。","d":"What are you doing in a place like this?","e":"40 bytes, máximo 38: acortar 2"}
+{"i":83,"jp":"早く追いかけないと！","max":29,"k":"dialog","c":"待っててくださいね！ ‖ はい、これ！","d":"We have to hurry and catch up!","e":"30 bytes, máximo 29: acortar 1"}
+{"i":84,"jp":"最悪でやんす～！","max":23,"k":"dialog","c":"ＥＸＳＰ、いいですよね？ ‖ 　水のたまり具合で時間を計っていたらしい。","d":"This is the worst, yansu~!","e":"26 bytes, máximo 23: acortar 3"}
+{"i":85,"jp":"そういえばそうだな。","max":29,"k":"dialog","c":"自分のことだけ ‖ 今はヌシらがおもちゃじゃがのう！","d":"Come to think of it, you're right.","e":"34 bytes, máximo 29: acortar 5"}
+{"i":86,"jp":"練習器材に「むにむにボール」を追加します。\nグラウンドレベルが３上がります。","max":111,"ln":2,"k":"dialog","c":"グラウンドレベルが２上がります。　\n※白土のとき ‖ 対ピンチがかなり上がります。","d":"Adds the 'Munimuni Ball' to practice equipment.\nGround Level rises by 3.","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":87,"jp":"お金足りないって？","max":26,"k":"dialog","c":"なにを言われても親父には ‖ まったく、わが息子ながら","d":"Did you say you're short on money?","e":"34 bytes, máximo 26: acortar 8"}
+{"i":88,"jp":"おお、勇気を出したな。","max":32,"k":"dialog","c":"成功率は大変低いと言わざるを得ません。 ‖ 煮／に","d":"Oh, you finally gathered your courage.","e":"38 bytes, máximo 32: acortar 6"}
+{"i":89,"jp":"今じゃプロ顔負けだよ。","max":32,"k":"dialog","c":"素晴らしいひとときでしタ。 ‖ あんなアバター、初めて見ますけど。","d":"You're better than most pros now!","e":"33 bytes, máximo 32: acortar 1"}
+{"i":90,"jp":"ねー、明日は早朝練してみるー？","max":44,"k":"dialog","c":"って言ってなんとかその場は収めましたけどね！ ‖ イメージトレーニングにしよー。","d":"Hey, want to try early morning practice tomorrow?","e":"49 bytes, máximo 44: acortar 5"}
+{"i":91,"jp":"ああ、明日からもがんばるぞ！","max":41,"k":"dialog","c":"いいよ、任せてくれ！ ‖ ２人でゲームで遊んだ！","d":"Yeah, I'll keep working hard from tomorrow!","e":"43 bytes, máximo 41: acortar 2"}
+{"i":92,"jp":"やっぱこの店はいいな。","max":32,"k":"dialog","c":"買い食いも、たまにはいいよね。 ‖ ああ、気にすんなよ！","g":[["はい","Yes"]],"d":"This place is good after all, huh.","e":"34 bytes, máximo 32: acortar 2"}
+{"i":93,"jp":"室内練習場でやればいいんだ！","max":41,"k":"dialog","c":"かっ飛ばしちゃってくださいね～。 ‖ 室内練習場でやればいいんですから！","d":"We can just do it at the indoor practice facility!","e":"50 bytes, máximo 41: acortar 9"}
+{"i":94,"jp":"室内練習場でやればいいんですから！","max":50,"k":"dialog","c":"室内練習場でやればいいんだ！ ‖ ねー、室内練習場で","d":"We can just practice at the indoor facility, right!","e":"51 bytes, máximo 50: acortar 1"}
+{"i":95,"jp":"オレからとっておきのプレゼント！\nなにが入っているかはお楽しみにね！","max":99,"ln":2,"k":"dialog","c":"オレからのプレゼントだよ。\nこれで自分だけの選手を育ててみよ ‖ %d点を加","d":"A special present from me!\nWhat's inside is a surprise, so look forward to it!","e":"líneas [2] superan 24 celdas (1056 px)"}
+{"i":96,"jp":"ナイスけん制！\n二塁にはXボタン、三塁にはYボタンでけん制できます。\nこれで、投球基本操作は終了です。\n操作が不安なら他の練習も遊んでみましょう。","max":208,"ln":4,"k":"dialog","c":"選択した選手の注目する状況を設定します。 ‖ カテゴリー","d":"Nice pickoff!\nUse the X Button for second base and the Y Button for third.\nThat wraps up the basic pitching controls.\nIf you're unsure about the controls, try the other practice drills too.","e":"líneas [2, 4] superan 24 celdas (1056 px)"}
+{"i":97,"jp":"まだまだやな。","max":20,"k":"dialog","c":"体が温まれば、やる気も出てくるかもしれないぞ。 ‖ でこんなにやつれちまった。","d":"Still got a ways to go, huh.","e":"28 bytes, máximo 20: acortar 8"}
+{"i":98,"jp":"そうさ。","max":11,"k":"dialog","c":"帽子／ぼうし ‖ 勝負しろ","d":"That's right.","e":"13 bytes, máximo 11: acortar 2"}
+{"i":99,"jp":"練習中だぞ。","max":17,"k":"dialog","c":"捉／とら ‖ 超真","d":"We're in practice!","e":"18 bytes, máximo 17: acortar 1"}
+{"i":100,"jp":"どれどれ？","max":14,"k":"dialog","c":"ね、誰にいじってもらったの？ ‖ 炊／た","d":"Let's see, then?","e":"16 bytes, máximo 14: acortar 2"}

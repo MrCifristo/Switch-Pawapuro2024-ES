@@ -1,0 +1,51 @@
+{
+ "id": "msgbatch_01Nng8gz1J2k83VH3ikc1Cgt",
+ "created": "2026-10-18 00:41:03",
+ "requests": {
+  "dlg1-r3-haiku-batch_001": {
+   "src": "data/en/batches/dlg1_retry_3_haiku_c/batch_001.jsonl",
+   "dst": "data/en/out/dlg1/retry3_batch_001.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 6
+  },
+  "exe1-r3-haiku-batch_001": {
+   "src": "data/en/batches/exe1_retry_3_haiku_c/batch_001.jsonl",
+   "dst": "data/en/out/exe1/retry3_batch_001.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 25
+  },
+  "exe1-r3-haiku-batch_002": {
+   "src": "data/en/batches/exe1_retry_3_haiku_c/batch_002.jsonl",
+   "dst": "data/en/out/exe1/retry3_batch_002.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 25
+  },
+  "exe1-r3-haiku-batch_003": {
+   "src": "data/en/batches/exe1_retry_3_haiku_c/batch_003.jsonl",
+   "dst": "data/en/out/exe1/retry3_batch_003.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 15
+  }
+ },
+ "fetched": "2026-10-18 00:52:16",
+ "usage": {
+  "sonnet": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "haiku": [
+   13749,
+   9381,
+   3127,
+   56739
+  ]
+ },
+ "cost_usd": 0.0151,
+ "failed": []
+}

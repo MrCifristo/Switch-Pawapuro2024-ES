@@ -96,3 +96,23 @@ Válidas según `validate.py`, frente a los subagentes de Claude Code:
 - Por API Sonnet en `high` casi no razona (la salida es solo el JSON) e ignora `max`; la instrucción
   de contar antes de responder (en `API_NOTE`) ayuda, y `xhigh` lo deja al nivel de los subagentes.
 - Proyección por texto: Haiku ≈ $0.00004 · Sonnet high ≈ $0.0004 · Sonnet xhigh ≈ $0.0011.
+
+## Bloques exe1 + dlg1 por API (2026-10-18)
+
+124,291 textos (exe1: 111,118 interfaz y descripciones del exe; dlg1: 13,173 conversaciones).
+Sonnet `high` para interfaz, Haiku `medium` para frases; reintentos de Sonnet en `xhigh`.
+
+| Pasada | Textos | Válidos acumulados | Costo |
+|---|---|---|---|
+| Primera | 124,291 | 117,463 (94.5 %) | $17.21 |
+| Reintento 1 (lotes de 100) | 6,828 | 120,192 | $5.60 |
+| Reintento 2 (lotes de 25) | 4,099 | 124,217 | $3.54 |
+| Reintento 3 (tras el fix de `%`) | 91 | 124,281 (99.99 %) | $0.09 |
+| **Total** | | | **$26.44** |
+
+- Reintentos en `xhigh` con lotes de 100: 20 de 34 peticiones se cortaron por `max_tokens` (32k).
+  Ahora `MAX_TOKENS = 64000` y `collect.py --size 25` para los reintentos.
+- **`%` suelto** (`50% Album` → `% A`, `Win %`): `VERIFY_EXE` lo detectó como especificador de más.
+  `validate.enc(en, jp)` escribe todo `%` que no sea un especificador del original como `％`
+  (mismo glifo, 3 bytes); el validador cuenta esos bytes y el regex incluye `%a`/`%A`.
+- Build: `VERIFY_EXE` y `VERIFY_RDB` pasan. Mod `F4-EXE1` (incluye ui1). Pendiente de prueba en Eden.

@@ -1,0 +1,25 @@
+{"i":1,"jp":"ペナント設定のトレードが、\n「COM同士はしない」に設定されているため、\n自チーム以外のトレードは選択できません。","max":160,"ln":3,"k":"dialog","c":"これ以上は追加できません。 ‖ ペナント設定のドラフトが、\n「なし」に設定されています。","g":[["ペナント","Pennant"],["設定","Setup"]],"d":"Pennant Setup Trade is set to\n\"No Trades Between COMs,\"\nso you can only select trades involving your own team.","e":"líneas [3] superan 24 celdas (1056 px)"}
+{"i":2,"jp":"ケガ選手は日数に関わらず２軍に落とします。\n（チーム状況によって落ちない場合あり）","max":120,"ln":2,"k":"dialog","c":"積極的に使う ‖ ケガをしたという理由だけでは２軍に落としません。","d":"Injured players are sent to the 2nd team regardless of days.\n(Not always, depending on team status.)","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":3,"jp":"スランプ状態になった選手はスターティングメンバーから外します。\n（チーム状況によって外れない場合あり）","max":150,"ln":2,"k":"dialog","c":"ケガをしたという理由だけでは２軍に落としません。 ‖ 与四球数による評価。","d":"Players in a slump are removed from the starting lineup.\n(May not apply depending on team status.)","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":4,"jp":"移籍元チームの１軍野手人数が\n必要最低人数を下回るため\n移籍できません。","max":103,"ln":3,"k":"dialog","c":"シーズンMVP受賞による評価。 ‖ 試合の勝ち数が同じで、勝敗がつかない場合には","d":"Original team's 1st team position players are\nbelow the required minimum.\nTransfer not possible.","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":5,"jp":"通訳を通さず、自分の日本語でコメントするなど\n日本文化に馴染む努力をしている。","max":114,"ln":2,"k":"dialog","c":"また、チーム愛が強く絶対に移籍はしないと公言している。 ‖ マイナスの特殊能力を克服するのが苦手なようです。","d":"Speaks in his own Japanese without an interpreter, etc.\nMakes an effort to fit into Japanese culture.","e":"líneas [1, 2] superan 24 celdas (1056 px)"}
+{"i":6,"jp":"やっぱりやめとくか。","max":29,"k":"dialog","c":"今日はやめておくか。 ‖ 今日はやめて、","d":"Guess we'll skip it after all.","e":"30 bytes, máximo 29: acortar 1"}
+{"i":7,"jp":"にやらないか？","max":20,"k":"dialog","c":"すごいわかりやすいイメージだ！ ‖ ２人で強くなろう！","d":"Want to give it a go?","e":"21 bytes, máximo 20: acortar 1"}
+{"i":8,"jp":"２人で強くなろう！","max":26,"k":"dialog","c":"にやらないか？ ‖ ・・・呼ばれない。","d":"Let's get stronger together!","e":"28 bytes, máximo 26: acortar 2"}
+{"i":9,"jp":"けっこう達筆だし。","max":26,"k":"dialog","c":"新しい球種を覚える ‖ ドクン・・・","d":"That's pretty skillful writing.","e":"31 bytes, máximo 26: acortar 5"}
+{"i":10,"jp":"ボクと勝負がしたいだって？","max":38,"k":"dialog","c":"その間に私はより高みを目指してるけど。 ‖ やるだけ時間のムダだ。","d":"In the meantime, I'm aiming even higher.","e":"40 bytes, máximo 38: acortar 2"}
+{"i":11,"jp":"気合い入れろよ。","max":23,"k":"dialog","c":"全部、絶妙にコーヒーと合わねーんだよな。 ‖ チャンスに強い","g":[["気合","Spirt"]],"d":"Put your Spirit into it!","e":"24 bytes, máximo 23: acortar 1"}
+{"i":12,"jp":"・・・むっ！？　","max":23,"k":"dialog","c":"このようにメッセージを入力して・・・ ‖ ・・・よーし！　オレもいつか","d":"Entering a message like this...","e":"31 bytes, máximo 23: acortar 8"}
+{"i":13,"jp":"バカは余計ですよっ！","max":29,"k":"dialog","c":"ファンあってのこと。 ‖ それほどでも・・・","d":"Calling me an idiot is too much!","e":"32 bytes, máximo 29: acortar 3"}
+{"i":14,"jp":"かぜだ。","max":11,"k":"dialog","c":"知らないのか？ ‖ なんだと～。","d":"It's a cold.","e":"12 bytes, máximo 11: acortar 1"}
+{"i":15,"jp":"よし、監督を胴上げしよう！","max":38,"k":"dialog","c":"先輩のがんばりを思えば、当然の結果だな。 ‖ ３０回・・・","d":"Alright, let's toss the manager in the air!","e":"43 bytes, máximo 38: acortar 5"}
+{"i":16,"jp":"キミの研究をかぎつけたらしい。","max":44,"k":"dialog","c":"やっぱり野球は楽しいよ ‖ 　ニャイピ社とはライバル関係にある。","d":"Looks like they caught wind of your research.","e":"45 bytes, máximo 44: acortar 1"}
+{"i":17,"jp":"１軍に昇格したぜ！","max":26,"k":"dialog","c":"もしかして、今でも・・・ ‖ 受けとれ。　　専属コーチ。","d":"Got promoted to the 1st team!","e":"29 bytes, máximo 26: acortar 3"}
+{"i":18,"jp":"タイムリーにエースの爪がはがれて１回戦負け・・・","max":71,"k":"dialog","c":"お、思い出したっ！ ‖ こらーーー、オマエら！！","d":"Our ace's nail peeled off at the worst time, and we lost in round one...","e":"72 bytes, máximo 71: acortar 1"}
+{"i":19,"jp":"無くてはならない存在ッスよ。","max":41,"k":"dialog","c":"こらーーー、オマエら！！ ‖ すぐに片付けて帰りますー！！","d":"You're an indispensable presence, you know.","e":"43 bytes, máximo 41: acortar 2"}
+{"i":20,"jp":"まぁ物は大切にしないといかんな。","max":47,"k":"dialog","c":"オレの心のどこかにいつも ‖ このグラブも置いていったんだろう。","d":"Well, you really should take care of your things.","e":"49 bytes, máximo 47: acortar 2"}
+{"i":21,"jp":"・・・ありがと。","max":23,"k":"dialog","c":"今日はありがと！　楽しかったわ！ ‖ 少しは喜びなさいよ～。","d":"Thanks for today! I had fun!","e":"28 bytes, máximo 23: acortar 5"}
+{"i":22,"jp":"さん。最近冷たいよー。","max":32,"k":"dialog","c":"有名になりたいでやんす！ ‖ よく分からないけど・・・ありがとう。","d":"I just want to be popular, yansu!","e":"33 bytes, máximo 32: acortar 1"}
+{"i":23,"jp":"一緒に行こう。","max":20,"k":"dialog","c":"よく分からないけど・・・ありがとう。 ‖ うん。プロ野球選手だよ。","d":"-san. You've been cold lately~.","e":"31 bytes, máximo 20: acortar 11"}
+{"i":24,"jp":"うん。プロ野球選手だよ。","max":35,"k":"dialog","c":"一緒に行こう。 ‖ ありがとー！　ボク","d":"I don't really get it, but... thanks.","e":"37 bytes, máximo 35: acortar 2"}
+{"i":25,"jp":"結局、お野菜のコースにした。","max":41,"k":"dialog","c":"ドキドキさせてしまうなんて。 ‖ 春の甲子園大会に出場する高校は勝つために・・・","d":"In the end, I went with the veggie course.","e":"42 bytes, máximo 41: acortar 1"}

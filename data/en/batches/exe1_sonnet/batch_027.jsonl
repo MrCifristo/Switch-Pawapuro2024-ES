@@ -1,0 +1,100 @@
+{"key": "6bf4bf374ae9", "jp": "対左投手ダウン", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チャンスがダウンします。", "next": "通算%d打点"}, "ruby": [], "gloss": [["対左投手", "vs. Lefty Pitchers", "vs LHP"]]}
+{"key": "d58dc7af297e", "jp": "通算%d打点", "maxb": 14, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "対左投手ダウン", "next": "通算%dセーブ"}, "ruby": [], "gloss": [["打点", "RBI", "RBI"]]}
+{"key": "a0bc7db29d08", "jp": "通算%dセーブ", "maxb": null, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "通算%d打点", "next": "最多セーブ%d回"}, "ruby": [], "gloss": [["セーブ", "Saves", "SV"]]}
+{"key": "5c8029e50f62", "jp": "最多セーブ%d回", "maxb": null, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "通算%dセーブ", "next": "ゴールデングラブ%d回"}, "ruby": [], "gloss": [["セーブ", "Saves", "SV"]]}
+{"key": "ba4131ca3e12", "jp": "ゴールデングラブ%d回", "maxb": 29, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "最多セーブ%d回", "next": "日本シリーズＭＶＰ%d回"}, "ruby": [], "gloss": []}
+{"key": "8d3c18cf1875", "jp": "日本シリーズＭＶＰ%d回", "maxb": 32, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ゴールデングラブ%d回", "next": "捕球練習%d日"}, "ruby": [], "gloss": [["日本シリーズ", "Japan Series", "Japan Series"]]}
+{"key": "ea8636831302", "jp": "捕球練習%d日", "maxb": 17, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "日本シリーズＭＶＰ%d回", "next": "万能型に進化"}, "ruby": [], "gloss": [["捕球", "Catching", "Catch"]]}
+{"key": "78627834bd15", "jp": "万能型に進化", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "捕球練習%d日", "next": "コーチ育成力A確定"}, "ruby": [], "gloss": []}
+{"key": "93cb66178c94", "jp": "コーチ育成力A確定", "maxb": 25, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "万能型に進化", "next": "５年"}, "ruby": [], "gloss": []}
+{"key": "0624aa2618f7", "jp": "５年", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "コーチ育成力A確定", "next": "一度に交渉できる年俸ランクＡとＢの選手は合計２人までです。\n（自分のチームからＦＡ宣言した選手をのぞく）"}, "ruby": [], "gloss": []}
+{"key": "e5d79ba4b043", "jp": "金銭をもらう", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "世界の野球に触れて自分を高めたい。", "next": "この選手は補償の対象外です。"}, "ruby": [], "gloss": []}
+{"key": "ad997497a250", "jp": "現在交流戦首位", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "このアイテムはシーズン中しか使用できません。", "next": "リーグ優勝！"}, "ruby": [], "gloss": [["交流戦", "Interleague", "Interleague"]]}
+{"key": "e7c43b0918db", "jp": "ゲーム差なしの%d位", "maxb": 26, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "リーグ優勝！", "next": "チームや選手の記録、選手名鑑や記録アルバムなどを確認します。"}, "ruby": [], "gloss": []}
+{"key": "a46391d3dfd0", "jp": "野手　%3d％", "maxb": 15, "lines": 1, "specs": ["%3d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チームや選手の記録、選手名鑑や記録アルバムなどを確認します。", "next": "マジック点灯"}, "ruby": [], "gloss": []}
+{"key": "7e72470214bd", "jp": "マジック点灯", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野手　%3d％", "next": "リーグ優勝直前"}, "ruby": [], "gloss": []}
+{"key": "970dc7fc897b", "jp": "肩力が%d", "maxb": null, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "アレンジチームを削除します。", "next": "守備力%d以下"}, "ruby": [], "gloss": [["肩力", "Arm Strength", "Arm"]]}
+{"key": "da0c73c16e0f", "jp": "守備力%d以下", "maxb": 17, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "肩力が%d", "next": "スタミナ%d以下"}, "ruby": [], "gloss": [["守備力", "Fielding", "Fielding"]]}
+{"key": "ddfd133cee02", "jp": "スタミナ%d以下", "maxb": 20, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "守備力%d以下", "next": "通算勝ち越し"}, "ruby": [], "gloss": [["スタミナ", "Stamina", "Stamina"]]}
+{"key": "e4cfbb19a70f", "jp": "通算勝ち越し", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スタミナ%d以下", "next": "シーズン初球安打"}, "ruby": [], "gloss": []}
+{"key": "fe21543cbfcf", "jp": "シーズン初球安打", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "通算勝ち越し", "next": "前置詞だけで設定することは出来ません。"}, "ruby": [], "gloss": [["安打", "Hits", "H"]]}
+{"key": "8e4c87ca6c06", "jp": "ファイターズ", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "前置詞だけで設定することは出来ません。", "next": "海外留学中の選手はいません"}, "ruby": [], "gloss": []}
+{"key": "1b0ee0728ab6", "jp": "海外留学中の選手はいません", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ファイターズ", "next": "代表チームの情報は確認・変更できません。"}, "ruby": [], "gloss": [["はい", "Yes", "Yes"]]}
+{"key": "d30dc8db0975", "jp": "右投", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野手能力", "next": "HQS率"}, "ruby": [], "gloss": []}
+{"key": "4009853dd76d", "jp": "HQS率", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "右投", "next": "ＦＡの権利をもっているかどうか。"}, "ruby": [], "gloss": []}
+{"key": "46e9369be80e", "jp": "最多併殺打", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "自分の四死球や打たれて出たランナーが得点したことによる失点。", "next": "先発投手の防御率。"}, "ruby": [], "gloss": [["併殺", "Double Plays", "DP"]]}
+{"key": "6cc4eb322f1d", "jp": "対左打数", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "先発投手の防御率。", "next": "満塁本塁打の歴代シーズン記録です。"}, "ruby": [], "gloss": []}
+{"key": "6074804e82fe", "jp": "松田", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "投手チームベスト", "next": "正田"}, "ruby": [], "gloss": []}
+{"key": "827d90b102a8", "jp": "正田", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "松田", "next": "黒木"}, "ruby": [], "gloss": []}
+{"key": "61e426e5da08", "jp": "黒木", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "正田", "next": "ジョンソン"}, "ruby": [], "gloss": []}
+{"key": "b27c76edda84", "jp": "ジョンソン", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "黒木", "next": "本多"}, "ruby": [], "gloss": []}
+{"key": "bf6002cb76d1", "jp": "本多", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ジョンソン", "next": "１イニング最多得点"}, "ruby": [], "gloss": []}
+{"key": "f7e032f6152a", "jp": "１イニング最多得点", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "本多", "next": "順位"}, "ruby": [], "gloss": []}
+{"key": "089e9c4a778d", "jp": "ファン人数報告", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "COMは選手を海外留学させません。", "next": "他チームへコピー"}, "ruby": [], "gloss": []}
+{"key": "f3901194d3ae", "jp": "他チームへコピー", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ファン人数報告", "next": "区切り勝率"}, "ruby": [], "gloss": []}
+{"key": "f01c66338670", "jp": "区切り勝率", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "他チームへコピー", "next": "被本塁打数による評価。"}, "ruby": [], "gloss": []}
+{"key": "8cc380529645", "jp": "器用さ重視", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "規定投球回を達成することで加算される評価。", "next": "放出選手"}, "ruby": [], "gloss": []}
+{"key": "7f53c008971d", "jp": "選手としてではなく", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "放出選手", "next": "こともできます。"}, "ruby": [], "gloss": []}
+{"key": "53e7c873f860", "jp": "記録アルバムは", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "」などとなっているので注意しましょう。", "next": "では、希望に合う新外国人選手を発掘して"}, "ruby": [], "gloss": []}
+{"key": "647b63345b6f", "jp": "では、希望に合う新外国人選手を発掘して", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "記録アルバムは", "next": "ありますので、獲得する場合には"}, "ruby": [], "gloss": []}
+{"key": "2a4d836708c7", "jp": "では、チームの", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "２５歳以下の選手", "next": "練習器材のレベルを上げたり、グッズを開発したりしたい場合には、"}, "ruby": [], "gloss": []}
+{"key": "95e930964246", "jp": "ふたつ名を設定した選手は、", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "するごとに回復します。", "next": "獲得した選手特性アイテムは使用して初めて効果を発揮します。"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "05263acc5244", "jp": "成長なし", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "獲得した選手特性アイテムは使用して初めて効果を発揮します。", "next": "引退試合は年間で最大５人まで設定できますが"}, "ruby": [], "gloss": []}
+{"key": "41f37f6dcaa4", "jp": "設定できる数は", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "として扱うようにできるものです。", "next": "変わります"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "118bece7ff05", "jp": "変わります", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "設定できる数は", "next": "登場はしません"}, "ruby": [], "gloss": []}
+{"key": "d69bfe43a928", "jp": "登場はしません", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "変わります", "next": "獲得し合う"}, "ruby": [], "gloss": []}
+{"key": "6fa281d4735a", "jp": "獲得し合う", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "登場はしません", "next": "入団できない期間"}, "ruby": [], "gloss": []}
+{"key": "c237b35b5267", "jp": "発掘力：", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "能力がアップしました！", "next": "チーム愛が"}, "ruby": [], "gloss": []}
+{"key": "88bd834ff954", "jp": "チーム愛が", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "発掘力：", "next": "ううううううううううううううううう"}, "ruby": [], "gloss": []}
+{"key": "436dd30aa92f", "jp": "ううううううううううううううううう", "maxb": 51, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チーム愛が", "next": "熱戦を期待しましょう！"}, "ruby": [], "gloss": []}
+{"key": "9bd0bae04cee", "jp": "サブポジ", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "どの球団が指名するのか注目しましょう！", "next": "きたようです！"}, "ruby": [], "gloss": []}
+{"key": "e700657b5d7d", "jp": "クライマックス パ", "maxb": 25, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "予備投票を行うチームを選択します。", "next": "ゴールデングラブ遊撃手"}, "ruby": [], "gloss": []}
+{"key": "2b68ec848764", "jp": "ゴールデングラブ遊撃手", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "クライマックス パ", "next": "人気者出場"}, "ruby": [], "gloss": [["遊撃手", "Shortstop", "SS"]]}
+{"key": "d5eebab204d7", "jp": "人気者出場", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ゴールデングラブ遊撃手", "next": "チーム連勝記録１５達成"}, "ruby": [], "gloss": [["人気者", "Fan Favorite", "Fan Fav"]]}
+{"key": "f017b3a835b5", "jp": "チーム連勝記録１５達成", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "人気者出場", "next": "純和製チームで勝利"}, "ruby": [], "gloss": []}
+{"key": "59c86e5f0264", "jp": "純和製チームで勝利", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チーム連勝記録１５達成", "next": "１ゲーム２０安打"}, "ruby": [], "gloss": [["勝利", "Wins", "W"]]}
+{"key": "7aef3ee13edd", "jp": "１ゲーム２０安打", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "純和製チームで勝利", "next": "４０発トリオ誕生"}, "ruby": [], "gloss": [["安打", "Hits", "H"]]}
+{"key": "de39ad6862ce", "jp": "４０発トリオ誕生", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１ゲーム２０安打", "next": "完封勝利達成"}, "ruby": [], "gloss": []}
+{"key": "c70f8faca8bc", "jp": "完封勝利達成", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "４０発トリオ誕生", "next": "ランニング本塁打達成"}, "ruby": [], "gloss": [["勝利", "Wins", "W"], ["完封", "Shutout", "SHO"]]}
+{"key": "297056d8d97e", "jp": "ランニング本塁打達成", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "完封勝利達成", "next": "１ゲーム１２打点達成"}, "ruby": [], "gloss": [["本塁打", "Home Runs", "HR"]]}
+{"key": "d2664dd0b7ac", "jp": "１ゲーム１２打点達成", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ランニング本塁打達成", "next": "投手三冠（勝利数、防御率、奪三振）"}, "ruby": [], "gloss": [["打点", "RBI", "RBI"]]}
+{"key": "84287d40ea5f", "jp": "投手三冠（勝利数、防御率、奪三振）", "maxb": 51, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１ゲーム１２打点達成", "next": "防御率０点台達成"}, "ruby": [], "gloss": [["奪三振", "Strikeout Artist", "K Artist"], ["防御率", "ERA", "ERA"], ["投手", "Pitcher", "P"], ["勝利", "Wins", "W"]]}
+{"key": "814012a772db", "jp": "防御率０点台達成", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "投手三冠（勝利数、防御率、奪三振）", "next": "野手で最優秀選手獲得"}, "ruby": [], "gloss": [["防御率", "ERA", "ERA"]]}
+{"key": "517aeda50ef8", "jp": "野手で最優秀選手獲得", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "防御率０点台達成", "next": "６８犠打達成"}, "ruby": [], "gloss": []}
+{"key": "4f551939eaea", "jp": "６８犠打達成", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野手で最優秀選手獲得", "next": "春田"}, "ruby": [], "gloss": []}
+{"key": "bd96dc14815e", "jp": "春田", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "６８犠打達成", "next": "谷沢"}, "ruby": [], "gloss": []}
+{"key": "f17dbca1e6af", "jp": "谷沢", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "春田", "next": "ノリス"}, "ruby": [], "gloss": []}
+{"key": "45691d5c1569", "jp": "ノリス", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "谷沢", "next": "資金調達"}, "ruby": [], "gloss": []}
+{"key": "6be726caba72", "jp": "資金調達", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ノリス", "next": "特殊能力のわかる数が多くなります。"}, "ruby": [], "gloss": []}
+{"key": "48704a1124a6", "jp": "を持つ", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "特殊能力のわかる数が多くなります。", "next": "巧みなバットコントロールを持つ"}, "ruby": [], "gloss": []}
+{"key": "1e802e51c0dd", "jp": "巧みなバットコントロールを持つ", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "を持つ", "next": "盗塁のチャンスと見ればガンガン盗塁していく積極性を持った選手である。"}, "ruby": [], "gloss": [["コントロール", "Control", "Control"]]}
+{"key": "692aa8a2dbf4", "jp": "オーバースロー向き", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "特に年下からはかなり慕われている。", "next": "海外でプレイしたいという気持ちが強いようです。"}, "ruby": [], "gloss": []}
+{"key": "e531a5a7540b", "jp": "スーパー選手", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "２年目のジンクス", "next": "投内捕"}, "ruby": [], "gloss": []}
+{"key": "76bbdd582637", "jp": "投内捕", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スーパー選手", "next": "リ捕外"}, "ruby": [], "gloss": []}
+{"key": "7b8646d4cab5", "jp": "リ捕外", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "投内捕", "next": "太平洋"}, "ruby": [], "gloss": []}
+{"key": "21afa90163c1", "jp": "太平洋", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "リ捕外", "next": "オリックス・ブルーウェーブ"}, "ruby": [], "gloss": []}
+{"key": "5b30569a044a", "jp": "オリックス・ブルーウェーブ", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "太平洋", "next": "対象"}, "ruby": [], "gloss": [["オリックス", "Buffaloes", "Buffaloes"]]}
+{"key": "44008505d790", "jp": "ポスティングについて", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ペナントデータをセーブします。", "next": "変化球が多彩な投手を条件に指定します。"}, "ruby": [], "gloss": []}
+{"key": "eb8aee295488", "jp": "優勝＆首位打者", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "優先して発掘する条件を設定します。", "next": "タオル"}, "ruby": [], "gloss": []}
+{"key": "ab3ea82f2cad", "jp": "タオル", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "優勝＆首位打者", "next": "30日間スカウト能力がアップし、発掘にかかる日数が半分になります。"}, "ruby": [], "gloss": []}
+{"key": "cf48c4d0df04", "jp": "シーズン登板", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選手1人のスタミナをアップさせます。", "next": "通算失点"}, "ruby": [], "gloss": [["登板", "Appearances", "G"]]}
+{"key": "5559eabfdf30", "jp": "通算失点", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "シーズン登板", "next": "コーチスタミナ練習"}, "ruby": [], "gloss": []}
+{"key": "0dada8049603", "jp": "コーチスタミナ練習", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "通算失点", "next": "主に捕球をアップする。"}, "ruby": [], "gloss": [["スタミナ", "Stamina", "Stamina"]]}
+{"key": "38313fbf5ccd", "jp": "広　島", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "送球がそれにくくなる。", "next": "東　急"}, "ruby": [], "gloss": []}
+{"key": "754c550e24fe", "jp": "東　急", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "広　島", "next": "3回ビハインド勝敗"}, "ruby": [], "gloss": []}
+{"key": "090b318b68bc", "jp": "3回ビハインド勝敗", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "東　急", "next": "日本プロ野球の両リーグの二軍で、東日本に"}, "ruby": [], "gloss": []}
+{"key": "1a21bd4254b9", "jp": "内野手のこと", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "日本プロ野球の両リーグの二軍で、東日本に", "next": "守備を前進させて走者を"}, "ruby": [], "gloss": []}
+{"key": "9fda61c1e3b3", "jp": "守備を前進させて走者を", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "内野手のこと", "next": "り下ろすような投げ方"}, "ruby": [], "gloss": []}
+{"key": "a1f63e87f31d", "jp": "り下ろすような投げ方", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "守備を前進させて走者を", "next": "チームカテゴリーが"}, "ruby": [], "gloss": []}
+{"key": "9f4fe123d0f5", "jp": "チームカテゴリーが", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "り下ろすような投げ方", "next": "疲れがとても早くとれるようになる"}, "ruby": [], "gloss": []}
+{"key": "a8b72be44b74", "jp": "疲れがとても早くとれるようになる", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チームカテゴリーが", "next": "その間に入って"}, "ruby": [], "gloss": []}
+{"key": "b19fcc8f88b6", "jp": "その間に入って", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "疲れがとても早くとれるようになる", "next": "を防ぎたいときに間に入ることが多い"}, "ruby": [], "gloss": []}
+{"key": "a4330acbdec6", "jp": "を防ぎたいときに間に入ることが多い", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "その間に入って", "next": "の大きさにすることで"}, "ruby": [], "gloss": []}
+{"key": "af9b4b41a6d3", "jp": "の大きさにすることで", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "を防ぎたいときに間に入ることが多い", "next": "が十分に"}, "ruby": [], "gloss": []}
+{"key": "2abcc1ee8e62", "jp": "が十分に", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "の大きさにすることで", "next": "１勝のアドバンテージが与えられる"}, "ruby": [], "gloss": []}
+{"key": "b3c3f61de4bf", "jp": "１勝のアドバンテージが与えられる", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "が十分に", "next": "それぞれ専用でミットと呼ばれる"}, "ruby": [], "gloss": []}
+{"key": "34430bb7dea7", "jp": "それぞれ専用でミットと呼ばれる", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１勝のアドバンテージが与えられる", "next": "選手枠に登録した選手のこと"}, "ruby": [], "gloss": []}
+{"key": "f753a165c6e0", "jp": "選手枠に登録した選手のこと", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "それぞれ専用でミットと呼ばれる", "next": "しているピッチャーを"}, "ruby": [], "gloss": []}
+{"key": "3abbdb2fe63e", "jp": "しているピッチャーを", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選手枠に登録した選手のこと", "next": "のピッチャーと交代させること"}, "ruby": [], "gloss": []}
+{"key": "cbd165ad80af", "jp": "のピッチャーと交代させること", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "しているピッチャーを", "next": "年数や"}, "ruby": [], "gloss": []}
+{"key": "9e23591d8d84", "jp": "年数や", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "のピッチャーと交代させること", "next": "１アウト以下でランナーが１人以上いるときに"}, "ruby": [], "gloss": []}

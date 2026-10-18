@@ -1,0 +1,25 @@
+{"i":1,"jp":"さっそく探検だ！","max":23,"k":"dialog","c":"じゃあさっそく ‖ うちのチームは絶対勝てるよ！","d":"Let's explore right away!","e":"25 bytes, máximo 23: acortar 2"}
+{"i":2,"jp":"これはチャンスかも！","max":29,"k":"dialog","c":"プロに行くお手伝いして・・・。 ‖ でも、試合になったら","g":[["チャンス","Clutch"]],"d":"Maybe this is a Clutch chance!","e":"30 bytes, máximo 29: acortar 1"}
+{"i":3,"jp":"参考にしてね！","max":20,"k":"dialog","c":"ふふ、ダテに生徒会長やってないよー。 ‖ 神様のご","d":"Use it for reference!","e":"21 bytes, máximo 20: acortar 1"}
+{"i":4,"jp":"ほっぺたが落ちるでやんす！","max":38,"k":"dialog","c":"どっちを開けようか。 ‖ いつも通りだ！","d":"It's so good it melts your cheeks, yansu!","e":"41 bytes, máximo 38: acortar 3"}
+{"i":5,"jp":"１軍かよ～！？","max":20,"k":"dialog","c":"１アウトも取れず ‖ が１つ","d":"First team, really~!?","e":"21 bytes, máximo 20: acortar 1"}
+{"i":6,"jp":"おいしいわね！","max":20,"k":"dialog","c":"んでいるだろう・・・ ‖ すっごくおいしいです！","d":"It's so good, isn't it!","e":"23 bytes, máximo 20: acortar 3"}
+{"i":7,"jp":"きれいですわね。","max":23,"k":"dialog","c":"えぇ、いいですよー。 ‖ られたんですか・・・？","d":"It's beautiful, isn't it?","e":"25 bytes, máximo 23: acortar 2"}
+{"i":8,"jp":"ところでよ。","max":17,"k":"dialog","c":"についた ‖ 取材を受けることになった！","d":"By the way, though.","e":"19 bytes, máximo 17: acortar 2"}
+{"i":9,"jp":"今日はどこ行く？","max":23,"k":"dialog","c":"、５０年後にタイムスリップ！ ‖ しんぼさん！","d":"Where are we going today?","e":"25 bytes, máximo 23: acortar 2"}
+{"i":10,"jp":"ずいぶん研究熱心な気がしてさ。","max":44,"k":"dialog","c":"どのスイーツもキラキラ ‖ なんだね。","d":"I feel like you're pretty dedicated to research, you know.","e":"58 bytes, máximo 44: acortar 14"}
+{"i":11,"jp":"明日は早朝練しようぜ！","max":32,"k":"dialog","c":"まだ時間もありますし、練習しますか・・・？ ‖ ごめん、じゃあ帰るね・・・","d":"Let's do early practice tomorrow!","e":"33 bytes, máximo 32: acortar 1"}
+{"i":12,"jp":"オンラインで始めると、オフラインの中断データは消されます。\nよろしいですか？","max":111,"ln":2,"k":"dialog","c":"試合は簡単だが、試合の経験点は減ります。 ‖ オンラインでのセーブデータの保存に失敗しました。\nもう一度セ","d":"Starting online will erase your suspended offline data.\nAre you sure?","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":13,"jp":"次はボールを遠くに飛ばしてみましょう！\n\nＲ/ＳＲボタンでミートカーソルを【強振】にできます。\n強振は当てにくいですが、強い打球を打てます。","max":201,"ln":4,"k":"dialog","c":"この選手を代走に出すことはできません。 ‖ 次は少し難しいですが、実戦形式で\nボールを打ち2塁まで進塁し","g":[["ミート","Contact"]],"d":"Next, let's try hitting the ball far!\n\nUse the R/SR button to set the Contact cursor to [Power Swing].\nPower Swings are harder to connect with, but make strong hits.","e":"líneas [3, 4] superan 24 celdas (1056 px)"}
+{"i":14,"jp":"次は少し難しいですが、実戦形式で\nボールを打ち2塁まで進塁してみましょう！\n\n強振で打つと2塁まで進塁しやすくなります。","max":169,"ln":4,"k":"dialog","c":"次はボールを遠くに飛ばしてみましょう！\n\nＲ/ＳＲボタンでミ ‖ へ！","d":"This one's tougher. Try a game-style drill!\nHit the ball and advance to 2nd base!\n\nPower Swings make it easier to reach 2nd base.","e":"líneas [4] superan 24 celdas (1056 px)"}
+{"i":15,"jp":"勝負で、決める！","max":23,"k":"dialog","c":"それに、得意。 ‖ するでやんす！","d":"Let's settle it with a match!","e":"29 bytes, máximo 23: acortar 6"}
+{"i":16,"jp":"おお、悪いな。","max":20,"k":"dialog","c":"い、いいえでやんす・・・ ‖ してもらえよ。","d":"Oh, sorry about that.","e":"21 bytes, máximo 20: acortar 1"}
+{"i":17,"jp":"千香君、勝負しよう！","max":29,"k":"dialog","c":"それにしてもそっくりでやんすねえ。 ‖ しかねないから、","d":"Chika-kun, let's have a match!","e":"30 bytes, máximo 29: acortar 1"}
+{"i":18,"jp":"ごまかされへんぞ！","max":26,"k":"dialog","c":"体がナマってしょうがねぇ。 ‖ 空に映像が流れてたからな。","d":"Don't think you can fool me!","e":"28 bytes, máximo 26: acortar 2"}
+{"i":19,"jp":"夏の甲子園大会が終わった後に\n高校日本代表選手が選ばれます。\n私たちの学校からも\n非常に能力の高い選手や\n直前の夏の甲子園大会で\n結果を残した選手は\n代表に選ばれる可能性があります。\nもし、高校日本代表として\n活躍することができれば\n大きな成長を見込めます！\n","max":369,"ln":11,"k":"dialog","c":"超ノリノリになると特訓パネルで\n成功しやすくなります！\nまた ‖ スクラップブックに集めた記事を\n見ることができます","g":[["甲子園","Koshien"]],"d":"After the summer Koshien tournament ends,\nHigh School Japan National Team players are selected.\nFrom our school as well,\nplayers with very high abilities\nand players who put up results\nin the most recent summer Koshien\nmay be chosen for the national team.\nIf they can perform well as part of\nthe High School Japan National Team,\nthey can expect big growth!\n","e":"líneas [1, 2] superan 24 celdas (1056 px)"}
+{"i":20,"jp":"まだまだこれからだな。","max":32,"k":"dialog","c":"・・・なぁ、 ‖ りのないように","d":"We've still got a long way to go.","e":"33 bytes, máximo 32: acortar 1"}
+{"i":21,"jp":"その努力、認めてあげるよ。","max":38,"k":"dialog","c":"選手全員の経験値が上がりやすくなる ‖ ぎなんだ？","d":"I'll acknowledge that effort, you know.","e":"39 bytes, máximo 38: acortar 1"}
+{"i":22,"jp":"先場所なんて幕内優勝だもんな！","max":44,"k":"dialog","c":"あいさつぐらいしていってもいいじゃないか！ ‖ あちこち転々としていたが、","d":"You won the makuuchi title last tournament, after all!","e":"54 bytes, máximo 44: acortar 10"}
+{"i":23,"jp":"・・・よし、今年もがんばるぞ。","max":44,"k":"dialog","c":"くんが今覚えている ‖ （ポツン、ポツン","d":"...Alright, I'm gonna do my best this year too.","e":"47 bytes, máximo 44: acortar 3"}
+{"i":24,"jp":"思いっきり熱唱したら、スカッとするさ。","max":56,"k":"dialog","c":"みんなでエンジョイしてよ！ ‖ だし、本来はオレや","d":"Belting out a song at the top of your lungs really clears your head.","e":"68 bytes, máximo 56: acortar 12"}
+{"i":25,"jp":"この手紙はちゃんと預かるよ。","max":41,"k":"dialog","c":"ここで会うのももう何回目だか覚えてないな。 ‖ オレが立ってるところに","d":"I'll make sure to take good care of this letter.","e":"48 bytes, máximo 41: acortar 7"}

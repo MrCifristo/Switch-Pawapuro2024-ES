@@ -1,0 +1,25 @@
+{"i":1,"jp":"もどうせ同じでしょうけど、","max":38,"k":"ui_rdb","c":"よく考えて買わないとですね・・・ ‖ アタシが外れたからアンタが当たったのよ。","d":"you'll probably be the same anyway, but","e":"39 bytes, máximo 38: acortar 1"}
+{"i":2,"jp":"君は君でもう少し","max":23,"k":"ui_rdb","c":"じゃ、アタシは買ってくるね。 ‖ かされるな。","d":"You think a bit more too, ","e":"26 bytes, máximo 23: acortar 3"}
+{"i":3,"jp":"スキルは条件を満たすと効果を","max":41,"k":"ui_rdb","c":"春の甲子園大会開催 ‖ 肩の爆弾","d":"Skills take effect when conditions are met","e":"42 bytes, máximo 41: acortar 1"}
+{"i":4,"jp":"少年闇野","max":11,"k":"ui_rdb","c":"ザコプロ(困った) ‖ 砲丸チョコ%s","d":"Young Yamino","e":"12 bytes, máximo 11: acortar 1"}
+{"i":5,"jp":"砲丸チョコ%s","max":16,"k":"ui_rdb","c":"少年闇野 ‖ 挑戦！%s","d":"Shot Put Choco %s","e":"17 bytes, máximo 16: acortar 1"}
+{"i":6,"jp":"黒／赤","max":8,"k":"ui_rdb","c":"Mr.ドラゴンズ ‖ 低めのボールを打つのがうまい","d":"Black/Red","e":"9 bytes, máximo 8: acortar 1"}
+{"i":7,"jp":"安田","max":5,"k":"ui_rdb","c":"オーティズ ‖ 打率本塁長点盗勝負球自責回","d":"Yasuda","e":"6 bytes, máximo 5: acortar 1"}
+{"i":8,"jp":"惑星","max":5,"k":"ui_rdb","c":"坊っちゃんスタジアム ‖ 五竜郭","d":"Planet","e":"6 bytes, máximo 5: acortar 1"}
+{"i":9,"jp":"五竜郭","max":8,"k":"ui_rdb","c":"惑星 ‖ バルカンズ！","d":"Goryukaku","e":"9 bytes, máximo 8: acortar 1"}
+{"i":10,"jp":"しる","max":5,"k":"ui_rdb","c":"バルカンズ！ ‖ にれ","d":"Vulcans!","e":"8 bytes, máximo 5: acortar 3"}
+{"i":11,"jp":"りる","max":5,"k":"ui_rdb","c":"にれ ‖ ぜる","d":"niresu","e":"6 bytes, máximo 5: acortar 1"}
+{"i":12,"jp":"%d点を加点","max":13,"k":"ui_rdb","c":"ぜる ‖ %d失点、敗戦投手","d":"zeru","e":"especificadores [] ≠ original ['%d'] (mismo orden)"}
+{"i":13,"jp":"%sに%sを浴","max":12,"k":"ui_rdb","c":"%d失点、敗戦投手 ‖ 中堅","d":"%d Runs, Losing P","e":"17 bytes, máximo 12: acortar 5; especificadores ['%d'] ≠ original ['%s', '%s'] (mismo orden)"}
+{"i":14,"jp":"ファウルフライ","max":20,"k":"ui_rdb","c":"中堅 ‖ 審判妨害","d":"%s takes %s","e":"especificadores ['%s', '%s'] ≠ original [] (mismo orden)"}
+{"i":15,"jp":"能力重視","max":11,"k":"ui_rdb","c":"審判妨害 ‖ 多い","d":"Umpire Interference","e":"19 bytes, máximo 11: acortar 8"}
+{"i":16,"jp":"多い","max":5,"k":"ui_rdb","c":"能力重視 ‖ 月額プランで追加された応援曲から選択します。","d":"Ability Focus","e":"13 bytes, máximo 5: acortar 8"}
+{"i":17,"jp":"パターンC","max":12,"k":"ui_rdb","c":"終盤以降 ‖ 起死回生のサヨナラ２点タイムリー！","d":"Late Innings+","e":"13 bytes, máximo 12: acortar 1"}
+{"i":18,"jp":"クライマックス %s","max":23,"k":"ui_rdb","c":"その調子ですわよ\nあと　%d／%d回 ‖ あと少し！守り切れるか！","d":"Go-Ahead Bases-Loaded Walk","e":"26 bytes, máximo 23: acortar 3; especificadores [] ≠ original ['%s'] (mismo orden)"}
+{"i":19,"jp":"%d試合連続となる%d号ＨＲ","max":33,"k":"ui_rdb","c":"あと少し！守り切れるか！ ‖ 日本シリーズ","d":"Climax %s","e":"especificadores ['%s'] ≠ original ['%d', '%d'] (mismo orden)"}
+{"i":20,"jp":"チャンスA","max":12,"k":"ui_rdb","c":"日本シリーズ ‖ んきゃ～！　絶対勝てるのよー！","g":[["チャンス","Clutch"]],"d":"%d-Game HR Streak, HR #%d","e":"25 bytes, máximo 12: acortar 13; especificadores ['%d', '%d'] ≠ original [] (mismo orden)"}
+{"i":21,"jp":"荻野貴司選手応援歌","max":26,"k":"ui_rdb","c":"選手テーマ：（巨人）「浅野翔吾選手のテーマ」 ‖ 選手テーマ：（ソフトバンク）「今宮健太選手のテーマ」","d":"Cheer Song: (Buffaloes) \"SKY\"","e":"29 bytes, máximo 26: acortar 3"}
+{"i":22,"jp":"汎用５","max":8,"k":"ui_rdb","c":"オリジナル２ ‖ ガジェット落合","d":"General 5","e":"9 bytes, máximo 8: acortar 1"}
+{"i":23,"jp":"７点","max":5,"k":"ui_rdb","c":"監督試合の一発勝負 ‖ 同点のとき最大３回まで延長します。それでも同点だった場合は引","d":"7 Runs","e":"6 bytes, máximo 5: acortar 1"}
+{"i":24,"jp":"南斗千首龍撃","max":17,"k":"ui_rdb","c":"ピンクシェイク ‖ するめだいがく","d":"Nanto Dragon Strike","e":"19 bytes, máximo 17: acortar 2"}
+{"i":25,"jp":"一三塁","max":8,"k":"ui_rdb","c":"エンドラン、バント、盗塁の成功率があがります。 ‖ %d試合連続安打継続中","d":"1st & 3rd","e":"9 bytes, máximo 8: acortar 1"}

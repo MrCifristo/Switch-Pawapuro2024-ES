@@ -1,0 +1,100 @@
+{"key": "a49f05feccbd", "jp": "うーん、なんだか調子が上がらないなぁ。", "maxb": 57, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "はいっ、ペナント！", "next": "全力投球だ！"}, "ruby": [], "gloss": []}
+{"key": "7da73acc6bf9", "jp": "全力投球だ！", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "うーん、なんだか調子が上がらないなぁ。", "next": "また一緒に練習シマショウ！"}, "ruby": [], "gloss": []}
+{"key": "895cc8782d1d", "jp": "また一緒に練習シマショウ！", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "全力投球だ！", "next": "体を痛めてしまった。"}, "ruby": [], "gloss": []}
+{"key": "35c2f4b6f750", "jp": "体を痛めてしまった。", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "また一緒に練習シマショウ！", "next": "ごめん、明日は予定が・・・"}, "ruby": [], "gloss": []}
+{"key": "b2f4fdd90610", "jp": "で、博士が何かしたの？", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ごめん、明日は予定が・・・", "next": "ふう、やっかいな事が起きなきゃいいけど・・・"}, "ruby": [], "gloss": []}
+{"key": "9441bc9fd67f", "jp": "ふう、やっかいな事が起きなきゃいいけど・・・", "maxb": 66, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "で、博士が何かしたの？", "next": "・・・悩んでも仕方がないから行こう。"}, "ruby": [], "gloss": []}
+{"key": "8179218a57c2", "jp": "・・・悩んでも仕方がないから行こう。", "maxb": 54, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ふう、やっかいな事が起きなきゃいいけど・・・", "next": "ギョギョ？"}, "ruby": [], "gloss": []}
+{"key": "ab33bbe04cea", "jp": "ギョギョ？", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "・・・悩んでも仕方がないから行こう。", "next": "ギョ～。"}, "ruby": [], "gloss": []}
+{"key": "d1ba730fd8cf", "jp": "ギョ～。", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ギョギョ？", "next": "色ノ変化ヲ見ルノガ基本デース。"}, "ruby": [], "gloss": []}
+{"key": "115d2c432d15", "jp": "色ノ変化ヲ見ルノガ基本デース。", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ギョ～。", "next": "あ、ポケットからキーが。"}, "ruby": [], "gloss": []}
+{"key": "5fec052097d7", "jp": "あ、ポケットからキーが。", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "色ノ変化ヲ見ルノガ基本デース。", "next": "本当ニチョットダケニナリマスヨ。"}, "ruby": [], "gloss": []}
+{"key": "b776f9eeb4eb", "jp": "本当ニチョットダケニナリマスヨ。", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "あ、ポケットからキーが。", "next": "パワーを強くする"}, "ruby": [], "gloss": []}
+{"key": "bd10e7a758ca", "jp": "博士！　目が！　目が怖いっ！！！", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "パワーを強くする", "next": "みす"}, "ruby": [], "gloss": []}
+{"key": "ae84927850c8", "jp": "立ち返っていたのだ。", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "さて、練習に・・・", "next": "じゃ、散歩するでやんす。"}, "ruby": [], "gloss": []}
+{"key": "70353400752f", "jp": "じゃ、散歩するでやんす。", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "立ち返っていたのだ。", "next": "放っておこう。"}, "ruby": [], "gloss": []}
+{"key": "694d7e7f232e", "jp": "放っておこう。", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "じゃ、散歩するでやんす。", "next": "早朝のジョギングは気持ちいいなぁ。"}, "ruby": [], "gloss": []}
+{"key": "8baa890127bb", "jp": "早朝のジョギングは気持ちいいなぁ。", "maxb": 51, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "放っておこう。", "next": "、何して遊ぶでやんすか。"}, "ruby": [], "gloss": []}
+{"key": "a67a7165798e", "jp": "、何して遊ぶでやんすか。", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "早朝のジョギングは気持ちいいなぁ。", "next": "今日は取材が入るんでやんすよ。"}, "ruby": [], "gloss": []}
+{"key": "f927aae87108", "jp": "今日は取材が入るんでやんすよ。", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "、何して遊ぶでやんすか。", "next": "　後頭部強打」"}, "ruby": [], "gloss": []}
+{"key": "1b28da292c24", "jp": "まあ普通だったってことかな。", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "　後頭部強打」", "next": "とほほ～。"}, "ruby": [], "gloss": []}
+{"key": "4a1cedfacfc5", "jp": "とほほ～。", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "まあ普通だったってことかな。", "next": "こんな表情の写真載せたら"}, "ruby": [], "gloss": []}
+{"key": "47d62f78bcbb", "jp": "あー！　消費期限を１カ月過ぎてる！", "maxb": 51, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "こんな表情の写真載せたら", "next": "なんてこった～。"}, "ruby": [], "gloss": []}
+{"key": "bf8d4da8f797", "jp": "なんてこった～。", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "あー！　消費期限を１カ月過ぎてる！", "next": "あなたがちゃんと生活しているか"}, "ruby": [], "gloss": []}
+{"key": "8fc923f18aca", "jp": "ふ～ん・・・そう。", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "あなたがちゃんと生活しているか", "next": "オレも久しぶりに母さんと会えて安心したよ。"}, "ruby": [], "gloss": []}
+{"key": "433956abb3f1", "jp": "オレも久しぶりに母さんと会えて安心したよ。", "maxb": 63, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ふ～ん・・・そう。", "next": "もっと有名な選手探さなきゃ。"}, "ruby": [], "gloss": []}
+{"key": "32245ac7835c", "jp": "もっと有名な選手探さなきゃ。", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "オレも久しぶりに母さんと会えて安心したよ。", "next": "それから延々、"}, "ruby": [], "gloss": []}
+{"key": "b1f9a235abec", "jp": "余計なこと考えるなっ！", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "それから延々、", "next": "何がなくなったの？"}, "ruby": [], "gloss": []}
+{"key": "a0b043e328be", "jp": "何がなくなったの？", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "余計なこと考えるなっ！", "next": "残念だけど、時間外の練習はしない方がいいって。"}, "ruby": [], "gloss": []}
+{"key": "e7a445f75c5c", "jp": "残念だけど、時間外の練習はしない方がいいって。", "maxb": 69, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "何がなくなったの？", "next": "マラソンも、急に止まると"}, "ruby": [], "gloss": []}
+{"key": "a53c032b68b0", "jp": "ふう・・・でやんすよ～。", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "【えんがちょ】", "next": "ああ、選手モデルと呼ばれるやつだね。"}, "ruby": [], "gloss": []}
+{"key": "578749e9234c", "jp": "ああ、選手モデルと呼ばれるやつだね。", "maxb": 54, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ふう・・・でやんすよ～。", "next": "仮分岐・本番では撤去されます。"}, "ruby": [], "gloss": []}
+{"key": "044f6b13b356", "jp": "仮分岐・本番では撤去されます。", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ああ、選手モデルと呼ばれるやつだね。", "next": "と言われたいものでやんすね！"}, "ruby": [], "gloss": []}
+{"key": "72301abdd24d", "jp": "と言われたいものでやんすね！", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "仮分岐・本番では撤去されます。", "next": "心のたるみか～。"}, "ruby": [], "gloss": []}
+{"key": "0effc3f89716", "jp": "心のたるみか～。", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "と言われたいものでやんすね！", "next": "いま１度考えてみるよ。"}, "ruby": [], "gloss": []}
+{"key": "e454ccf23598", "jp": "いま１度考えてみるよ。", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "心のたるみか～。", "next": "の話でやんす。"}, "ruby": [], "gloss": []}
+{"key": "2fc1b8e28925", "jp": "の話でやんす。", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "いま１度考えてみるよ。", "next": "気がするなあ。"}, "ruby": [], "gloss": []}
+{"key": "adeb28d2b5c2", "jp": "気がするなあ。", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "の話でやんす。", "next": "スマホで確認できるから見てみるでやんす。"}, "ruby": [], "gloss": []}
+{"key": "1e6b9c9a29fc", "jp": "スマホで確認できるから見てみるでやんす。", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "気がするなあ。", "next": "ホミッ、ホミッ！"}, "ruby": [], "gloss": []}
+{"key": "e51be7254ec1", "jp": "変化球練習が強化された。", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ホミッ、ホミッ！", "next": "のチームとの試合だ。"}, "ruby": [], "gloss": [["変化球", "Breaking Ball", "Breaking"]]}
+{"key": "9a4276819a45", "jp": "のチームとの試合だ。", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "変化球練習が強化された。", "next": "ファーム選手権出場可能性あり"}, "ruby": [], "gloss": []}
+{"key": "3eec136576f8", "jp": "タイトルランキングミッションが発動しました。", "maxb": 66, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ファーム選手権出場可能性あり", "next": "、監督が呼んでいたぞ。"}, "ruby": [], "gloss": []}
+{"key": "dba6e650782e", "jp": "、監督が呼んでいたぞ。", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "タイトルランキングミッションが発動しました。", "next": "みんな、よくがんばったぞ。"}, "ruby": [], "gloss": []}
+{"key": "fc4bf963f8e8", "jp": "みんな、よくがんばったぞ。", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "、監督が呼んでいたぞ。", "next": "しっかり頼むぞ！"}, "ruby": [], "gloss": []}
+{"key": "1464a687f44e", "jp": "しっかり頼むぞ！", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "みんな、よくがんばったぞ。", "next": "、オマエはキャプテンとして"}, "ruby": [], "gloss": []}
+{"key": "46a474ee76dc", "jp": "本の大活躍でした。", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "サイコロの結果：", "next": "なんか自信が湧いてきたぞ！"}, "ruby": [], "gloss": []}
+{"key": "826662c3559a", "jp": "なんか自信が湧いてきたぞ！", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "本の大活躍でした。", "next": "んでしまったようだな、すまない。"}, "ruby": [], "gloss": []}
+{"key": "8c33c7599a36", "jp": "んでしまったようだな、すまない。", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "なんか自信が湧いてきたぞ！", "next": "そういえば、「私たちを救ってくれ」って"}, "ruby": [], "gloss": []}
+{"key": "b6cb32e63e96", "jp": "　５０年以上前から仮想空間の研究をしていた博士。", "maxb": 72, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "博士", "next": "羨／うらや"}, "ruby": [], "gloss": []}
+{"key": "0782180034ae", "jp": "いなしなし、イェイ！", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "羨／うらや", "next": "ちー、どっちが"}, "ruby": [], "gloss": []}
+{"key": "ec187e13ecf4", "jp": "　ニュースなどをファンに向けて発信している。", "maxb": 66, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "と呼ばれていた", "next": "それが、きみに"}, "ruby": [], "gloss": []}
+{"key": "d7f63c9390d7", "jp": "オレがプロになってチームを導く？", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "それが、きみに", "next": "お前が抜けたあと、"}, "ruby": [], "gloss": []}
+{"key": "fa6b650f8878", "jp": "んでやろうぜ、最高に明るいヤツを！", "maxb": 51, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "お前が抜けたあと、", "next": "自分たちを信じて"}, "ruby": [], "gloss": []}
+{"key": "fe641d2c7348", "jp": "私１人ではほぼ不可能だった。", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "自分たちを信じて", "next": "たちと同じ気持ちになる。"}, "ruby": [], "gloss": []}
+{"key": "ccb0a40cf0cf", "jp": "たちと同じ気持ちになる。", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "私１人ではほぼ不可能だった。", "next": "負けないでやんすよ！"}, "ruby": [], "gloss": []}
+{"key": "68bb23db6e34", "jp": "負けないでやんすよ！", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "たちと同じ気持ちになる。", "next": "なんの、"}, "ruby": [], "gloss": []}
+{"key": "beaf0a7eeba6", "jp": "でも、次は負けませんからネ！", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "なんの、", "next": "の１つに、"}, "ruby": [], "gloss": []}
+{"key": "56759b7d1fee", "jp": "データを見ても、何も分からないでやんす！", "maxb": 60, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "の１つに、", "next": "目の前の試合を落とさないのも大事ですよ！"}, "ruby": [], "gloss": []}
+{"key": "2c93e154b9ee", "jp": "目の前の試合を落とさないのも大事ですよ！", "maxb": 60, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "データを見ても、何も分からないでやんす！", "next": "しな！"}, "ruby": [], "gloss": []}
+{"key": "294802ed14c4", "jp": "しな！", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "目の前の試合を落とさないのも大事ですよ！", "next": "ぐうう、"}, "ruby": [], "gloss": []}
+{"key": "e26b06cd415a", "jp": "もうどうでもいいんだ。", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ぐうう、", "next": "少し時間をくれ、こちらでできることをまとめてくる。"}, "ruby": [], "gloss": []}
+{"key": "27eb80f5e361", "jp": "少し時間をくれ、こちらでできることをまとめてくる。", "maxb": 75, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "もうどうでもいいんだ。", "next": "の責務なんだ。"}, "ruby": [], "gloss": []}
+{"key": "cb79a462ce87", "jp": "の責務なんだ。", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "少し時間をくれ、こちらでできることをまとめてくる。", "next": "それとこれとは別のことだよ！"}, "ruby": [], "gloss": []}
+{"key": "3c73035602d9", "jp": "それとこれとは別のことだよ！", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "の責務なんだ。", "next": "に足りないのは、力じゃなくて・・・"}, "ruby": [], "gloss": []}
+{"key": "6fdf50b59b63", "jp": "なあ、そろそろ素直になったらどうだ。", "maxb": 54, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "に足りないのは、力じゃなくて・・・", "next": "このボクがね。"}, "ruby": [], "gloss": []}
+{"key": "067334293f3d", "jp": "このボクがね。", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "なあ、そろそろ素直になったらどうだ。", "next": "それを伝えたくてな。"}, "ruby": [], "gloss": []}
+{"key": "4f02e4c1ad3d", "jp": "それを伝えたくてな。", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "このボクがね。", "next": "うん、いい試合だった。"}, "ruby": [], "gloss": []}
+{"key": "821ea8820608", "jp": "うん、いい試合だった。", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "それを伝えたくてな。", "next": "な、なんだかこそばゆいなあ、"}, "ruby": [], "gloss": []}
+{"key": "f276fd63d4b9", "jp": "んだんだね。", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "な、なんだかこそばゆいなあ、", "next": "ね、おじいちゃん？"}, "ruby": [], "gloss": []}
+{"key": "1081e8bdeebf", "jp": "ね、おじいちゃん？", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "んだんだね。", "next": "ちゃんのおじいちゃんでやんすか！？"}, "ruby": [], "gloss": []}
+{"key": "16c0cb23afab", "jp": "ちゃんのおじいちゃんでやんすか！？", "maxb": 51, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ね、おじいちゃん？", "next": "が加わるってことですか。"}, "ruby": [], "gloss": []}
+{"key": "b09ee31d8254", "jp": "が加わるってことですか。", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ちゃんのおじいちゃんでやんすか！？", "next": "くす。"}, "ruby": [], "gloss": []}
+{"key": "84d5d8bfe2a4", "jp": "くす。", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "が加わるってことですか。", "next": "ナイスゲームだった。"}, "ruby": [], "gloss": []}
+{"key": "32876deceaf9", "jp": "ナイスゲームだった。", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "くす。", "next": "全員の力が合わさったおかげで、"}, "ruby": [], "gloss": []}
+{"key": "51db7734d189", "jp": "少しポジティブな気持ちなんだ。", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "全員の力が合わさったおかげで、", "next": "じゃあみんな、そろそろ行くよ！"}, "ruby": [], "gloss": []}
+{"key": "966b817d1e17", "jp": "じゃあみんな、そろそろ行くよ！", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "少しポジティブな気持ちなんだ。", "next": "まさか、負ける未来が見え見えで"}, "ruby": [], "gloss": []}
+{"key": "3d7379c9535b", "jp": "づいているのかい？", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "まさか、負ける未来が見え見えで", "next": "さあ、野球しようぜ！　"}, "ruby": [], "gloss": []}
+{"key": "5e44c2effecf", "jp": "さあ、野球しようぜ！　", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "づいているのかい？", "next": "虹／にじ"}, "ruby": [], "gloss": []}
+{"key": "f79d52156dfa", "jp": "問題があるでやんす！", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "勝てないために経営も厳しかったようで、", "next": "みの１年になりそうですね。"}, "ruby": [], "gloss": []}
+{"key": "79a851e8b668", "jp": "みの１年になりそうですね。", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "問題があるでやんす！", "next": "去年は"}, "ruby": [], "gloss": []}
+{"key": "f8034b3cff0f", "jp": "勝った日も走ってはいるが。", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "去年は", "next": "そこまで思いつめなくても・・・"}, "ruby": [], "gloss": [["はい", "Yes", "Yes"]]}
+{"key": "d511bc6ecb14", "jp": "わかった気がする。", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "そこまで思いつめなくても・・・", "next": "とオレ、２人でチームを支えよう！"}, "ruby": [], "gloss": []}
+{"key": "be09a1532db3", "jp": "とオレ、２人でチームを支えよう！", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "わかった気がする。", "next": "には断れないな。"}, "ruby": [], "gloss": []}
+{"key": "368932b79cff", "jp": "には断れないな。", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "とオレ、２人でチームを支えよう！", "next": "リードで登板なんて少なかったんです。"}, "ruby": [], "gloss": []}
+{"key": "4122cdf8ec45", "jp": "リードで登板なんて少なかったんです。", "maxb": 54, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "には断れないな。", "next": "の気持ち、わかるよ。"}, "ruby": [], "gloss": [["登板", "Appearances", "G"]]}
+{"key": "23df7bbd7f6b", "jp": "の気持ち、わかるよ。", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "リードで登板なんて少なかったんです。", "next": "・・・目標にしてる人との、約束なんだ。"}, "ruby": [], "gloss": []}
+{"key": "f3b93995b005", "jp": "・・・目標にしてる人との、約束なんだ。", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "の気持ち、わかるよ。", "next": "お前らが負けるようにお願いして来たんだからな！"}, "ruby": [], "gloss": []}
+{"key": "3bbe815fb06f", "jp": "お前らが負けるようにお願いして来たんだからな！", "maxb": 69, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "・・・目標にしてる人との、約束なんだ。", "next": "は止められませんわ。"}, "ruby": [], "gloss": []}
+{"key": "fc0cd9ae3c72", "jp": "は止められませんわ。", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "お前らが負けるようにお願いして来たんだからな！", "next": "頻繁／ひんぱん"}, "ruby": [], "gloss": []}
+{"key": "9c48b120200a", "jp": "キミが開発中だという次世代ＡＩのデータだけでも", "maxb": 69, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ＡＩを作る会社が、", "next": "そうだ、次世代ＡＩのデータを"}, "ruby": [], "gloss": []}
+{"key": "bde55e4d9f0b", "jp": "中の助っ人だな。", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "してくれたら、", "next": "それが、うれしくて・・・"}, "ruby": [], "gloss": []}
+{"key": "37479262b616", "jp": "ニュース？", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "それが、うれしくて・・・", "next": "そんなの悲しいよぉ・・・"}, "ruby": [], "gloss": []}
+{"key": "097f0698e64b", "jp": "とのゲーム差も縮まったぞ！", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "そんなの悲しいよぉ・・・", "next": "あのウナるようなボールが風を切る音・・・まさか！"}, "ruby": [], "gloss": []}
+{"key": "cba1dbc67acc", "jp": "あのウナるようなボールが風を切る音・・・まさか！", "maxb": 72, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "とのゲーム差も縮まったぞ！", "next": "生涯／しょうがい"}, "ruby": [], "gloss": []}
+{"key": "518066cf33bd", "jp": "びるのはまだまだこれからさ。", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "生涯／しょうがい", "next": "どこ行くんですか！"}, "ruby": [], "gloss": []}
+{"key": "797fc283650d", "jp": "どこ行くんですか！", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "びるのはまだまだこれからさ。", "next": "れ・・・"}, "ruby": [], "gloss": []}
+{"key": "789092ef9a1e", "jp": "明るい未来は、その先にあるんですから！", "maxb": 57, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ど、どうしたんだ、", "next": "いっつも"}, "ruby": [], "gloss": []}
+{"key": "99c55a0b7504", "jp": "っぽにした方がいいぜ！", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "錯誤／さくご", "next": "にいると・・・楽しいの。"}, "ruby": [], "gloss": []}
+{"key": "ac8cae00864f", "jp": "ライバルは、敵じゃない。", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "新作を観るなんて許せないでやんす～。", "next": "お主の気づかい、心に留めておくとしよう。"}, "ruby": [], "gloss": []}
+{"key": "6f5f049c7bf0", "jp": "お主の気づかい、心に留めておくとしよう。", "maxb": 60, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "ライバルは、敵じゃない。", "next": "　戦国時代、塩不足で苦しむ"}, "ruby": [], "gloss": []}
+{"key": "6f2eb8ea51c3", "jp": "い、差し入れを持ってきた。", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "dialog", "ctx": {"prev": "上杉謙信", "next": "　近年はこのデブリを回収する活動も行われている。"}, "ruby": [], "gloss": []}

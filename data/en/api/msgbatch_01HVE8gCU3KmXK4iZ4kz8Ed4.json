@@ -1,0 +1,59 @@
+{
+ "id": "msgbatch_01HVE8gCU3KmXK4iZ4kz8Ed4",
+ "created": "2026-10-17 23:36:46",
+ "requests": {
+  "evalapi-r0-sonnet-batch_001": {
+   "src": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/evalapi_sonnet_c/batch_001.jsonl",
+   "dst": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/out/batch_001.sonnet.jsonl",
+   "model": "sonnet",
+   "n": 100
+  },
+  "evalapi-r0-sonnet-batch_002": {
+   "src": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/evalapi_sonnet_c/batch_002.jsonl",
+   "dst": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/out/batch_002.sonnet.jsonl",
+   "model": "sonnet",
+   "n": 100
+  },
+  "evalapi-r0-sonnet-batch_003": {
+   "src": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/evalapi_sonnet_c/batch_003.jsonl",
+   "dst": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/out/batch_003.sonnet.jsonl",
+   "model": "sonnet",
+   "n": 100
+  },
+  "evalapi-r0-haiku-batch_001": {
+   "src": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/evalapi_haiku_c/batch_001.jsonl",
+   "dst": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/out/batch_001.haiku.jsonl",
+   "model": "haiku",
+   "n": 100
+  },
+  "evalapi-r0-haiku-batch_002": {
+   "src": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/evalapi_haiku_c/batch_002.jsonl",
+   "dst": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/out/batch_002.haiku.jsonl",
+   "model": "haiku",
+   "n": 100
+  },
+  "evalapi-r0-haiku-batch_003": {
+   "src": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/evalapi_haiku_c/batch_003.jsonl",
+   "dst": "../../../../../tmp/claude-1000/-home-mrcifristo-Github-PawapuroES/7e89c1d9-3b05-407a-b2f7-648ed1d33d56/scratchpad/pilot/out/batch_003.haiku.jsonl",
+   "model": "haiku",
+   "n": 100
+  }
+ },
+ "fetched": "2026-10-17 23:44:55",
+ "usage": {
+  "sonnet": [
+   23350,
+   5970,
+   2985,
+   7745
+  ],
+  "haiku": [
+   23350,
+   5970,
+   2985,
+   36059
+  ]
+ },
+ "cost_usd": 0.0768,
+ "failed": []
+}

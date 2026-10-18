@@ -1,0 +1,25 @@
+{"i":1,"jp":"得点圏被安","max":14,"k":"ui_rdb","c":"」を永久欠番から外しますか？ ‖ 年俸ランク","d":"RISP Hits Allowed","e":"17 bytes, máximo 14: acortar 3"}
+{"i":2,"jp":"鳥谷","max":5,"k":"ui_rdb","c":"再契約 ‖ 最高勝率","d":"Toritani","e":"8 bytes, máximo 5: acortar 3"}
+{"i":3,"jp":"区切り登板数","max":17,"k":"ui_rdb","c":"成績の悪い選手はスターティングメンバーから外します。\n（チー ‖ 区切り二塁打","g":[["登板","G"]],"d":"Milestone G Pitched","e":"19 bytes, máximo 17: acortar 2"}
+{"i":4,"jp":"将来性重視","max":14,"k":"ui_rdb","c":"勝率第1位投手賞による評価。 ‖ 依頼を受ける","d":"Future Potential","e":"16 bytes, máximo 14: acortar 2"}
+{"i":5,"jp":"現在、","max":8,"k":"ui_rdb","c":"入団しました。 ‖ ドミニカ","d":"Currently,","e":"10 bytes, máximo 8: acortar 2"}
+{"i":6,"jp":"脇田","max":5,"k":"ui_rdb","c":"７００本塁打達成 ‖ 住田","d":"Wakita","e":"6 bytes, máximo 5: acortar 1"}
+{"i":7,"jp":"住田","max":5,"k":"ui_rdb","c":"脇田 ‖ 矢吹","d":"Sumida","e":"6 bytes, máximo 5: acortar 1"}
+{"i":8,"jp":"矢吹","max":5,"k":"ui_rdb","c":"住田 ‖ 深見","d":"Yabuki","e":"6 bytes, máximo 5: acortar 1"}
+{"i":9,"jp":"深見","max":5,"k":"ui_rdb","c":"矢吹 ‖ 加茂","d":"Fukami","e":"6 bytes, máximo 5: acortar 1"}
+{"i":10,"jp":"球界を代表する速球が武器の","max":38,"k":"ui_rdb","c":"基本練習効果見極め ‖ 球質が重いことで知られ、相手打者からすると長打を狙いにくい投","d":"A pitcher whose weapon is a fastball representing the league,","e":"61 bytes, máximo 38: acortar 23"}
+{"i":11,"jp":"守備の急成長","max":17,"k":"ui_rdb","c":"特殊能力を覚える条件がかなり上がります。 ‖ 一塁手向き","d":"Defense Growth Spurt","e":"20 bytes, máximo 17: acortar 3"}
+{"i":12,"jp":"国　鉄","max":8,"k":"ui_rdb","c":"変化球を打つのがうまくなる。 ‖ 全能力から１つの能力を大きくパワーアップできます。","d":"Kokutetsu","e":"9 bytes, máximo 8: acortar 1"}
+{"i":13,"jp":"守ることのできる選手のこと","max":38,"k":"ui_rdb","c":"遠くへボールを投げること ‖ ペナントレース中の特定の試合で","d":"A player who is able to play the position","e":"41 bytes, máximo 38: acortar 3"}
+{"i":14,"jp":"のコースに投球したときに","max":35,"k":"ui_rdb","c":"の道具のこと ‖ アウトかセーフかのきわどい判定になるプレーのこと","d":"when a pitch is thrown to the location of","e":"41 bytes, máximo 35: acortar 6"}
+{"i":15,"jp":"やホームラン王と","max":23,"k":"ui_rdb","c":"その年のリーグ内で一番ホームランを ‖ 相手チームに１点差以上をつけて試合に勝利すること","d":" and the home run king and","e":"26 bytes, máximo 23: acortar 3"}
+{"i":16,"jp":"するとチームに勝ちを","max":29,"k":"ui_rdb","c":"チームの中の強打者のこと ‖ 英語ではｔａｇ（タッグ）というが","d":"When done, the team gets a win","e":"30 bytes, máximo 29: acortar 1"}
+{"i":17,"jp":"するとピッチャーに","max":26,"k":"ui_rdb","c":"得点はランナーとしてホームに ‖ 先発投手が一度もヒットを打たれずに勝利すること","d":"When that happens, the pitcher","e":"30 bytes, máximo 26: acortar 4"}
+{"i":18,"jp":"ホールドの条件は","max":23,"k":"ui_rdb","c":"に向かって ‖ チームが負けたときのピッチャーのこと","g":[["ホールド","HLD"]],"d":"The conditions for a HLD are","e":"28 bytes, máximo 23: acortar 5"}
+{"i":19,"jp":"後逸","max":5,"k":"ui_rdb","c":"けんせい ‖ こうかくだほう","d":"Passed Ball","e":"11 bytes, máximo 5: acortar 6"}
+{"i":20,"jp":"一緒に練習２　断り","max":26,"k":"ui_rdb","c":"母さん襲来Ｂ ‖ オレこそが５億の男！３　投手ＮＧ","d":"Practice Together 2 Decline","e":"27 bytes, máximo 26: acortar 1"}
+{"i":21,"jp":"精神鍛錬Ａ","max":14,"k":"ui_rdb","c":"マト当て勝負Ｂ　敗北 ‖ 盆栽１","g":[["精神","Mind"]],"d":"Mind Training A","e":"15 bytes, máximo 14: acortar 1"}
+{"i":22,"jp":"２軍特訓Ｆ","max":14,"k":"ui_rdb","c":"姫渚のお願い　成功１４ ‖ 熱血特訓１　変化球","d":"Farm Training F","e":"15 bytes, máximo 14: acortar 1"}
+{"i":23,"jp":"熱血特訓１　変化球","max":26,"k":"ui_rdb","c":"２軍特訓Ｆ ‖ ミラクル熱血特訓１　走力","g":[["変化球","Breaking"]],"d":"Hot-Blooded Training 1 Breaking","e":"31 bytes, máximo 26: acortar 5"}
+{"i":24,"jp":"ミラクル熱血特訓１　走力","max":35,"k":"ui_rdb","c":"熱血特訓１　変化球 ‖ 完全無欠のメソッドを目指して３　投手成功","g":[["ミラクル","Miracle"],["走力","Speed"]],"d":"Miracle Hot-Blooded Training 1 Speed","e":"36 bytes, máximo 35: acortar 1"}
+{"i":25,"jp":"体力回復＋","max":14,"k":"ui_rdb","c":"コツ経験点＋＋ ‖ 試合で相手のやる気が1段階下がる","g":[["回復","Recov"]],"d":"Stamina Recov +","e":"15 bytes, máximo 14: acortar 1"}

@@ -1,0 +1,19 @@
+{"i":1,"jp":"野手　%3d％","max":14,"k":"ui_rdb","c":"チームや選手の記録、選手名鑑や記録アルバムなどを確認します。 ‖ マジック点灯","d":"Fielders %3d%","e":"15 bytes, máximo 14: acortar 1"}
+{"i":2,"jp":"HQS率","max":5,"k":"ui_rdb","c":"右投 ‖ ＦＡの権利をもっているかどうか。","d":"HQS%","e":"6 bytes, máximo 5: acortar 1"}
+{"i":3,"jp":"区切り勝率","max":14,"k":"ui_rdb","c":"他チームへコピー ‖ 被本塁打数による評価。","d":"Milestone Win%","e":"16 bytes, máximo 14: acortar 2"}
+{"i":4,"jp":"盗塁成功率","max":14,"k":"ui_rdb","c":"ＯＢ選手（コーチ） ‖ インコース打数","g":[["盗塁","Steal"]],"d":"Steal Succ. %","e":"15 bytes, máximo 14: acortar 1"}
+{"i":5,"jp":"気になる本は・・・","max":26,"k":"ui_rdb","c":"なんとなく気になるな～。 ‖ へ行ってみようよー！","d":"A book I'm curious about...","e":"27 bytes, máximo 26: acortar 1"}
+{"i":6,"jp":"凡打×15%","max":10,"k":"ui_rdb","c":"獲得した特殊能力アイテムはアイテム画面から使用できます。 ‖ 若手","d":"Outs x15%","e":"11 bytes, máximo 10: acortar 1"}
+{"i":7,"jp":"最高勝率","max":11,"k":"ui_rdb","c":"鳥谷 ‖ 雨天中止","d":"Best Win %","e":"12 bytes, máximo 11: acortar 1"}
+{"i":8,"jp":"失投率","max":8,"k":"ui_rdb","c":"スペシャル ‖ 与死球数","d":"Mistake%","e":"10 bytes, máximo 8: acortar 2"}
+{"i":9,"jp":"ちゃんは何を","max":17,"k":"ui_rdb","c":"さん、今行きますー！ ‖ いいと思う、かっこいい、よ・・・！","d":"-chan, what're you","e":"18 bytes, máximo 17: acortar 1"}
+{"i":10,"jp":"強振芯率","max":11,"k":"ui_rdb","c":"レジェンドバトル ‖ ストライク数","d":"Solid Hit %","e":"13 bytes, máximo 11: acortar 2"}
+{"i":11,"jp":"QS率","max":4,"k":"ui_rdb","c":"野球殿堂入りした選手が１人もいません。 ‖ プロ年数","d":"QS%","e":"5 bytes, máximo 4: acortar 1"}
+{"i":12,"jp":"許盗塁率","max":11,"k":"ui_rdb","c":"捕球できるコースの投球を捕球できず、走者を進塁させること。 ‖ サヨナラ本塁打の歴代シーズン記録です。","g":[["盗塁","Steal"]],"d":"SB% Allowed","e":"13 bytes, máximo 11: acortar 2"}
+{"i":13,"jp":"%lu回%d3％","max":11,"k":"ui_rdb","c":"◆完全ウェーバー ‖ ファン人数の最高記録","d":"%lu x %d3%","e":"12 bytes, máximo 11: acortar 1"}
+{"i":14,"jp":"フォーク方向投球率","max":26,"k":"ui_rdb","c":"ＯＢ選手（さ～の） ‖ ストライク投球率","g":[["フォーク","Forkball"]],"d":"Forkball Direction Pitch %","e":"28 bytes, máximo 26: acortar 2"}
+{"i":15,"jp":"自チーム全選手評価９割","max":32,"k":"ui_rdb","c":"年俸操作　　　　　　　　→ ‖ ゴルフ【打ちっぱなし】","d":"Own Team All Players 90% Rating","e":"33 bytes, máximo 32: acortar 1"}
+{"i":16,"jp":"勝率第１位投手賞記念ボール","max":38,"k":"ui_rdb","c":"ビッグ３ ‖ 最多勝記念グラブ","g":[["投手","P"]],"d":"Best Win % Pitcher Commemorative Ball","e":"39 bytes, máximo 38: acortar 1"}
+{"i":17,"jp":"まさか、負ける未来が見え見えで","max":44,"k":"ui_rdb","c":"じゃあみんな、そろそろ行くよ！ ‖ づいているのかい？","d":"Don't tell me, the coming loss is so plain to see,","e":"50 bytes, máximo 44: acortar 6"}
+{"i":18,"jp":"勝率:","max":6,"k":"ui_rdb","c":"すれば ‖ せてくんな。","d":"Win%:","e":"7 bytes, máximo 6: acortar 1"}
+{"i":19,"jp":"確率%d％","max":10,"k":"ui_rdb","c":"ゲーム打数 ‖ 成長期以外","d":"%d% Chance","e":"12 bytes, máximo 10: acortar 2"}

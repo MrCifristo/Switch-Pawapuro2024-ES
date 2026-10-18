@@ -1,0 +1,25 @@
+{"i":1,"jp":"大工","max":5,"k":"ui_rdb","c":"アナウンサー ‖ 焼きそば説明","d":"Carpenter","e":"9 bytes, máximo 5: acortar 4"}
+{"i":2,"jp":"生卵説明","max":11,"k":"ui_rdb","c":"焼きそば説明 ‖ コーヒー説明","d":"Raw Egg Desc.","e":"13 bytes, máximo 11: acortar 2"}
+{"i":3,"jp":"コーヒー説明","max":17,"k":"ui_rdb","c":"生卵説明 ‖ ３０００奪三振達成記念ボール","d":"Coffee Description","e":"18 bytes, máximo 17: acortar 1"}
+{"i":4,"jp":"%2d年目%2d歳","max":14,"k":"ui_rdb","c":"得点圏被安打 ‖ %d/1個","d":"Year %2d, Age %2d","e":"17 bytes, máximo 14: acortar 3"}
+{"i":5,"jp":"一男一女","max":11,"k":"ui_rdb","c":"サクセス顔を設定した選手がいるチームを使用した場合、\n選手の ‖ 新球種選択","d":"Boy and Girl","e":"12 bytes, máximo 11: acortar 1"}
+{"i":6,"jp":"現役ドラフト最終結果","max":29,"k":"ui_rdb","c":"実績があれば何か変わるだろうか。 ‖ ２軍の試合で同点のとき最大１２回まで延長します。それでも同点","g":[["ドラフト","Draft"]],"d":"Active Player Draft Final Results","e":"33 bytes, máximo 29: acortar 4"}
+{"i":7,"jp":"は、なんと","max":14,"k":"ui_rdb","c":"本当／ほんとう ‖ することになりまして","d":"is, believe it or not,","e":"22 bytes, máximo 14: acortar 8"}
+{"i":8,"jp":"普通の練習","max":14,"k":"ui_rdb","c":"ごした。 ‖ しれませんし。","d":"Normal Practice","e":"15 bytes, máximo 14: acortar 1"}
+{"i":9,"jp":"いているからこそ、","max":26,"k":"ui_rdb","c":"なんでしょうね！ ‖ ってば・・・","d":"precisely because it's ..., ","e":"28 bytes, máximo 26: acortar 2"}
+{"i":10,"jp":"【他】橘みずき３","max":23,"k":"ui_rdb","c":"次世代の ‖ 【他】早川あおい４","g":[["橘みずき","Tachibana Mizuki"]],"d":"[Other] Tachibana Mizuki 3","e":"26 bytes, máximo 23: acortar 3"}
+{"i":11,"jp":"【打】掘杉等１","max":20,"k":"ui_rdb","c":"【野】小鷹美麗１ ‖ 【打】鮫島粂太郎１","g":[["掘杉","Horisugi"]],"d":"[Bat] Horisugi Hitoshi 1","e":"24 bytes, máximo 20: acortar 4"}
+{"i":12,"jp":"1球で抑える","max":15,"k":"ui_rdb","c":"フライでアウトを奪う ‖ 打者1人でクリア","g":[["抑え","CL"]],"d":"Close in 1 pitch","e":"16 bytes, máximo 15: acortar 1"}
+{"i":13,"jp":"対右被安打","max":14,"k":"ui_rdb","c":"左打 ‖ FA権","g":[["安打","H"]],"d":"H Allowed vs RHB","e":"16 bytes, máximo 14: acortar 2"}
+{"i":14,"jp":"発掘日","max":8,"k":"ui_rdb","c":"さあ、ペナントレース開幕です！ ‖ 発掘日が","d":"Scout Date","e":"10 bytes, máximo 8: acortar 2"}
+{"i":15,"jp":"発掘日が","max":11,"k":"ui_rdb","c":"発掘日 ‖ をした選手や","d":"The scout date","e":"14 bytes, máximo 11: acortar 3"}
+{"i":16,"jp":"SD_P_EV_BAD1赤文字系","max":23,"k":"ui_rdb","c":"たくさん選択だせるかな ‖ SD_P_ITEM_GETアイテムゲット","d":"SD_P_EV_BAD1 Red Text Type","e":"26 bytes, máximo 23: acortar 3"}
+{"i":17,"jp":"毎回奪三振達成","max":20,"k":"ui_rdb","c":"１００打点？？？？？誕生 ‖ １球？？？達成","g":[["奪三振","K Artist"]],"d":"Every-Inning K Artist","e":"21 bytes, máximo 20: acortar 1"}
+{"i":18,"jp":"西　鉄","max":8,"k":"ui_rdb","c":"ストライクカウントが増えるたびに打力が上がるようになる。 ‖ 近　鉄","d":"Nishitetsu","e":"10 bytes, máximo 8: acortar 2"}
+{"i":19,"jp":"選手や","max":8,"k":"ui_rdb","c":"飛び込んで ‖ ピッチャーが","d":"Players or","e":"10 bytes, máximo 8: acortar 2"}
+{"i":20,"jp":"ほんるいだ","max":14,"k":"ui_rdb","c":"ふぁーすと ‖ まんるいほーむらん","d":"Home Base Steal","e":"15 bytes, máximo 14: acortar 1"}
+{"i":21,"jp":"説教　ＯＫ","max":14,"k":"ui_rdb","c":"強制1軍昇格 ‖ 日本一への道３　投手１失敗","d":"Road to Japan Champs 3: Pitcher 1 Fail","e":"38 bytes, máximo 14: acortar 24"}
+{"i":22,"jp":"居残り練習Ａ","max":17,"k":"ui_rdb","c":"完全無欠のメソッドを目指して３　野手成功 ‖ インターネットＢ　２軍Ａ","d":"Internet B: Minors A","e":"20 bytes, máximo 17: acortar 3"}
+{"i":23,"jp":"インターネットＢ　２軍Ａ","max":35,"k":"ui_rdb","c":"居残り練習Ａ ‖ 特訓！Ｃ","d":"Sharp Tongue Fighter 3: Fielder Success","e":"39 bytes, máximo 35: acortar 4"}
+{"i":24,"jp":"毒舌ファイター３　野手成功","max":38,"k":"ui_rdb","c":"特訓！Ｃ ‖ 公園で散歩Ｃ","d":"Sharp Tongue Fighter 3: Fielder Success","e":"39 bytes, máximo 38: acortar 1"}
+{"i":25,"jp":"白名","max":5,"k":"ui_rdb","c":"デバッグ分岐 ‖ ヒトセ","d":"Shirona","e":"7 bytes, máximo 5: acortar 2"}

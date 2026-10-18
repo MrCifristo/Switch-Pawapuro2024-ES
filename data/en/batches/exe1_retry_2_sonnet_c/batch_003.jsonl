@@ -1,0 +1,25 @@
+{"i":1,"jp":"これからいろんな","max":23,"k":"ui_rdb","c":"いが大っ ‖ えっ・・・あ、","d":"From now on, all kinds of","e":"25 bytes, máximo 23: acortar 2"}
+{"i":2,"jp":"それ、間接","max":14,"k":"ui_rdb","c":"そうだね・・・ぼく、がんばるよ。 ‖ よし、みっちり練習するぞ！","d":"That's an indirect","e":"18 bytes, máximo 14: acortar 4"}
+{"i":3,"jp":"人がフラレるシーンばっかり","max":38,"k":"ui_rdb","c":"・・・って、どっちも同年代じゃないか。 ‖ お前はただでさえ","d":"Nothing but scenes of people getting dumped","e":"43 bytes, máximo 38: acortar 5"}
+{"i":4,"jp":"おっ、早速走り","max":20,"k":"ui_rdb","c":"のノロケ話か・・・ ‖ がんばるでやんす～！","d":"Oh, right away, running","e":"23 bytes, máximo 20: acortar 3"}
+{"i":5,"jp":"たまには、静かに","max":23,"k":"ui_rdb","c":"巨大水槽エリア！ ‖ というのも悪くないわね。","d":"Once in a while, quietly","e":"24 bytes, máximo 23: acortar 1"}
+{"i":6,"jp":"ノドが","max":8,"k":"ui_rdb","c":"後から他のも！ ‖ 悪くなかったな。","d":"My throat","e":"9 bytes, máximo 8: acortar 1"}
+{"i":7,"jp":"夏春連覇回数","max":17,"k":"ui_rdb","c":"マイライフ：対決記録・本塁打最高人数 ‖ 卒業生が「魚屋」になった回数","d":"Summer-Spring Titles","e":"20 bytes, máximo 17: acortar 3"}
+{"i":8,"jp":"友沢亮遭遇回数","max":20,"k":"ui_rdb","c":"阿畑やすし遭遇回数 ‖ マキシマム＝池田＝クリスティン遭遇回数","g":[["友沢亮","Tomozawa Ryo"]],"d":"Tomozawa Ryo Encounters","e":"23 bytes, máximo 20: acortar 3"}
+{"i":9,"jp":"20連勝する","max":13,"k":"ui_rdb","c":"最長飛距離賞獲得回数（バトルルール） ‖ 難易度ノーマル：投手で20R（100人）到達した回数","d":"Win 20 Straight","e":"15 bytes, máximo 13: acortar 2"}
+{"i":10,"jp":"10連勝","max":7,"k":"ui_rdb","c":"フライ打球でアウトになる ‖ シーズン200四球","d":"10 Straight","e":"11 bytes, máximo 7: acortar 4"}
+{"i":11,"jp":"この島のどこかに","max":23,"k":"ui_rdb","c":"あるある、大ありだろ。 ‖ 自称／じしょう","d":"Somewhere on this island","e":"24 bytes, máximo 23: acortar 1"}
+{"i":12,"jp":"やっぱりボクは、明日からもここで","max":47,"k":"ui_rdb","c":"手当てしよう！ ‖ 協力してくれたら、","d":"Yeah, I'll keep staying here from tomorrow on, too","e":"50 bytes, máximo 47: acortar 3"}
+{"i":13,"jp":"　そっくりの","max":17,"k":"ui_rdb","c":"うん、だねー！ ‖ かたじけないのだ・・・","d":" a perfect copy of","e":"18 bytes, máximo 17: acortar 1"}
+{"i":14,"jp":"い腹に","max":8,"k":"ui_rdb","c":"課／か ‖ にして、","d":"empty belly","e":"11 bytes, máximo 8: acortar 3"}
+{"i":15,"jp":"満塁安打男","max":14,"k":"ui_rdb","c":"次年度の新入部員をスカウトしに行きます ‖ 捕　球","g":[["安打","H"]],"d":"Bases-Loaded H Man","e":"18 bytes, máximo 14: acortar 4"}
+{"i":16,"jp":"超ノリノリについて","max":26,"k":"ui_rdb","c":"エースキラーになった。 ‖ 予選大会中","d":"Practice Equipment Upkeep Item","e":"30 bytes, máximo 26: acortar 4"}
+{"i":17,"jp":"予選大会中","max":14,"k":"ui_rdb","c":"超ノリノリについて ‖ 予選大会ベスト１６","d":"About Super Pumped","e":"18 bytes, máximo 14: acortar 4"}
+{"i":18,"jp":"チームの盛り上げ役としても活躍","max":44,"k":"ui_rdb","c":"直球と変化球が見分けづらいフォーム ‖ %s、猛攻%d点奪い勝利","d":"Form that hides fastballs from breaking balls","e":"45 bytes, máximo 44: acortar 1"}
+{"i":19,"jp":"%s、猛攻%d点奪い勝利","k":"ui_rdb","c":"チームの盛り上げ役としても活躍 ‖ 秋の全国大会の魔物が顔をのぞかせる","g":[["勝利","Wins"]],"d":"Also lifts the team's spirits as a hype man","e":"especificadores [] ≠ original ['%s', '%d'] (mismo orden)"}
+{"i":20,"jp":"秋の全国大会の魔物が顔をのぞかせる","max":50,"k":"ui_rdb","c":"%s、猛攻%d点奪い勝利 ‖ %s監督の采配決まらず","d":"%s wins with a %d-run onslaught","e":"especificadores ['%s', '%d'] ≠ original [] (mismo orden)"}
+{"i":21,"jp":"%s監督の采配決まらず","k":"ui_rdb","c":"秋の全国大会の魔物が顔をのぞかせる ‖ 新緑のごとく　あざやかに","d":"The demon of the fall nationals peeks out","e":"especificadores [] ≠ original ['%s'] (mismo orden)"}
+{"i":22,"jp":"新緑のごとく　あざやかに","max":35,"k":"ui_rdb","c":"%s監督の采配決まらず ‖ 神をも恐れぬ心意気","d":"Manager %s can't settle on a strategy","e":"37 bytes, máximo 35: acortar 2; especificadores ['%s'] ≠ original [] (mismo orden)"}
+{"i":23,"jp":"この前の甲子園で","max":23,"k":"ui_rdb","c":"高いバッティング力を評価されて、 ‖ 日の丸を背負っても自分の力を出せた選手は","g":[["甲子園","Koshien"]],"d":"Praised for his great hitting power,","e":"36 bytes, máximo 23: acortar 13"}
+{"i":24,"jp":"華形","max":5,"k":"ui_rdb","c":"おおさわ ‖ ２ドアのスタイリッシュなクルマ。（乗員数２）","d":"Hanagata","e":"8 bytes, máximo 5: acortar 3"}
+{"i":25,"jp":"１軍監督","max":11,"k":"ui_rdb","c":"交渉材料・子供誕生 ‖ ツアーコンダクター","d":"Main Team Mgr","e":"13 bytes, máximo 11: acortar 2"}

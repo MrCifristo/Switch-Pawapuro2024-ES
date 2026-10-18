@@ -1,0 +1,16 @@
+{"i":1,"jp":"まあ、人それぞれってやつね！","max":41,"k":"dialog","c":"えね！ ‖ ふぅ、そろそろ","d":"Well, everyone's different, that's just how it is!","e":"50 bytes, máximo 41: acortar 9"}
+{"i":2,"jp":"ちなみに食べ放題です。","max":32,"k":"dialog","c":"ではまた明日ですね。 ‖ ふう、すばらしい食事だったわ。","d":"By the way, it's all-you-can-eat.","e":"33 bytes, máximo 32: acortar 1"}
+{"i":3,"jp":"にでも行ってみよっか！","max":32,"k":"dialog","c":"でゆっくり過ごさないか？ ‖ ボクはナポリタンにするよ！","d":"Let's go try somewhere like that!","e":"33 bytes, máximo 32: acortar 1"}
+{"i":4,"jp":"ボクも特にないですし、帰りましょうか！","max":56,"k":"dialog","c":"、考え方を変えた方がいいんでしょうか・・・ ‖ おお、当たったのか。","d":"I don't have anything special either, so shall we head home?","e":"60 bytes, máximo 56: acortar 4"}
+{"i":5,"jp":"こんなにあるんだぜ～？","max":32,"k":"dialog","c":"は何を買うか決まったんですか？ ‖ ちょっと待っててくれよ。","d":"There's this many of them, you know?","e":"36 bytes, máximo 32: acortar 4"}
+{"i":6,"jp":"１枚３００円だね！","max":26,"k":"dialog","c":"します・・・ ‖ よーし、ボクも３０枚買います！","d":"It's 300 yen a ticket, right!","e":"29 bytes, máximo 26: acortar 3"}
+{"i":7,"jp":"さすがだぜ～。","max":20,"k":"dialog","c":"後でクールダウンするといいわよ。 ‖ ユニフォームでも、","d":"You should cool down later.","e":"27 bytes, máximo 20: acortar 7"}
+{"i":8,"jp":"そうか、じゃあまたな。","max":32,"k":"dialog","c":"そうですか。じゃあ私は買ってきますから ‖ アロマグッズもあるよ！","d":"Oh, I see. Then I'll go buy it, so...","e":"37 bytes, máximo 32: acortar 5"}
+{"i":9,"jp":"れちゃったね。","max":20,"k":"dialog","c":"んでいるところ悪いですが、 ‖ わわっ！","d":"Lots of things to do, though.","e":"29 bytes, máximo 20: acortar 9"}
+{"i":10,"jp":"わわっ！","max":11,"k":"dialog","c":"れちゃったね。 ‖ まあ、お前の好きに置くといいよ。","d":"It fell over, huh.","e":"18 bytes, máximo 11: acortar 7"}
+{"i":11,"jp":"しちゃったか～。","max":23,"k":"dialog","c":"最後の１個以外キレイに ‖ おぉ、しまった・・・","d":"Well, just place them however you like.","e":"39 bytes, máximo 23: acortar 16"}
+{"i":12,"jp":"大変だったね！","max":20,"k":"dialog","c":"らすなよ・・・ ‖ さて、何して遊びましょっかー？","d":"...would make good material, right~!","e":"36 bytes, máximo 20: acortar 16"}
+{"i":13,"jp":"されるねー。","max":17,"k":"dialog","c":"映像より生がいいよね～！ ‖ に動物園に行くぞ。","d":"Looks that way, huh.","e":"20 bytes, máximo 17: acortar 3"}
+{"i":14,"jp":"に用があるんだね。","max":26,"k":"dialog","c":"に動物園に行くぞ。 ‖ アタシ、そろそろ帰ろうと思うんですけど。","d":"Got some business to see, huh?","e":"30 bytes, máximo 26: acortar 4"}
+{"i":15,"jp":"なかったようだな。","max":26,"k":"dialog","c":"ふむ、当然の結果だな。 ‖ たちの敵じゃないしねぇ。","d":"Looks like there weren't any.","e":"29 bytes, máximo 26: acortar 3"}
+{"i":16,"jp":"投球前はバント警戒シフトを敷いておき、打者のバントに対して投球開始と\n同時に一三塁手が前に出てきて先の塁での封殺を狙うサインプレーです。","max":201,"ln":2,"k":"dialog","c":"引っぱり警戒 ‖ ２ベースヒット","g":[["バント警戒","Bunt Alert"],["三塁手","3B"]],"d":"Before the pitch, set a Bunt Alert shift. As the pitch is thrown in response to a bunt, the 1B and 3B charge forward to go for a play at the next base.","e":"líneas [1] superan 24 celdas (1056 px)"}

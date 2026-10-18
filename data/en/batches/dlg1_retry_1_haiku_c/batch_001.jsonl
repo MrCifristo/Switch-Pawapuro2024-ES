@@ -1,0 +1,100 @@
+{"i":1,"jp":"そうこなくちゃ！","max":23,"k":"dialog","c":"えー！　そうなのぉー？ ‖ 守備／しゅび","d":"That's what I like to hear!","e":"27 bytes, máximo 23: acortar 4"}
+{"i":2,"jp":"全然ひるんでないんだな。","max":35,"k":"dialog","c":"を決めるってルールにして、 ‖ おい、なにのんきなことを言ってんだ？","d":"You're not flinching at all, are you.","e":"37 bytes, máximo 35: acortar 2"}
+{"i":3,"jp":"まだまだだな。","max":20,"k":"dialog","c":"やろう、 ‖ 勝負して２人が勝ったら、ついてくよ！","d":"You've still got a ways to go.","e":"30 bytes, máximo 20: acortar 10"}
+{"i":4,"jp":"よく集中できるな！","max":26,"k":"dialog","c":"加工／かこう ‖ 任せておけ。","d":"You can really concentrate!","e":"27 bytes, máximo 26: acortar 1"}
+{"i":5,"jp":"世の中、ナメられたら終わりだぞ。","max":47,"k":"dialog","c":"ってるんだ！ ‖ せめてメシでもおごらせてくれ。","d":"In this world, once you get walked over, it's over.","e":"51 bytes, máximo 47: acortar 4"}
+{"i":6,"jp":"一応南の島なわけじゃん？","max":35,"k":"dialog","c":"けに使うなって、 ‖ ま、見た目はかわいい系じゃん？","d":"I mean, this is a southern island, right?","e":"41 bytes, máximo 35: acortar 6"}
+{"i":7,"jp":"練習器材に「アロマグッズ」を追加します。\nグラウンドレベルが３上がります。","max":108,"ln":2,"k":"dialog","c":"練習器材に「チューブ」を追加します。\nグラウンドレベルが３上 ‖ 練習器材に「仮設シャワー」を追加します。\nグラウンドレベルが","d":"Added \"Aroma Goods\" to training equipment.\nGround Level increases by 3.","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":8,"jp":"練習器材に「仮設シャワー」を追加します。\nグラウンドレベルが３上がります。","max":108,"ln":2,"k":"dialog","c":"練習器材に「アロマグッズ」を追加します。\nグラウンドレベルが ‖ １選手の「ミート」が３上がります。","d":"Added \"Temporary Shower\" to training equipment.\nGround Level increases by 3.","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":9,"jp":"次の大会に出てくるぜ！","max":32,"k":"dialog","c":"大会に優勝したおかげで ‖ 治療院／ちりょういん","d":"We'll show up at the next tournament!","e":"37 bytes, máximo 32: acortar 5"}
+{"i":10,"jp":"そうさ！","max":11,"k":"dialog","c":"♪オレらいつも前向き、 ‖ 世界大会　１回戦","d":"That's right!","e":"13 bytes, máximo 11: acortar 2"}
+{"i":11,"jp":"見学に来たみたいだったよ～。","max":41,"k":"dialog","c":"他校のやつがどうだって、関係ないもんな。 ‖ 見学希望の中学生、もう来てるんじゃない？","d":"Looks like they came to observe, you know~.","e":"43 bytes, máximo 41: acortar 2"}
+{"i":12,"jp":"面白い子はいないのかな～？","max":38,"k":"dialog","c":"女の子も来て欲しかったな～。 ‖ お茶でも持って行ってあげようかな？","g":[["はい","Yes"]],"d":"I wonder if there are any interesting girls~?","e":"45 bytes, máximo 38: acortar 7"}
+{"i":13,"jp":"最初の試合が始まるね。","max":32,"k":"dialog","c":"アタシだってたまには ‖ こ、ここまで、あっという間でしたね・・・","d":"The first game is about to start.","e":"33 bytes, máximo 32: acortar 1"}
+{"i":14,"jp":"気分転換によさそうだね。","max":35,"k":"dialog","c":"は、発散にいいらしいわよ。 ‖ より集中できるわ。","d":"That sounds like a good way to clear your head.","e":"47 bytes, máximo 35: acortar 12"}
+{"i":15,"jp":"中継ぎ適性がありません。\n本来の能力を発揮できませんがよろしいですか？","ln":2,"k":"dialog","c":"先発適性がありません。\n本来の能力を発揮できませんがよろしい ‖ シーズン中以外はスペシャルデー設定を\n変更することはできませ","g":[["中継ぎ適性","Reliever Aptitude"]],"d":"No Reliever Aptitude.\nYou won't be able to perform at full ability. Proceed?","e":"líneas [2] superan 24 celdas (1056 px)"}
+{"i":16,"jp":"次は中心以外のボールを打ってみましょう。\n\nＬスティックでカーソルをボールに合わせて、\nタイミングよくBボタンを押してください！","max":183,"ln":4,"k":"dialog","c":"（出番までスキップして結果の出るカウントから） ‖ ボールを打った後は、Ｌ/ＳＬボタンとＲ／ＳＲボタン\nを交互に","d":"Next, try hitting a ball that isn't in the center.\n\nMove the cursor to the ball with the L Stick,\nthen press the B Button at the right timing!","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":17,"jp":"対戦したいグループを選択します。★はグループの総合力を表し、1～４人目が現役選手、５人目がレジェンド、？はまだ対戦したことがないレジェンドです。","max":213,"k":"dialog","c":"パーフェクト、グッド ‖ 練習とは","g":[["対戦","VS"]],"d":"Select the group you want to face. The star rating shows the group's overall strength. Members 1-4 are active players, 5th is a Legend, and ? is a Legend you haven't faced yet.","e":"4262 px, máximo 3168 px"}
+{"i":18,"jp":"でも、しもべがいないな。","max":35,"k":"dialog","c":"パワフルズ一同、お前たちの ‖ 芽／め","d":"But you don't have any minions, huh.","e":"36 bytes, máximo 35: acortar 1"}
+{"i":19,"jp":"よくぞ来たな。","max":20,"k":"dialog","c":"らの勝利だ！ ‖ ましいというだけでやんす。","d":"So you've finally come.","e":"23 bytes, máximo 20: acortar 3"}
+{"i":20,"jp":"そもそもなんでここに来たんだ？","max":44,"k":"dialog","c":"みんなバラバラになってるなら、使えるものは ‖ やめて！　","d":"Anyway, why did you come here in the first place?","e":"49 bytes, máximo 44: acortar 5"}
+{"i":21,"jp":"歌声でやんす！","max":20,"k":"dialog","c":"さないと！ ‖ フォイボスを","d":"A singing voice, yansu!","e":"23 bytes, máximo 20: acortar 3"}
+{"i":22,"jp":"体力も気力もゼロでやんす。","max":38,"k":"dialog","c":"気にするな。 ‖ 打ち所がよかったんじゃろ。","d":"My stamina and spirit are at zero, yansu.","e":"41 bytes, máximo 38: acortar 3"}
+{"i":23,"jp":"いよいよ初戦でやんすね！","max":35,"k":"dialog","c":"り返って、 ‖ ボクの最高のライバル","d":"The first game is finally here, yansu!","e":"38 bytes, máximo 35: acortar 3"}
+{"i":24,"jp":"今日はいいぞ！","max":20,"k":"dialog","c":"高い理想を胸に秘め ‖ オラオラオラーッ！","g":[["はい","Yes"]],"d":"Today's looking good!","e":"21 bytes, máximo 20: acortar 1"}
+{"i":25,"jp":"今年は一体どんな年になるのか？","max":44,"k":"dialog","c":"試合することがあれば、活かせるかもしれないな。 ‖ ・・・と思ったけどやめた。","d":"What kind of year will this year turn out to be?","e":"48 bytes, máximo 44: acortar 4"}
+{"i":26,"jp":"元気にやってるか？","max":26,"k":"dialog","c":"だったかな？ ‖ どうやら昔、寮にいた選手が使っていた","d":"How's it going? Doing alright?","e":"30 bytes, máximo 26: acortar 4"}
+{"i":27,"jp":"喫茶店に行こう！","max":23,"k":"dialog","c":"買ってあげる（ ‖ はっきり言って、","d":"Let's go to a café!","e":"caracteres no permitidos 'é': solo ASCII imprimible (sin tildes, …, comillas tipográficas)"}
+{"i":28,"jp":"野球教室に行こう！","max":26,"k":"dialog","c":"ってはなんだが・・・ ‖ こうして","d":"Let's go to the baseball clinic!","e":"32 bytes, máximo 26: acortar 6"}
+{"i":29,"jp":"オススメの本は？","max":23,"k":"dialog","c":"いろんな ‖ メンタル","d":"Any book recommendations?","e":"25 bytes, máximo 23: acortar 2"}
+{"i":30,"jp":"片手笑い。","max":14,"k":"dialog","c":"熊田オーナー ‖ ザコ女店員２ 普通 右外逆だ！","d":"One-hand laugh.","e":"15 bytes, máximo 14: acortar 1"}
+{"i":31,"jp":"熱戦を期待しましょう！","max":32,"k":"dialog","c":"ううううううううううううううううう ‖ 発症すると脱臼癖がついてしまう場合もある。","d":"Let's look forward to a hot game!","e":"33 bytes, máximo 32: acortar 1"}
+{"i":32,"jp":"今度、宇宙会議で火星人と会談するでしょう？","max":62,"k":"dialog","c":"かしというか、ちょっと残念かも。 ‖ 銀河／ぎんが","d":"You're meeting with the Martians at the space council next time, right?","e":"71 bytes, máximo 62: acortar 9"}
+{"i":33,"jp":"よし、話すことは大体決めたぞ。","max":44,"k":"dialog","c":"んじゃ、はい、これ。スマホ！ ‖ おお、うれしいな。","d":"Alright, I've pretty much decided what to say.","e":"46 bytes, máximo 44: acortar 2"}
+{"i":34,"jp":"抑え適性がありません。\n本来の能力を発揮できませんがよろしいですか？","max":99,"ln":2,"k":"dialog","c":"ダウンロード購入したBGMから選択します。 ‖ 設定する","g":[["抑え適性","Closer Aptitude"]],"d":"No Closer Aptitude.\nYou won't perform at your full ability. Continue?","e":"líneas [2] superan 24 celdas (1056 px)"}
+{"i":35,"jp":"急にやる気になったな。","max":32,"k":"dialog","c":"このままでは ‖ りするからねぇ。","d":"You got fired up all of a sudden.","e":"33 bytes, máximo 32: acortar 1"}
+{"i":36,"jp":"任せろ。","max":11,"k":"dialog","c":"そうだったでやんすか！？ ‖ そのための","d":"Leave it to me.","e":"15 bytes, máximo 11: acortar 4"}
+{"i":37,"jp":"一緒にがんばるぞ！","max":26,"k":"dialog","c":"なかったわね！ ‖ さんは、","d":"Let's do our best together!","e":"27 bytes, máximo 26: acortar 1"}
+{"i":38,"jp":"ポジションはちゃうけど、見てると勉強になるわ。","max":68,"k":"dialog","c":"オレを打ち取ってみせろ。 ‖ ワイはそういうのあんま意識せぇへんからな。","d":"Our positions are different, but watching you is a good learning experience.","e":"76 bytes, máximo 68: acortar 8"}
+{"i":39,"jp":"若いのに偉いよ。","max":23,"k":"dialog","c":"今のは難しい打球だった。 ‖ しかも『打てるぞ』とかスペルミスとか、","d":"You're impressive for your age.","e":"31 bytes, máximo 23: acortar 8"}
+{"i":40,"jp":"勝負、つきそうにないね。","max":35,"k":"dialog","c":"くっ！ ‖ だいぶキツかったっスよ！","d":"Doesn't look like this will be settled.","e":"39 bytes, máximo 35: acortar 4"}
+{"i":41,"jp":"色々って、何をですか？","max":32,"k":"dialog","c":"あっ、逃げたでやんす！ ‖ うわーーーーーー！！！","d":"What do you mean, various things?","e":"33 bytes, máximo 32: acortar 1"}
+{"i":42,"jp":"早く使わないからでやんす！","max":38,"k":"dialog","c":"あれしかないでやんすねぇ・・・ ‖ 台風","d":"That's because you didn't use it early, yansu!","e":"46 bytes, máximo 38: acortar 8"}
+{"i":43,"jp":"一応、回り道はできそうだな。","max":41,"k":"dialog","c":"この表紙の文字・・・ ‖ ・・・どこかで落としちゃったかな？","d":"Looks like we can take a detour, at least.","e":"42 bytes, máximo 41: acortar 1"}
+{"i":44,"jp":"えっ、なんだよ急に？","max":29,"k":"dialog","c":"試合を観に来てくれたお客さんたちを ‖ 観てないよ・・・。","d":"Huh? What's the sudden change?","e":"30 bytes, máximo 29: acortar 1"}
+{"i":45,"jp":"雨や雪が降ると\n練習効果がダウンします。\n天候不順の割合は全国共通ですが\n雪になる確率は地域によって\n異なります。\n雨が降っている時は\nアイテム『スポンジとバケツ』を、\n雪が降っている時は\nアイテム『雪かき』を使用すると、\n練習効果ダウンを抑えられます。\nうまく使い分けましょう！","max":399,"ln":11,"k":"dialog","c":"画面下部に並んでいるアイコンを、\n進行アイコンと言います。\n ‖ 白色のパネルに止まると、\nいいイベントが起こるときと\n悪いイ","g":[["抑え","CL"]],"d":"Rain or snow lowers\npractice effects.\nThe chance of bad weather is the same nationwide,\nbut the chance of snow varies\nby region.\nWhen it's raining, use the item\n'Sponge and Bucket,'\nand when it's snowing, use the item\n'Snow Shovel'\nto reduce the drop in practice effects.\nUse them wisely!","e":"líneas [3] superan 24 celdas (1056 px)"}
+{"i":46,"jp":"よう、今年も元気か？","max":29,"k":"dialog","c":"俺は今、執行役員をやっているんだ。 ‖ って、その前にコーチだよな。","d":"Hey, you doing well this year?","e":"30 bytes, máximo 29: acortar 1"}
+{"i":47,"jp":"サインをせがまれた！","max":29,"k":"dialog","c":"みんな、ちょっと ‖ おお、やっぱり","d":"Someone begged me for an autograph!","e":"35 bytes, máximo 29: acortar 6"}
+{"i":48,"jp":"くん、今日は森林浴ですか？","max":38,"k":"dialog","c":"は、私には必要なく・・・ ‖ 一斉／いっせい","d":"Are you going forest bathing today, -kun?","e":"41 bytes, máximo 38: acortar 3"}
+{"i":49,"jp":"この時期には最高だな！","max":32,"k":"dialog","c":"ちゃんをデートに ‖ 作ってきたから、どうぞ。","d":"This is the perfect time of year!","e":"33 bytes, máximo 32: acortar 1"}
+{"i":50,"jp":"１人で何を納得してるんだよ？","max":41,"k":"dialog","c":"でも５０年前なら・・・ああ、そうか。 ‖ のことを誤解してたな。","d":"What are you convinced of all by yourself?","e":"42 bytes, máximo 41: acortar 1"}
+{"i":51,"jp":"確かにこれは問題だな。","max":32,"k":"dialog","c":"子供なんてそれで十分だよ、ぜいたく言うな！ ‖ うっ、想像しただけで胃が","d":"Yeah, this is definitely a problem.","e":"35 bytes, máximo 32: acortar 3"}
+{"i":52,"jp":"オレは受けるだけだしな！","max":35,"k":"dialog","c":"色々投げられれば ‖ フン、しっかり","d":"I'm just the one catching, after all!","e":"37 bytes, máximo 35: acortar 2"}
+{"i":53,"jp":"まあいい、とにかく勝つぞ！","max":38,"k":"dialog","c":"全力でいこう！ ‖ さすがでしたよ。","d":"Whatever, we're winning no matter what!","e":"39 bytes, máximo 38: acortar 1"}
+{"i":54,"jp":"ほっぺたが落ちそうです～！","max":38,"k":"dialog","c":"あ、別にいいんですね。 ‖ これは元気が有り余ってる","d":"It's so good, my cheeks are falling off~!","e":"41 bytes, máximo 38: acortar 3"}
+{"i":55,"jp":"胸のつかえが取れたよ。","max":32,"k":"dialog","c":"相談したいことがあるんですが、いいですか？ ‖ ああ、ちょっと考えごとしてたんだ。","d":"That weight off my chest is gone now.","e":"37 bytes, máximo 32: acortar 5"}
+{"i":56,"jp":"月の上で、全力、勝負？","max":32,"k":"dialog","c":"粋／いき ‖ 場所を探すでやんす！","d":"A full-power showdown on the moon?","e":"34 bytes, máximo 32: acortar 2"}
+{"i":57,"jp":"やっぱりお見通しかいな。","max":35,"k":"dialog","c":"後釜／あとがま ‖ た、大変です！","d":"Guess you saw right through me, huh.","e":"36 bytes, máximo 35: acortar 1"}
+{"i":58,"jp":"ごまかすつもりかよ！","max":29,"k":"dialog","c":"私にもいるぞ。 ‖ ヒャハハ！","d":"Are you trying to dodge the question!","e":"37 bytes, máximo 29: acortar 8"}
+{"i":59,"jp":"大人だからですかね。","max":29,"k":"dialog","c":"それ、教えてください！ ‖ 秘訣／ひけつ","d":"I guess that's because you're an adult.","e":"39 bytes, máximo 29: acortar 10"}
+{"i":60,"jp":"もちろん、望むところだ！","max":35,"k":"dialog","c":"え、キミたちと試合？ ‖ アラン・レンジャーズ　負けた会話","d":"Of course, that's exactly what I want!","e":"38 bytes, máximo 35: acortar 3"}
+{"i":61,"jp":"絶対に渡すものか！","max":26,"k":"dialog","c":"　かつてのパワフェスで、ジュリアスの体を ‖ いないでやんす。","d":"No way I'm handing it over!","e":"27 bytes, máximo 26: acortar 1"}
+{"i":62,"jp":"最初から仲間にいたっけな？","max":38,"k":"dialog","c":"例の ‖ ムッハー、","d":"Weren't they on our team from the start?","e":"40 bytes, máximo 38: acortar 2"}
+{"i":63,"jp":"試合はこれからなんだからさ。","max":41,"k":"dialog","c":"まさかのオレかよ！ ‖ 相手チームはどんな感じですかね・・・","d":"The game's just getting started, you know.","e":"42 bytes, máximo 41: acortar 1"}
+{"i":64,"jp":"練習器材に「ノックマシン」を追加します。\nグラウンドレベルが４上がります。","max":108,"ln":2,"k":"dialog","c":"青パネルと赤パネルが入れ替わります。 ‖ 練習器材に「ＤＶＤ」を追加します。\nグラウンドレベルが４上が","d":"Adds 'Knock Machine' to practice equipment.\nGround Level increases by 4.","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":65,"jp":"キミもまだ学生だろ？","max":29,"k":"dialog","c":"初恋／はつこい ‖ おかげで、ちゃんと過去と決別できるよ。","d":"You're still a student too, right?","e":"34 bytes, máximo 29: acortar 5"}
+{"i":66,"jp":"ナイスプレー！\n\n実際の試合では打球は風の影響を受けて落下地点が\n変わるので、ボールの影をよく見て捕球しましょう。","max":164,"ln":4,"k":"dialog","c":"ボール球を投げたみたいですね。\n\n四角のストライクゾーンの中 ‖ ダウンロードできます。","g":[["捕球","Catch"]],"d":"Nice play!\n\nIn real games, batted balls are affected by the wind, so their landing spot changes.\nWatch the ball's shadow closely to Catch it.","e":"líneas [3, 4] superan 24 celdas (1056 px)"}
+{"i":67,"jp":"気持ちはよく分かるよ。","max":32,"k":"dialog","c":"中止だなんてありえないッス！ ‖ さっき、いきなり","d":"I totally understand how you feel.","e":"34 bytes, máximo 32: acortar 2"}
+{"i":68,"jp":"みんな、不安なんだろうし無理ないさ。","max":53,"k":"dialog","c":"、こんなところでも女の子に囲まれてる！？ ‖ 相手が相手だから、もしかしたらケガするかも。","d":"Everyone's probably anxious, and that's understandable.","e":"55 bytes, máximo 53: acortar 2"}
+{"i":69,"jp":"本当だよな。","max":17,"k":"dialog","c":"父は言っていたよ。 ‖ 受けた","d":"That's true, isn't it.","e":"22 bytes, máximo 17: acortar 5"}
+{"i":70,"jp":"さっそく紹介しますね！","max":32,"k":"dialog","c":"本日は入学式。 ‖ 甲子園を目の当たりにして、","d":"Let me introduce them right away!","e":"33 bytes, máximo 32: acortar 1"}
+{"i":71,"jp":"この調子で頼むぞ。","max":26,"k":"dialog","c":"大事な時期だから気をつけないとな。 ‖ ぶつかっていけよ。","d":"Keep it up, I'm counting on you.","e":"32 bytes, máximo 26: acortar 6"}
+{"i":72,"jp":"さんのアナウンス！","max":26,"k":"dialog","c":"へとへとというか、へとへとな気がするでやんす。 ‖ ＩＤが変わって、当選が無効になっちゃうのか。","d":"Announcer-san's announcement!","e":"29 bytes, máximo 26: acortar 3"}
+{"i":73,"jp":"どこ行くの？　ちょー楽しみにしてたし！","max":56,"k":"dialog","c":"いきなり流行もなんも知らないトコ来て、 ‖ 公園でキャッチボールするとか。","d":"Where are we going? I've been looking forward to it so much!","e":"60 bytes, máximo 56: acortar 4"}
+{"i":74,"jp":"３年間の高校生活、やりきりましたね！","max":53,"k":"dialog","c":"キミは私のこと、どう思ってるの？ ‖ 忘れられない日になったでしょ？","d":"You really gave your all in your three years of high school!","e":"60 bytes, máximo 53: acortar 7"}
+{"i":75,"jp":"オレでよければ相談に乗るよ。","max":41,"k":"dialog","c":"見えましたので。 ‖ 聞いてくれてありがとう。","d":"If it's okay, I'll listen to your problem.","e":"42 bytes, máximo 41: acortar 1"}
+{"i":76,"jp":"じゃあ、言うぞ。","max":23,"k":"dialog","c":"素直に聞いてください！ ‖ よくわかんなくなってきたんですけどね。","d":"Alright, I'm gonna say it.","e":"26 bytes, máximo 23: acortar 3"}
+{"i":77,"jp":"明日は早朝練習をしませんか？","max":41,"k":"dialog","c":"バッチリ目覚めましたね！ ‖ それなら、ウチも付き合っちゃうよ！","d":"Want to do early morning practice tomorrow?","e":"43 bytes, máximo 41: acortar 2"}
+{"i":78,"jp":"次は往復しようぜ！","max":26,"k":"dialog","c":"流石です。 ‖ ってケガとかしたら、","d":"Next, let's go back and forth!","e":"30 bytes, máximo 26: acortar 4"}
+{"i":79,"jp":"登り切ったわ！","max":20,"k":"dialog","c":"そこに山があるんだから！ ‖ た、楽しみにしてたわけじゃないわよ！","d":"I made it to the top!","e":"21 bytes, máximo 20: acortar 1"}
+{"i":80,"jp":"オレは決めた！","max":20,"k":"dialog","c":"にも ‖ をなめてんのか？","d":"I've made up my mind!","e":"21 bytes, máximo 20: acortar 1"}
+{"i":81,"jp":"んだと！？","max":14,"k":"dialog","c":"制／せい ‖ ・・・ふうっ。","d":"What did you say!?","e":"18 bytes, máximo 14: acortar 4"}
+{"i":82,"jp":"どこに行くつもりダ？","max":29,"k":"dialog","c":"やっぱり大西か。 ‖ 何でここにいるでやんすか？","d":"Where do you think you're going?","e":"32 bytes, máximo 29: acortar 3"}
+{"i":83,"jp":"いつの間に！","max":17,"k":"dialog","c":"・・・ピッチャー返しでやんすか！ ‖ と・・・とにかく勝とう！","d":"When did that happen!","e":"21 bytes, máximo 17: acortar 4"}
+{"i":84,"jp":"絶対に優勝するぞ！","max":26,"k":"dialog","c":"オレたちも、負けないぐらいの ‖ 『ネオ・ガンダーロボ』は観たでやんす？","d":"We're definitely winning the title!","e":"35 bytes, máximo 26: acortar 9"}
+{"i":85,"jp":"なんかよ～。","max":17,"k":"dialog","c":"ただし、１回の ‖ ったばかりじゃないか。","d":"Something like that~.","e":"21 bytes, máximo 17: acortar 4"}
+{"i":86,"jp":"〈ルール〉\nランキング期間中の\n東京2020オリンピックで\n手に入れた金メダルの数で競争します！\nたくさん優勝して\nランキング上位を目指しましょう！","max":203,"ln":6,"k":"dialog","c":"過去の競技のランキングの結果を確認できます。 ‖ 野口","d":"[Rules]\nDuring the ranking period,\nyou'll compete by the number of gold medals\nwon at the Tokyo 2020 Olympics!\nWin many titles\nand aim for the top of the ranking!","e":"líneas [3] superan 24 celdas (1056 px)"}
+{"i":87,"jp":"楽しみだね！","max":17,"k":"dialog","c":"キャプテン、これ使ってみてください！ ‖ いいお願いですね！","d":"Looking forward to it!","e":"22 bytes, máximo 17: acortar 5"}
+{"i":88,"jp":"何があるか楽しみですね。","max":35,"k":"dialog","c":"今年は ‖ ねえ、手をつながない？","d":"I'm looking forward to what's in store.","e":"39 bytes, máximo 35: acortar 4"}
+{"i":89,"jp":"おすそわけ？","max":17,"k":"dialog","c":"だくになりましたから！ ‖ 秘伝のソースが評判の店でね。","d":"Want to share some?","e":"19 bytes, máximo 17: acortar 2"}
+{"i":90,"jp":"このゲームはオートセーブに対応しています。\nオートセーブ中には電源を切らないでください。","max":129,"ln":2,"k":"dialog","c":"%sの%sに失敗しました。\nこのデータは使用できません。 ‖ %s 決勝","g":[["セーブ","SV"]],"d":"This game supports auto-save.\nDo not turn off the power during auto-save.","e":"líneas [2] superan 24 celdas (1056 px)"}
+{"i":91,"jp":"食べ終わったら、次は食後の運動なんだな。","max":59,"k":"dialog","c":"れるから。 ‖ 仕方ない、オレたちも付き合おうか・・・","d":"Once we finish eating, it's time for post-meal exercise, huh.","e":"61 bytes, máximo 59: acortar 2"}
+{"i":92,"jp":"参考になったぜ。","max":23,"k":"dialog","c":"　女の子だってバレちゃったかと思ったよ。） ‖ 食も作ってきたし、準備はばっちり・・・。","d":"That was helpful, thanks.","e":"25 bytes, máximo 23: acortar 2"}
+{"i":93,"jp":"何か書かれてますね。","max":29,"k":"dialog","c":"友情の証と言ってはなんだが、 ‖ 自分の信念を言葉にするのって","d":"There's something written on it.","e":"32 bytes, máximo 29: acortar 3"}
+{"i":94,"jp":"もうちょっと・・・がんばろ？","max":41,"k":"dialog","c":"限界まで集中して、ボールを目で追おうよ。 ‖ ちゃんに言われたら、できる気がしてきたよ。","d":"Just a little more... let's keep at it, okay?","e":"45 bytes, máximo 41: acortar 4"}
+{"i":95,"jp":"毎月１日に専用の練習指示画面で\n指示を出すことになります。\n練習指示は、一定の値に達すると\n『おまかせ』に自動的に変わります。\n変わるときの値は弾道なら１アップ\nしたときなど、項目によって\n異なります。\n\n\n\n","max":294,"ln":11,"k":"dialog","c":"ダンベルが可能になります ‖ アイテムリストを表示します","g":[["おまかせ","Auto"],["弾道","Traj"]],"d":"On the 1st of every month, you'll issue instructions\non the dedicated practice instruction screen.\nPractice instructions automatically switch to Auto\nonce they reach a certain value.\nThe value at which this happens varies by item,\nsuch as a +1 increase for Traj.\n\n\n\n","e":"líneas [1, 2, 3, 5] superan 24 celdas (1056 px)"}
+{"i":96,"jp":"大応援について、ですね！","max":35,"k":"dialog","c":"いいというわけではありません！ ‖ なんと中身は","d":"About the big cheering support, right!","e":"38 bytes, máximo 35: acortar 3"}
+{"i":97,"jp":"まいどあり～。","max":20,"k":"dialog","c":"へい、ウナギ巻きだよ。 ‖ 食べたら、調子も上がります。","d":"Thanks for your business~.","e":"26 bytes, máximo 20: acortar 6"}
+{"i":98,"jp":"体を使ってでも止めてくれよ。","max":41,"k":"dialog","c":"なかなかいいじゃないか。 ‖ 避けてほしかったんだがな。","d":"Even if you have to use your body, stop it.","e":"43 bytes, máximo 41: acortar 2"}
+{"i":99,"jp":"〈ルール〉\nランキング期間中に記録した\n安打の合計飛距離で競争します！\nたくさんヒットを打ちまくって\nランキング上位を目指しましょう！","max":192,"ln":5,"k":"dialog","c":"など、 ‖ 〈対象となるモード〉\n以下のモードでの安打が記録対象です。\n","g":[["安打","H"]],"d":"[Rules]\nDuring the ranking period, competition is based on\nthe total distance of hits you record!\nHit as many hits as you can\nand aim for the top of the rankings!","e":"líneas [2] superan 24 celdas (1056 px)"}
+{"i":100,"jp":"〈ルール〉\nランキング期間中の\n東京2020オリンピックで打った\nホームランの合計飛距離で競争します！\nホームランを打ちまくって\nランキング上位を目指しましょう！","max":224,"ln":6,"k":"dialog","c":"〈記録についての注意〉\nゴールしたステージ数はサクサクセスで ‖ 〈ルール〉\nランキング期間中に\nスコアアタックで打った\nホー","d":"[Rules]\nDuring the ranking period, competition is based on\nthe total distance of home runs hit in\nthe Tokyo 2020 Olympics!\nHit lots of home runs\nand aim for the top of the rankings!","e":"líneas [2] superan 24 celdas (1056 px)"}

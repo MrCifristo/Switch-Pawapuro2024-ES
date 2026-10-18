@@ -1,0 +1,25 @@
+{"i":1,"jp":"妻は%sの%s","max":12,"k":"ui_rdb","c":"ロッテ戦を非常に得意としており、ロッテキラーと呼ばれる。 ‖ 基本能力が伸びやすいようです。","d":"Wife: %s's %s","e":"13 bytes, máximo 12: acortar 1"}
+{"i":2,"jp":"わざと投げるボール球のこと","max":38,"k":"ui_rdb","c":"ピッチャーのすっぽ抜けたボールが ‖ 延長戦のこと","d":"A ball thrown on purpose out of the zone","e":"40 bytes, máximo 38: acortar 2"}
+{"i":3,"jp":"追い込まれても","max":20,"k":"ui_rdb","c":"ボールの回転を限界まで ‖ 投球がそれていないのに、キャッチャーが","d":"Even when behind in the count","e":"29 bytes, máximo 20: acortar 9"}
+{"i":4,"jp":"送球よりも早く","max":20,"k":"ui_rdb","c":"バッターに対してボールを投げる選手のこと ‖ ケガを除いて、","g":[["送球","Throw"]],"d":"Faster than the throw","e":"21 bytes, máximo 20: acortar 1"}
+{"i":5,"jp":"大きくなり","max":14,"k":"ui_rdb","c":"ミートの数値が高いほどミートカーソルが ‖ 日本のプロ野球での成績をスタート地点として、","d":"gets bigger and","e":"15 bytes, máximo 14: acortar 1"}
+{"i":6,"jp":"右中間","max":8,"k":"ui_rdb","c":"一球入魂（特殊能力） ‖ えんちょうせん","d":"Right-Center","e":"12 bytes, máximo 8: acortar 4"}
+{"i":7,"jp":"背番号","max":8,"k":"ui_rdb","c":"せいばーめとりくす ‖ だいだのかみさま","d":"Cleanup God","e":"11 bytes, máximo 8: acortar 3"}
+{"i":8,"jp":"だすう","max":8,"k":"ui_rdb","c":"タイムリーヒット ‖ だんがんらいなー","d":"Bullet Liner","e":"12 bytes, máximo 8: acortar 4"}
+{"i":9,"jp":"てきじだ","max":11,"k":"ui_rdb","c":"ちゅうにちきらー ‖ とうだやくどう","d":"Pitching Move","e":"13 bytes, máximo 11: acortar 2"}
+{"i":10,"jp":"配球","max":5,"k":"ui_rdb","c":"ドクターＫ（特殊能力） ‖ パワー（基本能力）","d":"Power (Basic Ability)","e":"21 bytes, máximo 5: acortar 16"}
+{"i":11,"jp":"母校での取材Ａ","max":20,"k":"ui_rdb","c":"轟コーチから一言Ａ ‖ 商店街Ａ","d":"Alma Mater Interview A","e":"22 bytes, máximo 20: acortar 2"}
+{"i":12,"jp":"商店街Ａ","max":11,"k":"ui_rdb","c":"母校での取材Ａ ‖ 商店街Ｅ","d":"Shopping Street A","e":"17 bytes, máximo 11: acortar 6"}
+{"i":13,"jp":"商店街Ｅ","max":11,"k":"ui_rdb","c":"商店街Ａ ‖ 一緒に練習１　ＮＧ","d":"Shopping Street E","e":"17 bytes, máximo 11: acortar 6"}
+{"i":14,"jp":"浜崎軍団入団３","max":20,"k":"ui_rdb","c":"２年最終戦敗戦　４～５位 ‖ マト当て勝負Ｂ　勝利","d":"Hamasaki Gang Joins 3","e":"21 bytes, máximo 20: acortar 1"}
+{"i":15,"jp":"熱血特訓１　球速Ｓ","max":26,"k":"ui_rdb","c":"熱血特訓１　スタミナ ‖ 熱血特訓１　制球力Ｓ","g":[["球速","Velo"]],"d":"Hot-Blooded Training 1: Velo S","e":"30 bytes, máximo 26: acortar 4"}
+{"i":16,"jp":"熱血特訓１　制球力Ｓ","max":29,"k":"ui_rdb","c":"熱血特訓１　球速Ｓ ‖ ミラクル熱血特訓１　守備力Ｓ","d":"Hot-Blooded Training 1: Control S","e":"33 bytes, máximo 29: acortar 4"}
+{"i":17,"jp":"万能秘書","max":11,"k":"ui_rdb","c":"１軍昇格と見えた幽霊 ‖ カレン出会い","d":"Super Secretary","e":"15 bytes, máximo 11: acortar 4"}
+{"i":18,"jp":"満塁時に打ちやすい","max":26,"k":"ui_rdb","c":"送球が速くなる ‖ ツーシームファストを取得できる","d":"Hits well with bases loaded","e":"27 bytes, máximo 26: acortar 1"}
+{"i":19,"jp":"得意練習出現＋","max":20,"k":"ui_rdb","c":"練習での精神経験点が大きく増える ‖ 練習でのケガ率が少し下がる","d":"Favorite Practice Plus","e":"22 bytes, máximo 20: acortar 2"}
+{"i":20,"jp":"練習でのケガ率が少し下がる","max":38,"k":"ui_rdb","c":"得意練習出現＋ ‖ ラブパワーの効果が少しアップする","d":"Slightly lowers injury rate in practice","e":"39 bytes, máximo 38: acortar 1"}
+{"i":21,"jp":"生倉","max":5,"k":"ui_rdb","c":"†漆黒† ‖ 成長サポートP","d":"Ikukura","e":"7 bytes, máximo 5: acortar 2"}
+{"i":22,"jp":"現在体力：","max":14,"k":"ui_rdb","c":"女の子と遊ぼっと。 ‖ 野球人生は","d":"Current Stamina:","e":"16 bytes, máximo 14: acortar 2"}
+{"i":23,"jp":"学生Ｃ","max":8,"k":"ui_rdb","c":"波留寺の彼女 ‖ メガビット　寺田","d":"Student C","e":"9 bytes, máximo 8: acortar 1"}
+{"i":24,"jp":"女Ｂ","max":5,"k":"ui_rdb","c":"スーツの女 ‖ イベントスタッフ","d":"Woman B","e":"7 bytes, máximo 5: acortar 2"}
+{"i":25,"jp":"来る","max":5,"k":"ui_rdb","c":"複数から ‖ そこのユニフォームのお兄さん！","d":"From multiple","e":"13 bytes, máximo 5: acortar 8"}

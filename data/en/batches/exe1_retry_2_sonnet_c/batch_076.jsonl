@@ -1,0 +1,25 @@
+{"i":1,"jp":"%d点差と","max":10,"k":"ui_rdb","c":"れる ‖ 完全試合を達成","d":"a %d-run gap and","e":"16 bytes, máximo 10: acortar 6"}
+{"i":2,"jp":"無失点に抑える好リリーフ","max":35,"k":"ui_rdb","c":"ファウル ‖ サヨナラ満塁弾！","g":[["抑え","CL"]],"d":"Great relief, holding them scoreless","e":"36 bytes, máximo 35: acortar 1"}
+{"i":3,"jp":"全力%s","max":7,"k":"ui_rdb","c":"サヨナラ満塁弾！ ‖ 打ちなおし","d":"All-Out %s","e":"10 bytes, máximo 7: acortar 3"}
+{"i":4,"jp":"今季初対戦","max":14,"k":"ui_rdb","c":"打ちなおし ‖ 勝てば、最終戦へ！","g":[["対戦","VS"]],"d":"First VS This Season","e":"20 bytes, máximo 14: acortar 6"}
+{"i":5,"jp":"甲子園大会","max":14,"k":"ui_rdb","c":"メインメニュー ‖ 東海岸メイン","g":[["甲子園","Koshien"]],"d":"Koshien Tourney","e":"15 bytes, máximo 14: acortar 1"}
+{"i":6,"jp":"弾道アップ指導","max":20,"k":"ui_rdb","c":"スタミナ強化指導 ‖ スランプ脱出","g":[["弾道アップ","Trajectory Up"]],"d":"Trajectory Up Coaching","e":"22 bytes, máximo 20: acortar 2"}
+{"i":7,"jp":"強振芯数","max":11,"k":"ui_rdb","c":"守備時打席数 ‖ 本塁打率","d":"Full Swing Cores","e":"16 bytes, máximo 11: acortar 5"}
+{"i":8,"jp":"六道聖遭遇回数","max":20,"k":"ui_rdb","c":"プロ入りカード持ち込み回数 ‖ ランダムパネルで「青パネルが赤パネルに変化」が発生した回数","g":[["六道聖","Rokudo Hijiri"]],"d":"Rokudo Hijiri Encounters","e":"24 bytes, máximo 20: acortar 4"}
+{"i":9,"jp":"野球殿堂30人登録","max":22,"k":"ui_rdb","c":"シーズン30犠飛 ‖ 野球殿堂80人登録","d":"Register 30 Hall of Famers","e":"26 bytes, máximo 22: acortar 4"}
+{"i":10,"jp":"野球殿堂80人登録","max":22,"k":"ui_rdb","c":"野球殿堂30人登録 ‖ アレンジチームを書き出し","d":"Register 80 Hall of Famers","e":"26 bytes, máximo 22: acortar 4"}
+{"i":11,"jp":"「走塁G」取得","max":18,"k":"ui_rdb","c":"☆１５０以上の野手を作成 ‖ 「根性○」取得","g":[["走塁","Run"]],"d":"Get \"Baserunning G\"","e":"19 bytes, máximo 18: acortar 1"}
+{"i":12,"jp":"通算1000勝","max":12,"k":"ui_rdb","c":"大会獲得CP５０００以上 ‖ パワコロ・コロシアム決闘の章をクリア","d":"1000 Career W","e":"13 bytes, máximo 12: acortar 1"}
+{"i":13,"jp":"美藤千尋","max":11,"k":"ui_rdb","c":"真面目でまっすぐな技巧派右腕。\n精神的な未熟さもあり、空気を ‖ 壱琉大学『ランキングシステム』において\nナンバー１の座に君臨","d":"Bito Chihiro","e":"12 bytes, máximo 11: acortar 1"}
+{"i":14,"jp":"兼倉洋平","max":11,"k":"ui_rdb","c":"体が弱く、激しい練習には耐えられないが\nやる気や根性はあり、 ‖ 志藤玲美","d":"Kanekura Yohei","e":"14 bytes, máximo 11: acortar 3"}
+{"i":15,"jp":"樋笠昭二","max":11,"k":"ui_rdb","c":"野性的な打撃センスと超豪快なスイングで\n相手投手を粉砕する薬 ‖ 重い球のコツを完璧につかんだ。","d":"Higasa Shoji","e":"12 bytes, máximo 11: acortar 1"}
+{"i":16,"jp":"猪狩守＆猪狩進","max":20,"k":"ui_rdb","c":"アバタボール６０号 ‖ 軍導＆天宮","g":[["猪狩守","Ikari Mamoru"],["猪狩進","Ikari Susumu"]],"d":"Ikari Mamoru & Susumu","e":"21 bytes, máximo 20: acortar 1"}
+{"i":17,"jp":"軍導＆天宮","max":14,"k":"ui_rdb","c":"猪狩守＆猪狩進 ‖ 悠羽＆佐部利","d":"Gundo & Amamiya","e":"15 bytes, máximo 14: acortar 1"}
+{"i":18,"jp":"尾崎＆駒坂","max":14,"k":"ui_rdb","c":"悠羽＆佐部利 ‖ 小湊　亮介＆往田","d":"Ozaki & Komasaka","e":"16 bytes, máximo 14: acortar 2"}
+{"i":19,"jp":"二十世紀梨","max":14,"k":"ui_rdb","c":"たこ焼き ‖ もみじ饅頭","d":"Nijisseiki Pear","e":"15 bytes, máximo 14: acortar 1"}
+{"i":20,"jp":"永久機関","max":11,"k":"ui_rdb","c":"もみじ饅頭 ‖ 眠れる獅子","d":"Perpetual Motion","e":"16 bytes, máximo 11: acortar 5"}
+{"i":21,"jp":"地区大会３回戦","max":20,"k":"ui_rdb","c":"春の甲子園大会出場回数です ‖ 緩急をつけた投球が光る","d":"District Tourney Round 3","e":"24 bytes, máximo 20: acortar 4"}
+{"i":22,"jp":"%s%d回参考ノーヒットノーラン達成","max":45,"k":"ui_rdb","c":"%sに満塁弾飛び出す ‖ 天の恵みを生きる糧として","d":"%s throws a %d-inning rain-shortened no-hitter","e":"46 bytes, máximo 45: acortar 1"}
+{"i":23,"jp":"夏大会準優勝チーム","max":26,"k":"ui_rdb","c":"いい感じですっ！ ‖ このままスカウトせずに終了しますか？","d":"Summer Tourney Runner-Up Team","e":"29 bytes, máximo 26: acortar 3"}
+{"i":24,"jp":"今大会戦績です","max":20,"k":"ui_rdb","c":"次回大会に参加するチームのオーダーなど準備します ‖ 敗退","d":"This Tourney's Results","e":"22 bytes, máximo 20: acortar 2"}
+{"i":25,"jp":"花の首飾り","max":14,"k":"ui_rdb","c":"その日のケガ率を２％ダウン。 ‖ 毎月体質パラメーターの「選手生命」がほんの少しのびます。","d":"Flower Necklace","e":"15 bytes, máximo 14: acortar 1"}

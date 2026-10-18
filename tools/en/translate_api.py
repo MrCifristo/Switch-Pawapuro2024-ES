@@ -37,7 +37,7 @@ MODELS = {   # alias → (modelo, esfuerzo, $/M entrada, $/M salida con descuent
     'sonnet': ('claude-sonnet-5-5', 'high', 1.00, 5.00),
     'haiku':  ('claude-haiku-5-5', 'medium', 0.05, 0.25),
 }
-MAX_TOKENS = 32000
+MAX_TOKENS = 64000   # los reintentos en xhigh superan 32k de razonamiento por lote
 SCHEMA = {
     'type': 'object',
     'properties': {'items': {'type': 'array', 'items': {

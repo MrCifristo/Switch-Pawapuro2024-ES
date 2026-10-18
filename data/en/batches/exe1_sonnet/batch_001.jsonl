@@ -1,0 +1,100 @@
+{"key": "b39fc7f8442d", "jp": "システムデータ", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"next": "%dチーム%s"}, "ruby": [], "gloss": []}
+{"key": "982218c06298", "jp": "%dチーム%s", "maxb": 13, "lines": 1, "specs": ["%d", "%s"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "システムデータ", "next": "データの書き込みに成功しました。"}, "ruby": [], "gloss": []}
+{"key": "b20c67bcce59", "jp": "ひる", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "る", "next": "先発"}, "ruby": [], "gloss": []}
+{"key": "a1d3c73c4144", "jp": "ノーヒットノーランを達成", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "先発", "next": "%sにバントを許さず"}, "ruby": [], "gloss": []}
+{"key": "7fccc34a7aab", "jp": "%sにバントを許さず", "maxb": 26, "lines": 1, "specs": ["%s"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ノーヒットノーランを達成", "next": "引き分け"}, "ruby": [], "gloss": []}
+{"key": "a273b6c291e3", "jp": "越スリーベース", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "敗", "next": "満塁弾"}, "ruby": [], "gloss": []}
+{"key": "2ac958610e3c", "jp": "満塁弾", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "越スリーベース", "next": "パターンＢ"}, "ruby": [], "gloss": []}
+{"key": "64deb6432335", "jp": "パターンＢ", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "満塁弾", "next": "カスタム"}, "ruby": [], "gloss": []}
+{"key": "8397fb78f2cb", "jp": "無安打に抑える好リリーフ", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "全選手", "next": "夏の地区大会　優勝"}, "ruby": [], "gloss": [["抑え", "Closer", "CL"], ["安打", "Hits", "H"]]}
+{"key": "5b99fcfb3719", "jp": "夏の地区大会　優勝", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "無安打に抑える好リリーフ", "next": "ワインドアップでの投球フォームに切り替えました。"}, "ruby": [], "gloss": []}
+{"key": "056ec2a543a2", "jp": "パワ2024：サク：未来：シーズン戦", "maxb": 46, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ゲキ打ちでヨユー勝ちっしょ！", "next": "パワ2024：サク：12球団：日本シリーズ戦"}, "ruby": [], "gloss": []}
+{"key": "ebe5e0582376", "jp": "パワ2024：栄冠：7～8月", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワ2024：サク：12球団：日本シリーズ戦", "next": "パワプロ11：ペナント：記録室"}, "ruby": [], "gloss": []}
+{"key": "6954a4294b79", "jp": "パワプロ11：ペナント：記録室", "maxb": 41, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワ2024：栄冠：7～8月", "next": "パワ2024：パワフェス：パステル"}, "ruby": [], "gloss": [["ペナント", "Pennant", "Pennant"], ["パワプロ", "Pawapuro", "Pawapuro"]]}
+{"key": "ce4314f503c5", "jp": "パワ2024：パワフェス：パステル", "maxb": 43, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワプロ11：ペナント：記録室", "next": "応援曲：（巨人）「Gフレア」"}, "ruby": [], "gloss": [["パワフェス", "Pawafes", "Pawafes"]]}
+{"key": "94f0364603a3", "jp": "応援曲：（巨人）「Gフレア」", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワ2024：パワフェス：パステル", "next": "応援曲：（広島）「ＤＩＳＣＯ　ＰＬＡＹＳ　ＬＵＰＩＮ」"}, "ruby": [], "gloss": [["巨人", "Giants", "Giants"]]}
+{"key": "68f2423e0b70", "jp": "追究～つきとめたくて", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "応援曲：（広島）「ＤＩＳＣＯ　ＰＬＡＹＳ　ＬＵＰＩＮ」", "next": "応援曲：（ヤクルト）「Come On!!!」"}, "ruby": [], "gloss": []}
+{"key": "19957d9001ff", "jp": "マンボDE鷹の爪", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "応援曲：（ロッテ）「SGラッシュ優勝戦（千葉ロッテマリーンズチャンステーマ）」", "next": "長野久義選手のテーマ"}, "ruby": [], "gloss": []}
+{"key": "28421274672b", "jp": "長野久義選手のテーマ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "マンボDE鷹の爪", "next": "島内宏明選手応援歌"}, "ruby": [], "gloss": []}
+{"key": "bdda988c1ff1", "jp": "島内宏明選手応援歌", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "長野久義選手のテーマ", "next": "ブラバン：「東海マーチ（東海大学付属甲府高校応援歌）」"}, "ruby": [], "gloss": []}
+{"key": "ddf062b9b4eb", "jp": "ブラバン：「さくらさくら」", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ブラバン：「東海マーチ（東海大学付属甲府高校応援歌）」", "next": "ツァラトゥストラはかく語りき"}, "ruby": [], "gloss": []}
+{"key": "ae79b3d2c5c4", "jp": "ツァラトゥストラはかく語りき", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ブラバン：「さくらさくら」", "next": "ブラバン：「千本桜」"}, "ruby": [], "gloss": []}
+{"key": "1df57adcb27b", "jp": "ブラバン：「千本桜」", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ツァラトゥストラはかく語りき", "next": "ブラバン：「Voyager」"}, "ruby": [], "gloss": []}
+{"key": "f1a7b3d2ad53", "jp": "ブラバン：「Voyager」", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ブラバン：「千本桜」", "next": "ブラバン：「ＪＯＣＫ　ＲＯＣＫ」"}, "ruby": [], "gloss": []}
+{"key": "72d1673d6a19", "jp": "ブラバン：「ＪＯＣＫ　ＲＯＣＫ」", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ブラバン：「Voyager」", "next": "ラ・マカレナ"}, "ruby": [], "gloss": []}
+{"key": "6e1979691c8b", "jp": "ラ・マカレナ", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ブラバン：「ＪＯＣＫ　ＲＯＣＫ」", "next": "ホームラン競争"}, "ruby": [], "gloss": []}
+{"key": "385c07d1459c", "jp": "ホームラン競争", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ラ・マカレナ", "next": "パワプロ7：オープニング「パワプロ7のテーマ」"}, "ruby": [], "gloss": []}
+{"key": "a4f1eabe1691", "jp": "パワプロ6：サクセス：あかつき大学", "maxb": 49, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワプロ7：オープニング「パワプロ7のテーマ」", "next": "パワ11：サク：パワフル"}, "ruby": [], "gloss": [["サクセス", "Success", "Success"], ["パワプロ", "Pawapuro", "Pawapuro"]]}
+{"key": "482949fe3548", "jp": "パワ11：サク：パワフル", "maxb": 32, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワプロ6：サクセス：あかつき大学", "next": "パワ11超決：サク：栄光学院"}, "ruby": [], "gloss": []}
+{"key": "705a802b1f46", "jp": "パワ11超決：サク：栄光学院", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワ11：サク：パワフル", "next": "パワプロ12：サクセス：社会人編2"}, "ruby": [], "gloss": []}
+{"key": "c4d0b311b9f4", "jp": "パワプロ12：サクセス：社会人編2", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワ11超決：サク：栄光学院", "next": "パワ13：サク：聖タチバナ学園2"}, "ruby": [], "gloss": [["サクセス", "Success", "Success"], ["パワプロ", "Pawapuro", "Pawapuro"]]}
+{"key": "3d46fc8403c2", "jp": "パワ13：サク：聖タチバナ学園2", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワプロ12：サクセス：社会人編2", "next": "パワ13決：サク：試合"}, "ruby": [], "gloss": []}
+{"key": "aa528832088f", "jp": "パワ13決：サク：試合", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワ13：サク：聖タチバナ学園2", "next": "パワプロNEXT：ヒーロー：第1章"}, "ruby": [], "gloss": []}
+{"key": "bb417c4ffaf3", "jp": "パワプロNEXT：ヒーロー：第1章", "maxb": 41, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワ13決：サク：試合", "next": "パワポタ3：サクセス：海東学院1"}, "ruby": [], "gloss": [["パワプロ", "Pawapuro", "Pawapuro"]]}
+{"key": "bb10a893ac36", "jp": "パワポタ3：サクセス：海東学院1", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワプロNEXT：ヒーロー：第1章", "next": "パワプロ2010：サクセス：シーズンメイン(1軍)"}, "ruby": [], "gloss": [["サクセス", "Success", "Success"]]}
+{"key": "cc594473c1df", "jp": "パワプロ2012：メインセレクト", "maxb": 40, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワプロ2011：サクセス：試合：甲子園大会決勝", "next": "パワプロ2016：サクセス：試合：最終戦"}, "ruby": [], "gloss": [["パワプロ", "Pawapuro", "Pawapuro"]]}
+{"key": "b0869567b787", "jp": "パワプロアプリ：サクセス：全力学園高校", "maxb": 57, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワプロ2016：サクセス：試合：最終戦", "next": "パワアプリ：サク：恵比留2"}, "ruby": [], "gloss": [["サクセス", "Success", "Success"], ["パワプロ", "Pawapuro", "Pawapuro"]]}
+{"key": "34bdcd2d8425", "jp": "パワアプリ：サク：恵比留2", "maxb": 37, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワプロアプリ：サクセス：全力学園高校", "next": "パワアプリ：サク：十門寺東2"}, "ruby": [], "gloss": []}
+{"key": "7087efa71dcb", "jp": "パワアプリ：サク：十門寺東2", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワアプリ：サク：恵比留2", "next": "パワ2018：パワフェス：試合：決勝"}, "ruby": [], "gloss": []}
+{"key": "8983fb7ba7ea", "jp": "パワ2018：パワフェス：試合：決勝", "maxb": 46, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワアプリ：サク：十門寺東2", "next": "パワ2020：サク：エジプト"}, "ruby": [], "gloss": [["パワフェス", "Pawafes", "Pawafes"]]}
+{"key": "234efc59ef75", "jp": "パワ2020：サク：エジプト", "maxb": 34, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワ2018：パワフェス：試合：決勝", "next": "パワプロ2020：サクセス：試合：全国大会決勝"}, "ruby": [], "gloss": []}
+{"key": "77348268223c", "jp": "カーソル移動", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワプロ2020：サクセス：試合：全国大会決勝", "next": "お"}, "ruby": [], "gloss": []}
+{"key": "56c5ea57375b", "jp": "昼", "maxb": 3, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "進", "next": "あて馬"}, "ruby": [], "gloss": []}
+{"key": "3897af06c339", "jp": "あて馬", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "昼", "next": "おまわり"}, "ruby": [], "gloss": []}
+{"key": "657480690bd1", "jp": "おまわり", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "あて馬", "next": "しっこ"}, "ruby": [], "gloss": []}
+{"key": "8cbf32321773", "jp": "しっこ", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "おまわり", "next": "めくらばん"}, "ruby": [], "gloss": []}
+{"key": "0942b7ebf1ba", "jp": "めくらばん", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "しっこ", "next": "めくら縞"}, "ruby": [], "gloss": []}
+{"key": "1fe842aa10aa", "jp": "めくら縞", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "めくらばん", "next": "いめくら"}, "ruby": [], "gloss": []}
+{"key": "f48ace251b60", "jp": "いめくら", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "めくら縞", "next": "おめっちょ"}, "ruby": [], "gloss": []}
+{"key": "ff70f7769f2a", "jp": "おめっちょ", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "いめくら", "next": "き印"}, "ruby": [], "gloss": []}
+{"key": "44cd56b84565", "jp": "き印", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "おめっちょ", "next": "ごみや"}, "ruby": [], "gloss": []}
+{"key": "c054ca02f5ed", "jp": "ごみや", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "き印", "next": "亀甲縛り"}, "ruby": [], "gloss": []}
+{"key": "96c8435f1410", "jp": "亀甲縛り", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ごみや", "next": "にんそく"}, "ruby": [], "gloss": []}
+{"key": "b44b50e76e9c", "jp": "にんそく", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "亀甲縛り", "next": "低能"}, "ruby": [], "gloss": []}
+{"key": "21d82d239c08", "jp": "低能", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "にんそく", "next": "出戻り"}, "ruby": [], "gloss": []}
+{"key": "6f7ff7a25088", "jp": "出戻り", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "低能", "next": "でもどり"}, "ruby": [], "gloss": []}
+{"key": "2b83c63b3baa", "jp": "でもどり", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "出戻り", "next": "まえつき"}, "ruby": [], "gloss": []}
+{"key": "a2f8d6e78438", "jp": "まえつき", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "でもどり", "next": "ろうむしゃ"}, "ruby": [], "gloss": []}
+{"key": "9c961ea1406d", "jp": "ろうむしゃ", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "まえつき", "next": "ごうほうまやく"}, "ruby": [], "gloss": []}
+{"key": "c9bd0ec5a529", "jp": "ごうほうまやく", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ろうむしゃ", "next": "ざいにち"}, "ruby": [], "gloss": []}
+{"key": "18e36017f497", "jp": "ざいにち", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ごうほうまやく", "next": "変態"}, "ruby": [], "gloss": []}
+{"key": "e2ce073ccfba", "jp": "変態", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ざいにち", "next": "がいじん"}, "ruby": [], "gloss": []}
+{"key": "85d3ea2327d0", "jp": "がいじん", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "変態", "next": "きーせん"}, "ruby": [], "gloss": []}
+{"key": "250fa64e0cfd", "jp": "きーせん", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "がいじん", "next": "しりあな"}, "ruby": [], "gloss": []}
+{"key": "9a2c145fba0d", "jp": "しりあな", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "きーせん", "next": "当て馬"}, "ruby": [], "gloss": []}
+{"key": "f74193938ff8", "jp": "当て馬", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "しりあな", "next": "せいこう"}, "ruby": [], "gloss": []}
+{"key": "991f519c318e", "jp": "せいこう", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "当て馬", "next": "おろかもの"}, "ruby": [], "gloss": []}
+{"key": "1e06baab6567", "jp": "おろかもの", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "せいこう", "next": "掃除夫"}, "ruby": [], "gloss": []}
+{"key": "4ae9b5d629ff", "jp": "掃除夫", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "おろかもの", "next": "支那そば"}, "ruby": [], "gloss": []}
+{"key": "429eed396aad", "jp": "支那そば", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "掃除夫", "next": "泡姫"}, "ruby": [], "gloss": []}
+{"key": "fc7300117afc", "jp": "泡姫", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "支那そば", "next": "父なし子"}, "ruby": [], "gloss": []}
+{"key": "941dc0ca9ad0", "jp": "父なし子", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "泡姫", "next": "睡眠薬"}, "ruby": [], "gloss": []}
+{"key": "6880f2d214ba", "jp": "睡眠薬", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "父なし子", "next": "またにかける"}, "ruby": [], "gloss": []}
+{"key": "df0cc185742a", "jp": "またにかける", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "睡眠薬", "next": "興信所"}, "ruby": [], "gloss": []}
+{"key": "43f82295e083", "jp": "興信所", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "またにかける", "next": "落人"}, "ruby": [], "gloss": []}
+{"key": "c058ed1ae4fd", "jp": "落人", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "興信所", "next": "踏切番"}, "ruby": [], "gloss": []}
+{"key": "16af2f68c2ab", "jp": "踏切番", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "落人", "next": "ろしゅつ"}, "ruby": [], "gloss": []}
+{"key": "84cdc1de39c1", "jp": "ろしゅつ", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "踏切番", "next": "ふうぞく"}, "ruby": [], "gloss": []}
+{"key": "fc7381e7fe49", "jp": "ふうぞく", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ろしゅつ", "next": "まら"}, "ruby": [], "gloss": []}
+{"key": "cf25c69c6c60", "jp": "まら", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ふうぞく", "next": "下唇"}, "ruby": [], "gloss": []}
+{"key": "edb8eb203aa0", "jp": "下唇", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "まら", "next": "漢字"}, "ruby": [], "gloss": []}
+{"key": "d94b4546bc65", "jp": "オーバースロー", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "漢字", "next": "白名　逸多郎"}, "ruby": [], "gloss": []}
+{"key": "f948320e7f93", "jp": "白名　逸多郎", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オーバースロー", "next": "蝶野　半四郎"}, "ruby": [], "gloss": []}
+{"key": "6456f6c6fdac", "jp": "山﨑康（􀀂）投法", "maxb": 25, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "蝶野　半四郎", "next": "東（􀀂）投法"}, "ruby": [], "gloss": []}
+{"key": "c66143721cab", "jp": "東（􀀂）投法", "maxb": 19, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "山﨑康（􀀂）投法", "next": "藤浪（􀀂）投法"}, "ruby": [], "gloss": []}
+{"key": "b6d99385b634", "jp": "藤浪（􀀂）投法", "maxb": 22, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "東（􀀂）投法", "next": "加藤貴（日）投法"}, "ruby": [], "gloss": []}
+{"key": "6aeb7ffe39bc", "jp": "加藤貴（日）投法", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "藤浪（􀀂）投法", "next": "椋木（オ）投法"}, "ruby": [], "gloss": []}
+{"key": "958890c38a39", "jp": "椋木（オ）投法", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "加藤貴（日）投法", "next": "岩崎（神）投法"}, "ruby": [], "gloss": []}
+{"key": "d53a1b8fd4d9", "jp": "岩崎（神）投法", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "椋木（オ）投法", "next": "則本（楽）投法"}, "ruby": [], "gloss": []}
+{"key": "a5955166efae", "jp": "則本（楽）投法", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "岩崎（神）投法", "next": "若月（オ）打法"}, "ruby": [], "gloss": []}
+{"key": "17fe1ba62bd2", "jp": "若月（オ）打法", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "則本（楽）投法", "next": "今宮（ソ）打法"}, "ruby": [], "gloss": []}
+{"key": "13423658aa1f", "jp": "今宮（ソ）打法", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "若月（オ）打法", "next": "嶋田打法"}, "ruby": [], "gloss": []}
+{"key": "8582661fa626", "jp": "嶋田打法", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "今宮（ソ）打法", "next": "六道打法"}, "ruby": [], "gloss": []}
+{"key": "78f2dac0492e", "jp": "六道打法", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "嶋田打法", "next": "甲斐打法"}, "ruby": [], "gloss": []}
+{"key": "3cc4b92f934d", "jp": "甲斐打法", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "六道打法", "next": "堂江打法"}, "ruby": [], "gloss": []}
+{"key": "492ad8a78b68", "jp": "堂江打法", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "甲斐打法", "next": "オーバースロー６４"}, "ruby": [], "gloss": []}
+{"key": "802994837c2c", "jp": "オーバースロー６４", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "堂江打法", "next": "オーバースロー６５"}, "ruby": [], "gloss": []}
+{"key": "5168314b187b", "jp": "オーバースロー６５", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オーバースロー６４", "next": "オーバースロー１３０"}, "ruby": [], "gloss": []}
+{"key": "acd2b9a484c7", "jp": "オーバースロー１３０", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オーバースロー６５", "next": "オーバースロー１４８"}, "ruby": [], "gloss": []}
+{"key": "235531112323", "jp": "オーバースロー１４８", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オーバースロー１３０", "next": "スリークォーター２９"}, "ruby": [], "gloss": []}
+{"key": "81b9a2a41d09", "jp": "スリークォーター２９", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オーバースロー１４８", "next": "スリークォーター５１"}, "ruby": [], "gloss": []}

@@ -1,0 +1,100 @@
+{"key": "6eae80127858", "jp": "破賀　唯菜", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "矢部　明雄（未来）", "next": "なりきり設定を変更します。"}, "ruby": [], "gloss": []}
+{"key": "732e018d5992", "jp": "※終了※", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "投手の調子を選択してください。", "next": "髪の毛の色"}, "ruby": [], "gloss": []}
+{"key": "4c587d53c8dc", "jp": "髪の毛の色", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "※終了※", "next": "真剣%s"}, "ruby": [], "gloss": []}
+{"key": "429a061556d0", "jp": "真剣%s", "maxb": 8, "lines": 1, "specs": ["%s"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "髪の毛の色", "next": "帽子あり大西"}, "ruby": [], "gloss": []}
+{"key": "3dc9cc146334", "jp": "帽子あり大西", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "真剣%s", "next": "茂野大吾"}, "ruby": [], "gloss": []}
+{"key": "ead2f9a3ad51", "jp": "茂野大吾", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "帽子あり大西", "next": "選手能力"}, "ruby": [], "gloss": []}
+{"key": "eee97c821086", "jp": "音声設定", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ＢＧＭの割り当てを変更できます。　　　　　　　※パワプロ２０１８で有効な機能です", "next": "選手データを引き継ぎます。"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "eebe652edfdb", "jp": "パワプロ２０２４（2024年度）", "maxb": 40, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選手データを引き継ぎます。", "next": "打撃のカーソル位置をダイレクトに指定します。"}, "ruby": [], "gloss": [["パワプロ", "Pawapuro", "Pawapuro"]]}
+{"key": "6cfe4fce6e62", "jp": "%dチーム", "maxb": 11, "lines": 1, "specs": ["%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "COM同士の対戦のため\n試合が自動進行になります。\nこのまま進行しますか？", "next": "緊急登板"}, "ruby": [], "gloss": []}
+{"key": "f3f958513c43", "jp": "緊急登板", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "%dチーム", "next": "デイ×"}, "ruby": [], "gloss": [["登板", "Appearances", "G"]]}
+{"key": "5f0ce710b63e", "jp": "デイ×", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "緊急登板", "next": "あき"}, "ruby": [], "gloss": []}
+{"key": "4b61956523fd", "jp": "あき", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "デイ×", "next": "ストレートと遅い変化球を組み合わせて投球すると能力が上がる"}, "ruby": [], "gloss": []}
+{"key": "2b97e8899d09", "jp": "ストライク、ボールを見極めるのがうまい", "maxb": 57, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ストレートと遅い変化球を組み合わせて投球すると能力が上がる", "next": "変化球を打つのがうまい"}, "ruby": [], "gloss": []}
+{"key": "d0dd9e9b41e9", "jp": "変化球を打つのがうまい", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ストライク、ボールを見極めるのがうまい", "next": "強打者との対戦のときに能力がすごく上がる"}, "ruby": [], "gloss": [["変化球", "Breaking Ball", "Breaking"]]}
+{"key": "8118f36ed998", "jp": "新球種設定", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ピンチでスタミナ消費が増えるが能力がかなり上がる", "next": "実況パワフルプロ野球2"}, "ruby": [], "gloss": [["新球種", "New Pitch", "New Pit"], ["設定", "Settings", "Setup"]]}
+{"key": "5e5010d13049", "jp": "実況パワフルプロ野球2018（その２）", "maxb": 49, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "eBASEBALLパワフルプロ野球2020（2021年度）", "next": "楽天モバイルパーク"}, "ruby": [], "gloss": []}
+{"key": "b3a38c94b5ba", "jp": "楽天モバイルパーク", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "実況パワフルプロ野球2018（その２）", "next": "全　イ"}, "ruby": [], "gloss": [["楽天", "Eagles", "Eagles"]]}
+{"key": "1d4cfc9c601e", "jp": "全　イ", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "楽天モバイルパーク", "next": "侍ジャパン"}, "ruby": [], "gloss": []}
+{"key": "6b25a5ffdf78", "jp": "侍ジャパン", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "全　イ", "next": "グラシアル"}, "ruby": [], "gloss": []}
+{"key": "73df86501a25", "jp": "グラシアル", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "侍ジャパン", "next": "田尾"}, "ruby": [], "gloss": []}
+{"key": "10b0f695b454", "jp": "田尾", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "グラシアル", "next": "ニール"}, "ruby": [], "gloss": []}
+{"key": "5dd4c5e015f8", "jp": "ニール", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "田尾", "next": "大松"}, "ruby": [], "gloss": []}
+{"key": "2ab5c0700b87", "jp": "大松", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ニール", "next": "引っぱり警戒"}, "ruby": [], "gloss": []}
+{"key": "03ff6f434231", "jp": "引っぱり警戒", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "大松", "next": "投球前はバント警戒シフトを敷いておき、打者のバントに対して投球開始と\n同時に一三塁手が前に出てきて先の塁での封殺を狙うサ"}, "ruby": [], "gloss": []}
+{"key": "3983bc376b26", "jp": "２ベースヒット", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "投球前はバント警戒シフトを敷いておき、打者のバントに対して投球開始と\n同時に一三塁手が前に出てきて先の塁での封殺を狙うサ", "next": "市民"}, "ruby": [], "gloss": []}
+{"key": "2262bf374a1e", "jp": "市民", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "２ベースヒット", "next": "スカイアリーナ"}, "ruby": [], "gloss": []}
+{"key": "e69682f435b7", "jp": "スカイアリーナ", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "市民", "next": "西宮球場"}, "ruby": [], "gloss": []}
+{"key": "1645cbe4ab17", "jp": "西宮球場", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スカイアリーナ", "next": "五竜郭！"}, "ruby": [], "gloss": []}
+{"key": "5c18d2b6a946", "jp": "激闘", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ワールド！", "next": "激　闘"}, "ruby": [], "gloss": []}
+{"key": "e076d0178d56", "jp": "激　闘", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "激闘", "next": "古代！"}, "ruby": [], "gloss": []}
+{"key": "9840b63ff817", "jp": "桃鉄", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ガールズ！", "next": "金　剛"}, "ruby": [], "gloss": []}
+{"key": "c427db3697fb", "jp": "金　剛", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "桃鉄", "next": "巨人！"}, "ruby": [], "gloss": []}
+{"key": "8b13025b9e6c", "jp": "継承選手デッキ２", "maxb": 81, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "相手が準備中です。\nしばらくお待ちください。", "next": "継承選手デッキ３"}, "ruby": [], "gloss": []}
+{"key": "f43bdf70c454", "jp": "継承選手デッキ３", "maxb": 81, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "継承選手デッキ２", "next": "継承選手デッキ４"}, "ruby": [], "gloss": []}
+{"key": "516401f544a4", "jp": "継承選手デッキ４", "maxb": 81, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "継承選手デッキ３", "next": "継承選手デッキ５"}, "ruby": [], "gloss": []}
+{"key": "7ac807ac7f15", "jp": "継承選手デッキ５", "maxb": 81, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "継承選手デッキ４", "next": "継承ＯＢデッキ１"}, "ruby": [], "gloss": []}
+{"key": "1a0c9f258147", "jp": "継承ＯＢデッキ１", "maxb": 81, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "継承選手デッキ５", "next": "継承ＯＢデッキ２"}, "ruby": [], "gloss": []}
+{"key": "e8e70fcb1642", "jp": "継承ＯＢデッキ２", "maxb": 81, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "継承ＯＢデッキ１", "next": "継承ＯＢデッキ３"}, "ruby": [], "gloss": []}
+{"key": "4d7453a59fdf", "jp": "継承ＯＢデッキ３", "maxb": 81, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "継承ＯＢデッキ２", "next": "マイ設定１"}, "ruby": [], "gloss": []}
+{"key": "f739834fcec8", "jp": "マイ設定１", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "継承ＯＢデッキ３", "next": "マイ設定２"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "05d6eb9c4fc2", "jp": "マイ設定２", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "マイ設定１", "next": "マイ設定３"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "506c6eaeac84", "jp": "マイ設定３", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "マイ設定２", "next": "マイ設定４"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "53a35bb470f9", "jp": "マイ設定４", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "マイ設定３", "next": "熱盛　宗厚"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "6c27e4a5f3e5", "jp": "盗んで001", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "御幸　一也", "next": "盗んで002"}, "ruby": [], "gloss": []}
+{"key": "ff75180f2a85", "jp": "盗んで002", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで001", "next": "盗んで003"}, "ruby": [], "gloss": []}
+{"key": "2cd431ad2372", "jp": "盗んで003", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで002", "next": "盗んで004"}, "ruby": [], "gloss": []}
+{"key": "026456a4b534", "jp": "盗んで004", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで003", "next": "盗んで005"}, "ruby": [], "gloss": []}
+{"key": "ce251bca90a5", "jp": "盗んで005", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで004", "next": "盗んで006"}, "ruby": [], "gloss": []}
+{"key": "56427d0cf528", "jp": "盗んで006", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで005", "next": "盗んで007"}, "ruby": [], "gloss": []}
+{"key": "2224092a60de", "jp": "盗んで007", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで006", "next": "盗んで008"}, "ruby": [], "gloss": []}
+{"key": "f4f961ed62c6", "jp": "盗んで008", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで007", "next": "盗んで009"}, "ruby": [], "gloss": []}
+{"key": "66df773db970", "jp": "盗んで009", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで008", "next": "盗んで010"}, "ruby": [], "gloss": []}
+{"key": "88e44355ffc7", "jp": "盗んで010", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで009", "next": "盗んで011"}, "ruby": [], "gloss": []}
+{"key": "6c7f072a70f7", "jp": "盗んで011", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで010", "next": "盗んで012"}, "ruby": [], "gloss": []}
+{"key": "01068ad055a4", "jp": "盗んで012", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで011", "next": "盗んで013"}, "ruby": [], "gloss": []}
+{"key": "ce5ab459509c", "jp": "盗んで013", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで012", "next": "盗んで014"}, "ruby": [], "gloss": []}
+{"key": "02d0798e2c4c", "jp": "盗んで014", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで013", "next": "盗んで015"}, "ruby": [], "gloss": []}
+{"key": "fe1ebf07f1f9", "jp": "盗んで015", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで014", "next": "盗んで016"}, "ruby": [], "gloss": []}
+{"key": "7a9fd926bf8f", "jp": "盗んで016", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで015", "next": "盗んで017"}, "ruby": [], "gloss": []}
+{"key": "02ad81fa675b", "jp": "盗んで017", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで016", "next": "盗んで018"}, "ruby": [], "gloss": []}
+{"key": "21ce00eb8622", "jp": "盗んで018", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで017", "next": "盗んで019"}, "ruby": [], "gloss": []}
+{"key": "12c8c214c1c0", "jp": "盗んで019", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで018", "next": "盗んで020"}, "ruby": [], "gloss": []}
+{"key": "d560be977ad7", "jp": "盗んで020", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで019", "next": "盗んで021"}, "ruby": [], "gloss": []}
+{"key": "782a6613e73f", "jp": "盗んで021", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで020", "next": "盗んで022"}, "ruby": [], "gloss": []}
+{"key": "718d3e5a5057", "jp": "盗んで022", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで021", "next": "盗んで023"}, "ruby": [], "gloss": []}
+{"key": "2a1f6a05bca1", "jp": "盗んで023", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで022", "next": "盗んで024"}, "ruby": [], "gloss": []}
+{"key": "081527b39029", "jp": "盗んで024", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで023", "next": "盗んで025"}, "ruby": [], "gloss": []}
+{"key": "3ccfd1f1770c", "jp": "盗んで025", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで024", "next": "盗んで026"}, "ruby": [], "gloss": []}
+{"key": "70ccd28caa4f", "jp": "盗んで026", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで025", "next": "盗んで027"}, "ruby": [], "gloss": []}
+{"key": "339093eba2e0", "jp": "盗んで027", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで026", "next": "盗んで028"}, "ruby": [], "gloss": []}
+{"key": "065dc2cab97f", "jp": "盗んで028", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで027", "next": "盗んで029"}, "ruby": [], "gloss": []}
+{"key": "378aba70ef1b", "jp": "盗んで029", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで028", "next": "盗んで030"}, "ruby": [], "gloss": []}
+{"key": "446202297366", "jp": "盗んで030", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで029", "next": "盗んで031"}, "ruby": [], "gloss": []}
+{"key": "d9d50d7505fe", "jp": "盗んで031", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで030", "next": "盗んで032"}, "ruby": [], "gloss": []}
+{"key": "9d2a971f971d", "jp": "盗んで032", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで031", "next": "選球眼001"}, "ruby": [], "gloss": []}
+{"key": "a5f19c0d5a1a", "jp": "選球眼001", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "盗んで032", "next": "選球眼002"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "36f7b20b9c1b", "jp": "選球眼002", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼001", "next": "選球眼003"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "b1a24a48fc77", "jp": "選球眼003", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼002", "next": "選球眼004"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "0400b9001495", "jp": "選球眼004", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼003", "next": "選球眼005"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "373ebb9a540c", "jp": "選球眼005", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼004", "next": "選球眼006"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "98802dcc688d", "jp": "選球眼006", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼005", "next": "選球眼007"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "206c71602e70", "jp": "選球眼007", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼006", "next": "選球眼008"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "7f2cb5410e36", "jp": "選球眼008", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼007", "next": "選球眼009"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "8b87c17faac0", "jp": "選球眼009", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼008", "next": "選球眼010"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "08b48775c032", "jp": "選球眼010", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼009", "next": "選球眼011"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "5483faf5a47b", "jp": "選球眼011", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼010", "next": "選球眼012"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "c1d2d8eadd3b", "jp": "選球眼012", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼011", "next": "選球眼013"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "eea4e72386ad", "jp": "選球眼013", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼012", "next": "選球眼014"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "94619a9fdc6b", "jp": "選球眼014", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼013", "next": "選球眼015"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "763de17a3b31", "jp": "選球眼015", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼014", "next": "選球眼016"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "92605c9bdcc0", "jp": "選球眼016", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼015", "next": "選球眼017"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "104e5d1d55a2", "jp": "選球眼017", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼016", "next": "選球眼018"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "f3496506f218", "jp": "選球眼018", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼017", "next": "選球眼019"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "c30140d17385", "jp": "選球眼019", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼018", "next": "選球眼020"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "d9358e567ca7", "jp": "選球眼020", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼019", "next": "選球眼021"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "050f9a861cce", "jp": "選球眼021", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼020", "next": "選球眼022"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "f3a58d350b43", "jp": "選球眼022", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼021", "next": "選球眼023"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "2a0745188ca6", "jp": "選球眼023", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼022", "next": "選球眼024"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "084755a95562", "jp": "選球眼024", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼023", "next": "選球眼025"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}
+{"key": "b08044ba0e2a", "jp": "選球眼025", "maxb": 83, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選球眼024", "next": "翔太"}, "ruby": [], "gloss": [["選球眼", "Batting Eye", "Eye"]]}

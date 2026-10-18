@@ -1,0 +1,25 @@
+{"i":1,"jp":"元気にやってるか？","max":26,"k":"dialog","c":"だったかな？ ‖ どうやら昔、寮にいた選手が使っていた","d":"How's it going? Doing alright?","e":"30 bytes, máximo 26: acortar 4"}
+{"i":2,"jp":"喫茶店に行こう！","max":23,"k":"dialog","c":"買ってあげる（ ‖ はっきり言って、","d":"Let's go to a café!","e":"caracteres no permitidos 'é': solo ASCII imprimible (sin tildes, …, comillas tipográficas)"}
+{"i":3,"jp":"野球教室に行こう！","max":26,"k":"dialog","c":"ってはなんだが・・・ ‖ こうして","d":"Let's go to the baseball clinic!","e":"32 bytes, máximo 26: acortar 6"}
+{"i":4,"jp":"オススメの本は？","max":23,"k":"dialog","c":"いろんな ‖ メンタル","d":"Any book recommendations?","e":"25 bytes, máximo 23: acortar 2"}
+{"i":5,"jp":"片手笑い。","max":14,"k":"dialog","c":"熊田オーナー ‖ ザコ女店員２ 普通 右外逆だ！","d":"One-hand laugh.","e":"15 bytes, máximo 14: acortar 1"}
+{"i":6,"jp":"熱戦を期待しましょう！","max":32,"k":"dialog","c":"ううううううううううううううううう ‖ 発症すると脱臼癖がついてしまう場合もある。","d":"Let's look forward to a hot game!","e":"33 bytes, máximo 32: acortar 1"}
+{"i":7,"jp":"今度、宇宙会議で火星人と会談するでしょう？","max":62,"k":"dialog","c":"かしというか、ちょっと残念かも。 ‖ 銀河／ぎんが","d":"You're meeting with the Martians at the space council next time, right?","e":"71 bytes, máximo 62: acortar 9"}
+{"i":8,"jp":"よし、話すことは大体決めたぞ。","max":44,"k":"dialog","c":"んじゃ、はい、これ。スマホ！ ‖ おお、うれしいな。","d":"Alright, I've pretty much decided what to say.","e":"46 bytes, máximo 44: acortar 2"}
+{"i":9,"jp":"抑え適性がありません。\n本来の能力を発揮できませんがよろしいですか？","max":99,"ln":2,"k":"dialog","c":"ダウンロード購入したBGMから選択します。 ‖ 設定する","g":[["抑え適性","Closer Aptitude"]],"d":"No Closer Aptitude.\nYou won't perform at your full ability. Continue?","e":"líneas [2] superan 24 celdas (1056 px)"}
+{"i":10,"jp":"急にやる気になったな。","max":32,"k":"dialog","c":"このままでは ‖ りするからねぇ。","d":"You got fired up all of a sudden.","e":"33 bytes, máximo 32: acortar 1"}
+{"i":11,"jp":"任せろ。","max":11,"k":"dialog","c":"そうだったでやんすか！？ ‖ そのための","d":"Leave it to me.","e":"15 bytes, máximo 11: acortar 4"}
+{"i":12,"jp":"一緒にがんばるぞ！","max":26,"k":"dialog","c":"なかったわね！ ‖ さんは、","d":"Let's do our best together!","e":"27 bytes, máximo 26: acortar 1"}
+{"i":13,"jp":"ポジションはちゃうけど、見てると勉強になるわ。","max":68,"k":"dialog","c":"オレを打ち取ってみせろ。 ‖ ワイはそういうのあんま意識せぇへんからな。","d":"Our positions are different, but watching you is a good learning experience.","e":"76 bytes, máximo 68: acortar 8"}
+{"i":14,"jp":"若いのに偉いよ。","max":23,"k":"dialog","c":"今のは難しい打球だった。 ‖ しかも『打てるぞ』とかスペルミスとか、","d":"You're impressive for your age.","e":"31 bytes, máximo 23: acortar 8"}
+{"i":15,"jp":"勝負、つきそうにないね。","max":35,"k":"dialog","c":"くっ！ ‖ だいぶキツかったっスよ！","d":"Doesn't look like this will be settled.","e":"39 bytes, máximo 35: acortar 4"}
+{"i":16,"jp":"色々って、何をですか？","max":32,"k":"dialog","c":"あっ、逃げたでやんす！ ‖ うわーーーーーー！！！","d":"What do you mean, various things?","e":"33 bytes, máximo 32: acortar 1"}
+{"i":17,"jp":"早く使わないからでやんす！","max":38,"k":"dialog","c":"あれしかないでやんすねぇ・・・ ‖ 台風","d":"That's because you didn't use it early, yansu!","e":"46 bytes, máximo 38: acortar 8"}
+{"i":18,"jp":"一応、回り道はできそうだな。","max":41,"k":"dialog","c":"この表紙の文字・・・ ‖ ・・・どこかで落としちゃったかな？","d":"Looks like we can take a detour, at least.","e":"42 bytes, máximo 41: acortar 1"}
+{"i":19,"jp":"えっ、なんだよ急に？","max":29,"k":"dialog","c":"試合を観に来てくれたお客さんたちを ‖ 観てないよ・・・。","d":"Huh? What's the sudden change?","e":"30 bytes, máximo 29: acortar 1"}
+{"i":20,"jp":"雨や雪が降ると\n練習効果がダウンします。\n天候不順の割合は全国共通ですが\n雪になる確率は地域によって\n異なります。\n雨が降っている時は\nアイテム『スポンジとバケツ』を、\n雪が降っている時は\nアイテム『雪かき』を使用すると、\n練習効果ダウンを抑えられます。\nうまく使い分けましょう！","max":399,"ln":11,"k":"dialog","c":"画面下部に並んでいるアイコンを、\n進行アイコンと言います。\n ‖ 白色のパネルに止まると、\nいいイベントが起こるときと\n悪いイ","g":[["抑え","CL"]],"d":"Rain or snow lowers\npractice effects.\nThe chance of bad weather is the same nationwide,\nbut the chance of snow varies\nby region.\nWhen it's raining, use the item\n'Sponge and Bucket,'\nand when it's snowing, use the item\n'Snow Shovel'\nto reduce the drop in practice effects.\nUse them wisely!","e":"líneas [3] superan 24 celdas (1056 px)"}
+{"i":21,"jp":"よう、今年も元気か？","max":29,"k":"dialog","c":"俺は今、執行役員をやっているんだ。 ‖ って、その前にコーチだよな。","d":"Hey, you doing well this year?","e":"30 bytes, máximo 29: acortar 1"}
+{"i":22,"jp":"サインをせがまれた！","max":29,"k":"dialog","c":"みんな、ちょっと ‖ おお、やっぱり","d":"Someone begged me for an autograph!","e":"35 bytes, máximo 29: acortar 6"}
+{"i":23,"jp":"くん、今日は森林浴ですか？","max":38,"k":"dialog","c":"は、私には必要なく・・・ ‖ 一斉／いっせい","d":"Are you going forest bathing today, -kun?","e":"41 bytes, máximo 38: acortar 3"}
+{"i":24,"jp":"この時期には最高だな！","max":32,"k":"dialog","c":"ちゃんをデートに ‖ 作ってきたから、どうぞ。","d":"This is the perfect time of year!","e":"33 bytes, máximo 32: acortar 1"}
+{"i":25,"jp":"１人で何を納得してるんだよ？","max":41,"k":"dialog","c":"でも５０年前なら・・・ああ、そうか。 ‖ のことを誤解してたな。","d":"What are you convinced of all by yourself?","e":"42 bytes, máximo 41: acortar 1"}

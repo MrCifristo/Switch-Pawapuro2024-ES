@@ -1,0 +1,25 @@
+{"i":1,"jp":"所持金が不足しているため、指名できません。\n選手を指名するためには、\n選手の希望年俸と、補償金（希望年俸の0.8倍）が必要です。\n※ただし前年度まで所属していたチームのみ補償金は必要ありません。","max":278,"ln":4,"k":"dialog","c":"選手の人数が足りなくなるため、スカウトに転身できません。 ‖ 指名済み","d":"Not enough funds to draft.\nTo draft a player, you need\nthe player's desired salary and compensation (0.8x desired salary).\n*However, compensation is not required for teams the player was on until last season.","e":"líneas [3, 4] superan 24 celdas (1056 px)"}
+{"i":2,"jp":"海外留学させることができる選手が、\nチームにいないため、海外留学を行うことができません。\n\n※海外留学は、25歳以下の選手、プロ年数が5年以内の選手、\n29歳以下で通算登板数144試合未満の投手または、\n通算出場試合数288試合未満の野手が対象となります","max":348,"ln":6,"k":"dialog","c":"効果は分かっていません。 ‖ 選手が試合に出られないケガをすることが多くなります。","g":[["投手","P"],["登板","G"]],"d":"Overseas study cannot be done because there are no players on the team who can be sent abroad.\n\n*Overseas study is open to players aged 25 or under, players with 5 or fewer years as pros,\n29 or under pitchers with fewer than 144 career G or\nfielders with fewer than 288 career games.","e":"líneas [1, 3, 4] superan 24 celdas (1056 px)"}
+{"i":3,"jp":"成績の悪い選手は２軍に落とします。\n（チーム状況によって落ちない場合あり）","ln":2,"k":"dialog","c":"選手の特殊能力変化データのクリア報告をみます。 ‖ ベストオーダーにいるケガ選手は日数に関わらず２軍に落とします","d":"Poor performers will be sent down to the farm team.\n(May not happen depending on team status)","e":"líneas [1, 2] superan 24 celdas (1056 px)"}
+{"i":4,"jp":"ベストオーダーにいるケガ選手は日数に関わらず２軍に落とします。\n（チーム状況によって落ちない場合あり）","max":150,"ln":2,"k":"dialog","c":"成績の悪い選手は２軍に落とします。\n（チーム状況によって落ち ‖ 区切り得点圏打率","d":"Injured players in the Best Order will be sent to the farm team regardless of days out.\n(May not happen depending on team status)","e":"líneas [1, 2] superan 24 celdas (1056 px)"}
+{"i":5,"jp":"　ノラ犬などがいる。","max":29,"k":"dialog","c":"分かったよ、ユニフォームあげるよ。 ‖ １１さい。","d":" There are stray dogs and such.","e":"31 bytes, máximo 29: acortar 2"}
+{"i":6,"jp":"号を生み出すよ。","max":23,"k":"dialog","c":"誠に申し訳ございません。 ‖ えー！！","d":"I'll put out a new issue.","e":"25 bytes, máximo 23: acortar 2"}
+{"i":7,"jp":"優勝できたのかもしれんな。","max":38,"k":"dialog","c":"ヒットが２本にホームランが１本、 ‖ の様子がおかしい気がした。","d":"Maybe we actually won the pennant, huh.","e":"39 bytes, máximo 38: acortar 1"}
+{"i":8,"jp":"待って待って、説明早い～！","max":38,"k":"dialog","c":"どーすればいいですか？ ‖ 選手に教えてもらう！","d":"Wait, wait, you're explaining too fast~!","e":"40 bytes, máximo 38: acortar 2"}
+{"i":9,"jp":"責任をとってもらうからな。","max":38,"k":"dialog","c":"わかってると思いますが、今日はオーナーと ‖ あそこまでうまくなったんだぞ。","d":"You're gonna take responsibility for this.","e":"42 bytes, máximo 38: acortar 4"}
+{"i":10,"jp":"すごいでやんすね。","max":26,"k":"dialog","c":"たとえば、この本に載っている選手の場合、競技は ‖ よーし、オレもいつか","d":"Wow, that's amazing...yansu!","e":"28 bytes, máximo 26: acortar 2"}
+{"i":11,"jp":"ちゃんのアウトピッチさ。","max":35,"k":"dialog","c":"投げる瞬間の手首のスナップをきかせるのを ‖ いいのは変化球だけじゃないでやんすよ。","d":"It's ...-chan's out pitch, that's all.","e":"38 bytes, máximo 35: acortar 3"}
+{"i":12,"jp":"何を見てるのよ！","max":23,"k":"dialog","c":"オイラもあれにはもう・・・ ‖ まぁ女の子だしな。","d":"What are you looking at!","e":"24 bytes, máximo 23: acortar 1"}
+{"i":13,"jp":"まぁ女の子だしな。","max":26,"k":"dialog","c":"何を見てるのよ！ ‖ おすすめのテキサス仕込み牛肉の","d":"Well, she's a girl, after all.","e":"30 bytes, máximo 26: acortar 4"}
+{"i":14,"jp":"オリジナル変化球を作るぞ・・・！","max":47,"k":"dialog","c":"が指導してくれたんだ。 ‖ 発揮できるように、しっかり意識してみてください。","g":[["変化球","Breaking"]],"d":"I'm going to create an original breaking ball...!","e":"49 bytes, máximo 47: acortar 2"}
+{"i":15,"jp":"転んだりしません？","max":26,"k":"dialog","c":"だから公園にきたら時々とび跳ねたり ‖ ここは冷静にパスしよう。","d":"You don't fall over or anything, right?","e":"39 bytes, máximo 26: acortar 13"}
+{"i":16,"jp":"イヤだったから。","max":23,"k":"dialog","c":"フツーに帰った。 ‖ ホワイトデー限定ピヨッピヨ","d":"Because I didn't want to.","e":"25 bytes, máximo 23: acortar 2"}
+{"i":17,"jp":"告白する！","max":14,"k":"dialog","c":"よし、今から１軍に合流しろ。 ‖ アタシもジャーナリストになる夢を","d":"I'm going to confess!","e":"21 bytes, máximo 14: acortar 7"}
+{"i":18,"jp":"一流選手の仲間入りだね！","max":35,"k":"dialog","c":"キレイでやんす！ ‖ ５ｍはあろうかという応援旗を雨が降ろうが","d":"Welcome to the ranks of top players!","e":"36 bytes, máximo 35: acortar 1"}
+{"i":19,"jp":"今年で４年目。","max":20,"k":"dialog","c":"ええ！　すごーい！ ‖ 日本全国の野球人口は約５００万人。","d":"This is my fourth year.","e":"23 bytes, máximo 20: acortar 3"}
+{"i":20,"jp":"高校野球かぁ。いいね。","max":32,"k":"dialog","c":"お、今日はおっきい彼女が一緒かい？ ‖ 負けたチームには悲しみが。","d":"Oh, you brought your tall girlfriend today?","e":"43 bytes, máximo 32: acortar 11"}
+{"i":21,"jp":"くんですわ。","max":17,"k":"dialog","c":"そこで、ワタクシも野球をテーマに考えてみました。 ‖ 何だか他人とは思えなくて。","d":"So I came up with a baseball-themed idea too.","e":"45 bytes, máximo 17: acortar 28"}
+{"i":22,"jp":"それ、懐かしいですね！","max":32,"k":"dialog","c":"何だか他人とは思えなくて。 ‖ まだまだー！","d":"Somehow I can't see them as strangers.","e":"38 bytes, máximo 32: acortar 6"}
+{"i":23,"jp":"お互いに教えあった。","max":29,"k":"dialog","c":"しばらくの間、ピッチングについて ‖ そうでやんすか。","d":"With our power, let's win the championship for the team!","e":"56 bytes, máximo 29: acortar 27"}
+{"i":24,"jp":"また誘うわ！","max":17,"k":"dialog","c":"今日はこのへんで終了 ‖ 明日って時間ある？","d":"I'll invite you again!","e":"22 bytes, máximo 17: acortar 5"}
+{"i":25,"jp":"言わなくても大丈夫！","max":29,"k":"dialog","c":"調子はあまりよくないみたいでやんす。 ‖ 「ちゃん」はちょっとはずかしいので","d":"You don't have to say it, it's fine!","e":"36 bytes, máximo 29: acortar 7"}

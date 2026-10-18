@@ -1,0 +1,100 @@
+{"key": "6dd4a7d55d30", "jp": "振井公照（カミテル）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "影山スカウト", "next": "さすらいのジョン"}, "ruby": [], "gloss": []}
+{"key": "749359fec8b7", "jp": "さすらいのジョン", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "振井公照（カミテル）", "next": "白髭浩重（校長）"}, "ruby": [], "gloss": []}
+{"key": "ac3e4b9f7d2d", "jp": "白髭浩重（校長）", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "さすらいのジョン", "next": "ザコ男　おじさん"}, "ruby": [], "gloss": []}
+{"key": "ab94926b0cec", "jp": "ザコ男　おじさん", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "白髭浩重（校長）", "next": "キャラチェック７ー１"}, "ruby": [], "gloss": []}
+{"key": "2f146ffbf118", "jp": "キャラチェック７ー１", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ男　おじさん", "next": "キャラチェック　ザコ７"}, "ruby": [], "gloss": []}
+{"key": "90bb3c7bbfb3", "jp": "キャラチェック　ザコ７", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "キャラチェック７ー１", "next": "特有３（大）"}, "ruby": [], "gloss": []}
+{"key": "f6d3582f4a27", "jp": "特有３（大）", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "キャラチェック　ザコ７", "next": "ザコ男白衣１（２Ｄのみ）"}, "ruby": [], "gloss": []}
+{"key": "929261622294", "jp": "ザコ男白衣１（２Ｄのみ）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "特有３（大）", "next": "ザコサラリーマン"}, "ruby": [], "gloss": []}
+{"key": "927f721ec90b", "jp": "ザコサラリーマン", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ男白衣１（２Ｄのみ）", "next": "ザコ子供（男）"}, "ruby": [], "gloss": []}
+{"key": "3cb871105776", "jp": "ザコ子供（男）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコサラリーマン", "next": "ザコサラリーマンＣ（未対応）"}, "ruby": [], "gloss": []}
+{"key": "3012de8db640", "jp": "ザコサラリーマンＣ（未対応）", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ子供（男）", "next": "ザコ白人（ＬＩＶＥ２Ｄ）"}, "ruby": [], "gloss": []}
+{"key": "c7c3e987790d", "jp": "ザコ白人（ＬＩＶＥ２Ｄ）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコサラリーマンＣ（未対応）", "next": "ザコおじさん"}, "ruby": [], "gloss": []}
+{"key": "41a2555bcb71", "jp": "ザコおじさん", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ白人（ＬＩＶＥ２Ｄ）", "next": "チームザコ　ときめき青春高校"}, "ruby": [], "gloss": []}
+{"key": "ced38b1a1ceb", "jp": "チームザコ　ときめき青春高校", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコおじさん", "next": "チームザコ　文武高校"}, "ruby": [], "gloss": []}
+{"key": "013776591bbe", "jp": "チームザコ　文武高校", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チームザコ　ときめき青春高校", "next": "ザコ生徒夏服女　パワフル第二高校"}, "ruby": [], "gloss": []}
+{"key": "aa1c4b79f8c7", "jp": "ザコ生徒夏服女　パワフル第二高校", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チームザコ　文武高校", "next": "Ｆ普通　アニメＯＦＦ　ゆっくり＆ウエイト　左移動開始"}, "ruby": [], "gloss": []}
+{"key": "63bf4450eb3e", "jp": "アニメ・移動　下移動開始", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "Ｆ普通　アニメＯＦＦ　ゆっくり＆ウエイト　左移動開始", "next": "アニメ拡縮－小"}, "ruby": [], "gloss": []}
+{"key": "cd114729608d", "jp": "アニメ拡縮－小", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "アニメ・移動　下移動開始", "next": "てすと１なり。"}, "ruby": [], "gloss": []}
+{"key": "aae746ac7bff", "jp": "文字列オール", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "てすと１なり。", "next": "表示なり。"}, "ruby": [], "gloss": []}
+{"key": "f35c6f3d6324", "jp": "医務室", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "表示なり。", "next": "模型部部室"}, "ruby": [], "gloss": []}
+{"key": "aeaee7d29051", "jp": "模型部部室", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "医務室", "next": "猪狩守パワフル"}, "ruby": [], "gloss": []}
+{"key": "f9f90e053427", "jp": "猪狩守パワフル", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "模型部部室", "next": "ゲドー２"}, "ruby": [], "gloss": [["猪狩守", "Ikari Mamoru", "Ikari Mamoru"]]}
+{"key": "b2edfab7ce32", "jp": "ゲドー２", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "猪狩守パワフル", "next": "みよこ"}, "ruby": [], "gloss": []}
+{"key": "d48a23fe1e90", "jp": "みよこ", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ゲドー２", "next": "ザコ男自校４"}, "ruby": [], "gloss": []}
+{"key": "e2e99a5ec37d", "jp": "ザコ男自校４", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "みよこ", "next": "ザコ帝王"}, "ruby": [], "gloss": []}
+{"key": "735361b49579", "jp": "ザコ帝王", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ男自校４", "next": "ザコおばちゃん３"}, "ruby": [], "gloss": []}
+{"key": "76fb3802e8ed", "jp": "ザコおばちゃん３", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ帝王", "next": "ザコエクスプレス４"}, "ruby": [], "gloss": []}
+{"key": "d48892400f1f", "jp": "ザコエクスプレス４", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコおばちゃん３", "next": "ザコセイエイ２"}, "ruby": [], "gloss": []}
+{"key": "523a91cd71e1", "jp": "ザコセイエイ２", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコエクスプレス４", "next": "ザコ黒獅子１"}, "ruby": [], "gloss": []}
+{"key": "5aed461d051e", "jp": "ザコ黒獅子１", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコセイエイ２", "next": "ザコ黒獅子３"}, "ruby": [], "gloss": []}
+{"key": "80811db948ff", "jp": "ザコ黒獅子３", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ黒獅子１", "next": "ザコ神楽坂２"}, "ruby": [], "gloss": []}
+{"key": "355a750b2705", "jp": "ザコ神楽坂２", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ黒獅子３", "next": "ザコイージス１"}, "ruby": [], "gloss": []}
+{"key": "28447be750dd", "jp": "ザコイージス１", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ神楽坂２", "next": "六角_制服"}, "ruby": [], "gloss": []}
+{"key": "201c6607362e", "jp": "六角_制服", "maxb": 13, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコイージス１", "next": "雅制服"}, "ruby": [], "gloss": []}
+{"key": "a8c05cf9cb4e", "jp": "雅制服", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "六角_制服", "next": "凛子私服"}, "ruby": [], "gloss": []}
+{"key": "ad14bd84c4eb", "jp": "凛子私服", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "雅制服", "next": "この選手は、現在チームにいないので"}, "ruby": [], "gloss": []}
+{"key": "4183361dc9fa", "jp": "この選手は、現在チームにいないので", "maxb": 51, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "凛子私服", "next": "その他キャラデータ１"}, "ruby": [], "gloss": []}
+{"key": "f3c5b0b2ce15", "jp": "その他キャラデータ１", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "この選手は、現在チームにいないので", "next": "特殊能力本"}, "ruby": [], "gloss": []}
+{"key": "10c8b8b78489", "jp": "特殊能力本", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "その他キャラデータ１", "next": "本「積極走塁の本」"}, "ruby": [], "gloss": [["特殊能力", "Special Ability", "Ability"]]}
+{"key": "879c82a2d6b2", "jp": "本「積極走塁の本」", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "特殊能力本", "next": "本「積極守備の本」"}, "ruby": [], "gloss": [["積極走塁", "Aggressive Running", "Aggr Run"]]}
+{"key": "9a9dab8d6b08", "jp": "本「積極守備の本」", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "本「積極走塁の本」", "next": "本「速球中心の本」"}, "ruby": [], "gloss": [["積極守備", "Aggressive Defense", "Aggr Def"]]}
+{"key": "6a1b265f9275", "jp": "本「速球中心の本」", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "本「積極守備の本」", "next": "本「バント職人の本」"}, "ruby": [], "gloss": [["速球中心", "Fastball Focus", "FB Focus"]]}
+{"key": "dbb9198835bd", "jp": "本「バント職人の本」", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "本「速球中心の本」", "next": "本「ゲッツー崩しの本」"}, "ruby": [], "gloss": [["バント職人", "Bunt Master", "Bunt Master"]]}
+{"key": "ac3ac8ed8fda", "jp": "本「ゲッツー崩しの本」", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "本「バント職人の本」", "next": "本「シュート回転の本」"}, "ruby": [], "gloss": []}
+{"key": "223ccb6b6493", "jp": "本「シュート回転の本」", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "本「ゲッツー崩しの本」", "next": "本「内角無双の本」"}, "ruby": [], "gloss": [["シュート", "Shuuto", "Shuuto"]]}
+{"key": "de880333c935", "jp": "本「内角無双の本」", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "本「シュート回転の本」", "next": "特能の本系"}, "ruby": [], "gloss": [["内角無双", "Inside Dominance", "Inside King"]]}
+{"key": "3037f32c8630", "jp": "特能の本系", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "本「内角無双の本」", "next": "野手基本能力１"}, "ruby": [], "gloss": []}
+{"key": "e17637dc0a05", "jp": "野手基本能力１", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "特能の本系", "next": "２：河辺コーチから一言"}, "ruby": [], "gloss": []}
+{"key": "729c2ff3456f", "jp": "２：河辺コーチから一言", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野手基本能力１", "next": "８：意外な人と出会った日"}, "ruby": [], "gloss": []}
+{"key": "8f95d6911610", "jp": "８：意外な人と出会った日", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "２：河辺コーチから一言", "next": "【２８】新入生入部？"}, "ruby": [], "gloss": []}
+{"key": "ae0eaad7a8d7", "jp": "【４４】墓地", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "【２８】新入生入部？", "next": "５後：手段を選ばぬ者たち（轟翼）"}, "ruby": [], "gloss": []}
+{"key": "bdfd7f769448", "jp": "５後：手段を選ばぬ者たち（轟翼）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "【４４】墓地", "next": "１６後：今昔対戦（猪狩）"}, "ruby": [], "gloss": []}
+{"key": "3cf837daf6ba", "jp": "１６後：今昔対戦（猪狩）", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "５後：手段を選ばぬ者たち（轟翼）", "next": "ああ、青春の１ページ"}, "ruby": [], "gloss": [["対戦", "Versus", "VS"], ["猪狩", "Ikari", "Ikari"]]}
+{"key": "c2eb1f1b9040", "jp": "ああ、青春の１ページ", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１６後：今昔対戦（猪狩）", "next": "幼さからの卒業（ＥＰ）"}, "ruby": [], "gloss": []}
+{"key": "441bd54fa234", "jp": "幼さからの卒業（ＥＰ）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ああ、青春の１ページ", "next": "ずっと一筋（ＥＰ）"}, "ruby": [], "gloss": []}
+{"key": "789a1e7d69cd", "jp": "ずっと一筋（ＥＰ）", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "幼さからの卒業（ＥＰ）", "next": "ＳＣ１　その他イベントメニュー"}, "ruby": [], "gloss": []}
+{"key": "9473b383ef63", "jp": "ＳＣ１　その他イベントメニュー", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ずっと一筋（ＥＰ）", "next": "ＳＣ３その他イベントメニュー"}, "ruby": [], "gloss": []}
+{"key": "b734a966c228", "jp": "ＳＣ３その他イベントメニュー", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ＳＣ１　その他イベントメニュー", "next": "タッグ"}, "ruby": [], "gloss": []}
+{"key": "4f7d85acfb29", "jp": "タッグ", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ＳＣ３その他イベントメニュー", "next": "練習開始イベント"}, "ruby": [], "gloss": []}
+{"key": "fb827106f88e", "jp": "練習開始イベント", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "タッグ", "next": "ケガイベント"}, "ruby": [], "gloss": []}
+{"key": "94cca089ac73", "jp": "ケガイベント", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "練習開始イベント", "next": "パワフル物産"}, "ruby": [], "gloss": []}
+{"key": "c228c04bc8ed", "jp": "パワフル物産", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ケガイベント", "next": "星英アスリート"}, "ruby": [], "gloss": []}
+{"key": "f54dc5933eb3", "jp": "星英アスリート", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワフル物産", "next": "：イベント"}, "ruby": [], "gloss": []}
+{"key": "ceeca780df47", "jp": "：イベント", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "星英アスリート", "next": "井上デバッグ"}, "ruby": [], "gloss": []}
+{"key": "664e88d104d2", "jp": "井上デバッグ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "：イベント", "next": "注意：イベント発生管理でも使用しているため、"}, "ruby": [], "gloss": []}
+{"key": "f435ab0a3fb7", "jp": "ほのぼの２", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "注意：イベント発生管理でも使用しているため、", "next": "パワマップＣ"}, "ruby": [], "gloss": []}
+{"key": "9c30904fa637", "jp": "全シ共通　スーパー銭湯", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワマップＣ", "next": "◆美術館"}, "ruby": [], "gloss": []}
+{"key": "9489934c2cd1", "jp": "◆美術館", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "全シ共通　スーパー銭湯", "next": "スーパー１"}, "ruby": [], "gloss": []}
+{"key": "dc5e4103c985", "jp": "スーパー１", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "◆美術館", "next": "継承１　室内練習場"}, "ruby": [], "gloss": []}
+{"key": "8afc29001fc5", "jp": "継承１　室内練習場", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スーパー１", "next": "マップ１８"}, "ruby": [], "gloss": []}
+{"key": "7d39f19d0682", "jp": "マップ１８", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "継承１　室内練習場", "next": "Ｑ７（継承）"}, "ruby": [], "gloss": []}
+{"key": "f5d36ce033ba", "jp": "Ｑ７（継承）", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "マップ１８", "next": "Ｒ８（継承）"}, "ruby": [], "gloss": []}
+{"key": "8b9d6fb033ef", "jp": "Ｒ８（継承）", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "Ｑ７（継承）", "next": "Ｓ１０（継承）"}, "ruby": [], "gloss": []}
+{"key": "8df224c940a4", "jp": "Ｓ１０（継承）", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "Ｒ８（継承）", "next": "Ｔ２（継承）"}, "ruby": [], "gloss": []}
+{"key": "7da70fbdccce", "jp": "Ｔ２（継承）", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "Ｓ１０（継承）", "next": "母紹介　ＳＣ"}, "ruby": [], "gloss": []}
+{"key": "5a8dc32e03d6", "jp": "母紹介　ＳＣ", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "Ｔ２（継承）", "next": "説明／能力アップ"}, "ruby": [], "gloss": []}
+{"key": "c085a0087c8e", "jp": "説明／能力アップ", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "母紹介　ＳＣ", "next": "彼女別れ"}, "ruby": [], "gloss": []}
+{"key": "ae576150aeb3", "jp": "彼女別れ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "説明／能力アップ", "next": "カレン／エピローグ"}, "ruby": [], "gloss": []}
+{"key": "afe589985da5", "jp": "カレン／エピローグ", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "彼女別れ", "next": "定期イベント７"}, "ruby": [], "gloss": [["カレン", "Karen", "Karen"]]}
+{"key": "d148349a2920", "jp": "定期イベント７", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "カレン／エピローグ", "next": "練習後マイク友情タッグ"}, "ruby": [], "gloss": []}
+{"key": "e0159e35745f", "jp": "練習後マイク友情タッグ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "定期イベント７", "next": "細川初デート"}, "ruby": [], "gloss": []}
+{"key": "4020dc194dd8", "jp": "細川初デート", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "練習後マイク友情タッグ", "next": "細川初デート　ＳＣ"}, "ruby": [], "gloss": []}
+{"key": "75f89597b96d", "jp": "細川初デート　ＳＣ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "細川初デート", "next": "ランダム／河辺コーチとおでかけ"}, "ruby": [], "gloss": []}
+{"key": "e39ce00f36a2", "jp": "ランダム／河辺コーチとおでかけ", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "細川初デート　ＳＣ", "next": "ランダム／百宮投手コーチと食事"}, "ruby": [], "gloss": []}
+{"key": "27610e1b9a5a", "jp": "ランダム／百宮投手コーチと食事", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ランダム／河辺コーチとおでかけ", "next": "コーチアピール／監督"}, "ruby": [], "gloss": [["投手", "Pitcher", "P"]]}
+{"key": "c34a9ebd4d89", "jp": "コーチアピール／監督", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ランダム／百宮投手コーチと食事", "next": "２軍／１年１０ファーム選手権"}, "ruby": [], "gloss": []}
+{"key": "7b95f2cff6a9", "jp": "２軍／１年１０ファーム選手権", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "コーチアピール／監督", "next": "１軍／２年８月後半戦開始"}, "ruby": [], "gloss": []}
+{"key": "87eb3e58967d", "jp": "１軍／２年８月後半戦開始", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "２軍／１年１０ファーム選手権", "next": "長谷川／盆栽１"}, "ruby": [], "gloss": []}
+{"key": "0292436d0ccf", "jp": "長谷川／盆栽１", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１軍／２年８月後半戦開始", "next": "藤平／２軍調整１回目"}, "ruby": [], "gloss": []}
+{"key": "a27af05e1191", "jp": "藤平／２軍調整１回目", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "長谷川／盆栽１", "next": "藤平／緊急物資配達係"}, "ruby": [], "gloss": []}
+{"key": "895c3150d8b2", "jp": "藤平／緊急物資配達係", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "藤平／２軍調整１回目", "next": "猛田１"}, "ruby": [], "gloss": []}
+{"key": "a045f8b3162b", "jp": "猛田１", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "藤平／緊急物資配達係", "next": "浜崎／走ろうぜ"}, "ruby": [], "gloss": []}
+{"key": "a4944aaea77a", "jp": "浜崎／走ろうぜ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "猛田１", "next": "対決拒否／聖"}, "ruby": [], "gloss": []}
+{"key": "2076fd746fbd", "jp": "対決拒否／聖", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "浜崎／走ろうぜ", "next": "姫渚／登場　ＳＣ"}, "ruby": [], "gloss": []}
+{"key": "22eb807582de", "jp": "姫渚／登場　ＳＣ", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "対決拒否／聖", "next": "姫のお願い（前）オールスター"}, "ruby": [], "gloss": []}
+{"key": "e80d9f91efcc", "jp": "姫のお願い（前）オールスター", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "姫渚／登場　ＳＣ", "next": "１軍昇格後／姫未入院"}, "ruby": [], "gloss": []}
+{"key": "d832a6bef534", "jp": "１軍昇格後／姫未入院", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "姫のお願い（前）オールスター", "next": "西田／３回分の恩返し"}, "ruby": [], "gloss": []}
+{"key": "d603bdd7a476", "jp": "西田／３回分の恩返し", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１軍昇格後／姫未入院", "next": "出井田２"}, "ruby": [], "gloss": []}
+{"key": "7c88818aca37", "jp": "出井田２", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "西田／３回分の恩返し", "next": "猪狩進登場　ＳＣ"}, "ruby": [], "gloss": []}
+{"key": "5b7dcc68a76c", "jp": "猪狩進登場　ＳＣ", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "出井田２", "next": "秋全国１回戦　後　敗戦"}, "ruby": [], "gloss": [["猪狩進", "Ikari Susumu", "Ikari Susumu"]]}

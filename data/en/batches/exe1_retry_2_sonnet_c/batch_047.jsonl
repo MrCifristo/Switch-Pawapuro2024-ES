@@ -1,0 +1,25 @@
+{"i":1,"jp":"投球操作","max":11,"k":"ui_rdb","c":"ＣＯＭ投球カーソル ‖ 選手調子","d":"Pitch Control","e":"13 bytes, máximo 11: acortar 2"}
+{"i":2,"jp":"体力%d","max":7,"k":"ui_rdb","c":"オールスター 第%s戦 ‖ ポテンシャルレベル","d":"Stamina %d","e":"10 bytes, máximo 7: acortar 3"}
+{"i":3,"jp":"走者","max":5,"k":"ui_rdb","c":"リリーフ適性の無い選手が登板しようとしています。\nよろしいで ‖ これで投球のチュートリアルは終了です。\n最後は守備チュートリ","d":"Runner","e":"6 bytes, máximo 5: acortar 1"}
+{"i":4,"jp":"球速練習極秘資料","max":23,"k":"ui_rdb","c":"筋力強化指南書 ‖ 積極的守備論","g":[["球速","Velo"]],"d":"Velo Training Secret File","e":"25 bytes, máximo 23: acortar 2"}
+{"i":5,"jp":"積極的守備論","max":17,"k":"ui_rdb","c":"球速練習極秘資料 ‖ 勝組の法則","d":"Aggressive Defense","e":"18 bytes, máximo 17: acortar 1"}
+{"i":6,"jp":"ヒミツの推薦状","max":20,"k":"ui_rdb","c":"ダイジョーブ博士登場カード ‖ インコースヒッターの本","d":"Secret Recommendation","e":"21 bytes, máximo 20: acortar 1"}
+{"i":7,"jp":"神龍石（金）","max":17,"k":"ui_rdb","c":"(試合用)チーム全投手スタミナ+15 ‖ 爆裂ストレートタイプエフェクト","d":"Divine Dragon Stone (Gold)","e":"26 bytes, máximo 17: acortar 9"}
+{"i":8,"jp":"ＯＢ選手５","max":14,"k":"ui_rdb","c":"「ロッテキラー」になります。 ‖ ノーヒットノーラン数","d":"Alumni Player 5","e":"15 bytes, máximo 14: acortar 1"}
+{"i":9,"jp":"野球：COM投球強さ[めちゃつよ]","max":40,"k":"ui_rdb","c":"スライダー方向打数 ‖ 野球：監督試合[対人]","d":"Baseball: COM Pitch Strength [Super Strong]","e":"43 bytes, máximo 40: acortar 3"}
+{"i":10,"jp":"最多連勝","max":11,"k":"ui_rdb","c":"練習：実戦攻撃練習選択回数 ‖ 首位打者獲得回数","d":"Longest Win Streak","e":"18 bytes, máximo 11: acortar 7"}
+{"i":11,"jp":"１大会最多敗戦数","max":23,"k":"ui_rdb","c":"ふらふらフライキャッチ失敗回数 ‖ 投球ランク最高値","g":[["敗戦","L"]],"d":"Most Losses in 1 Tourney","e":"24 bytes, máximo 23: acortar 1"}
+{"i":12,"jp":"半田小鉄","max":11,"k":"ui_rdb","c":"番堂 ‖ 怒拳礼次","d":"Handa Kotetsu","e":"13 bytes, máximo 11: acortar 2"}
+{"i":13,"jp":"鈴本大輔","max":11,"k":"ui_rdb","c":"怒拳礼次 ‖ 変わった髪形は異質だが、矢部くんに似た\nキャラの中でも極めて","d":"Suzumoto Daisuke","e":"16 bytes, máximo 11: acortar 5"}
+{"i":14,"jp":"雲海和也","max":11,"k":"ui_rdb","c":"実家がバッティングセンターを営んでいる\n野球マニアで、名前も ‖ 雲海","d":"Unkai Kazuya","e":"12 bytes, máximo 11: acortar 1"}
+{"i":15,"jp":"烏丸剛充","max":11,"k":"ui_rdb","c":"パワフェスを通じて新たな謎を発見すべく\n古代大学野球部として ‖ 仲間からの信頼もリーダーシップもある、\n冷静沈着な知性派捕手","d":"Karasuma Takemitsu","e":"18 bytes, máximo 11: acortar 7"}
+{"i":16,"jp":"明神","max":5,"k":"ui_rdb","c":"主人公と同姓同名でポジションまで同じ、\nしかしながら能力では ‖ 猿川捻二","d":"Myojin","e":"6 bytes, máximo 5: acortar 1"}
+{"i":17,"jp":"猿川捻二","max":11,"k":"ui_rdb","c":"明神 ‖ 高原曲","d":"Sarukawa Nenji","e":"14 bytes, máximo 11: acortar 3"}
+{"i":18,"jp":"高原曲","max":8,"k":"ui_rdb","c":"猿川捻二 ‖ 六角","d":"Takahara Kyoku","e":"14 bytes, máximo 8: acortar 6"}
+{"i":19,"jp":"六角","max":5,"k":"ui_rdb","c":"高原曲 ‖ １人行動が苦手な、泣き虫の寂しがり屋。\n周りもそれを受け入れ","d":"Rokkaku","e":"7 bytes, máximo 5: acortar 2"}
+{"i":20,"jp":"多田野樹","max":11,"k":"ui_rdb","c":"カトル ‖ 攻撃時に高反発ボールが用意されることになった。","d":"Tadano Itsuki","e":"13 bytes, máximo 11: acortar 2"}
+{"i":21,"jp":"神龍石(銅)","max":13,"k":"ui_rdb","c":"攻撃時に高反発ボールが用意されることになった。 ‖ パワーのコツが2上がった","d":"Divine Dragon Stone (Bronze)","e":"28 bytes, máximo 13: acortar 15"}
+{"i":22,"jp":"捕球成長","max":11,"k":"ui_rdb","c":"パワーのコツが2上がった ‖ ガンダーマスのミニゲームをショートカットした","g":[["捕球","Catch"]],"d":"Catch Growth","e":"12 bytes, máximo 11: acortar 1"}
+{"i":23,"jp":"七井＆新島","max":14,"k":"ui_rdb","c":"ATSUMORIリベンジャーズ ‖ 宮田＆風薙","d":"Nanai & Niijima","e":"15 bytes, máximo 14: acortar 1"}
+{"i":24,"jp":"宮田＆風薙","max":14,"k":"ui_rdb","c":"七井＆新島 ‖ 補強を終了してもよろしいですか？","d":"Miyata & Kazanagi","e":"17 bytes, máximo 14: acortar 3"}
+{"i":25,"jp":"やはりあの","max":14,"k":"ui_rdb","c":"「ワレの厄友、マジエモでどんだけ～じゃの。 ‖ どうしてプラモを持ってきてるんだ・・・","d":"Sure enough, that","e":"17 bytes, máximo 14: acortar 3"}

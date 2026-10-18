@@ -1,0 +1,359 @@
+{
+ "id": "msgbatch_01DfxViTwwfSEQiBXaZLcrci",
+ "created": "2026-10-18 00:16:08",
+ "requests": {
+  "exe1-r1-haiku-batch_001": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_001.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_001.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_002": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_002.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_002.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_003": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_003.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_003.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_004": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_004.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_004.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_005": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_005.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_005.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_006": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_006.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_006.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_007": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_007.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_007.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_008": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_008.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_008.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_009": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_009.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_009.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_010": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_010.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_010.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_011": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_011.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_011.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_012": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_012.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_012.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_013": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_013.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_013.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_014": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_014.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_014.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_015": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_015.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_015.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_016": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_016.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_016.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_017": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_017.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_017.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_018": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_018.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_018.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_019": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_019.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_019.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_020": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_020.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_020.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_021": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_021.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_021.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_022": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_022.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_022.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_023": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_023.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_023.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_024": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_024.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_024.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_025": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_025.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_025.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_026": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_026.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_026.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_027": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_027.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_027.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_028": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_028.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_028.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_029": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_029.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_029.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "exe1-r1-haiku-batch_030": {
+   "src": "data/en/batches/exe1_retry_1_haiku_c/batch_030.jsonl",
+   "dst": "data/en/out/exe1/retry1_batch_030.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 16
+  },
+  "dlg1-r1-haiku-batch_001": {
+   "src": "data/en/batches/dlg1_retry_1_haiku_c/batch_001.jsonl",
+   "dst": "data/en/out/dlg1/retry1_batch_001.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "dlg1-r1-haiku-batch_002": {
+   "src": "data/en/batches/dlg1_retry_1_haiku_c/batch_002.jsonl",
+   "dst": "data/en/out/dlg1/retry1_batch_002.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "dlg1-r1-haiku-batch_003": {
+   "src": "data/en/batches/dlg1_retry_1_haiku_c/batch_003.jsonl",
+   "dst": "data/en/out/dlg1/retry1_batch_003.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "dlg1-r1-haiku-batch_004": {
+   "src": "data/en/batches/dlg1_retry_1_haiku_c/batch_004.jsonl",
+   "dst": "data/en/out/dlg1/retry1_batch_004.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "dlg1-r1-haiku-batch_005": {
+   "src": "data/en/batches/dlg1_retry_1_haiku_c/batch_005.jsonl",
+   "dst": "data/en/out/dlg1/retry1_batch_005.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  },
+  "dlg1-r1-haiku-batch_006": {
+   "src": "data/en/batches/dlg1_retry_1_haiku_c/batch_006.jsonl",
+   "dst": "data/en/out/dlg1/retry1_batch_006.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 61
+  },
+  "exe1-r0-haiku-batch_078": {
+   "src": "data/en/batches/exe1_haiku_c/batch_078.jsonl",
+   "dst": "data/en/out/exe1/batch_078.haiku.jsonl",
+   "model": "haiku",
+   "effort": "medium",
+   "n": 100
+  }
+ },
+ "fetched": "2026-10-18 00:27:22",
+ "usage": {
+  "sonnet": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "haiku": [
+   468561,
+   115699,
+   0,
+   1000624
+  ]
+ },
+ "cost_usd": 0.2742,
+ "failed": [
+  [
+   "exe1-r1-haiku-batch_009",
+   "max_tokens"
+  ],
+  [
+   "dlg1-r1-haiku-batch_003",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_026",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_008",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_022",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_020",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_012",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_021",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_010",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_014",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_018",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_024",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_019",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_002",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_023",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_025",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_029",
+   "max_tokens"
+  ],
+  [
+   "exe1-r1-haiku-batch_004",
+   "max_tokens"
+  ],
+  [
+   "dlg1-r1-haiku-batch_001",
+   "max_tokens"
+  ]
+ ]
+}

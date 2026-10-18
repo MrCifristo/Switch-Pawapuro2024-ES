@@ -1,0 +1,25 @@
+{"i":1,"jp":"・・・うむ！","max":17,"k":"dialog","c":"・・・そうそう、 ‖ 、よくがんばった。","d":"Let's go buy more plates.","e":"25 bytes, máximo 17: acortar 8"}
+{"i":2,"jp":"りつめました。","max":20,"k":"dialog","c":"まだまだたくさんあります！ ‖ が交友リストに加わった。","d":"There's still plenty more!","e":"26 bytes, máximo 20: acortar 6"}
+{"i":3,"jp":"ちてる。","max":11,"k":"dialog","c":"もが同じように衰えるわけではない。 ‖ 警察／けいさつ","d":"Reached the peak.","e":"17 bytes, máximo 11: acortar 6"}
+{"i":4,"jp":"そこまで！","max":14,"k":"dialog","c":"ダメだ。　バスがいる ‖ あれ、ゴミが","d":"No good. There's a bass.","e":"24 bytes, máximo 14: acortar 10"}
+{"i":5,"jp":"あきらめてくれ。","max":23,"k":"dialog","c":"まぁ、こんなところにくるんだ。 ‖ きなやつだな・・・","d":"Well, you'd come to a place like this.","e":"38 bytes, máximo 23: acortar 15"}
+{"i":6,"jp":"打席数が多すぎるシナリオは作成できません。\n記録を削除して打席数が少なくなるように入力してください。","max":147,"ln":2,"k":"dialog","c":"シナリオ作成 ‖ 超人気シナリオ！！","d":"Scenarios with too many plate appearances can't be created.\nDelete records and enter a lower PA count.","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":7,"jp":"オプション設定のポスティング交渉の操作が、\n「しない」に設定されているため、\nこの選手の宣言は変更できません。","max":160,"ln":3,"k":"dialog","c":"くじ運○カードを使用しますか？ ‖ 違う世界の野球を見に行きたい","g":[["設定","Setup"]],"d":"Posting negotiation option in Setup\nis set to 'No',\nso this player's declaration cannot be changed.","e":"líneas [3] superan 24 celdas (1056 px)"}
+{"i":8,"jp":"ベストオーダーに入っていない控えのケガ選手は日数に関わらず２軍に落とします。\n（チーム状況によって落ちない場合あり）","max":171,"ln":2,"k":"dialog","c":"ケガ選手の入れ替えで２軍に落とす状態になれば、軍ロックを無視 ‖ 区切り防御率","d":"Injured bench players not in Best Order are sent to Ni-gun regardless of days out.\n(May not be sent down depending on team situation)","e":"líneas [1, 2] superan 24 celdas (1056 px)"}
+{"i":9,"jp":"オファー元のトレード実行後の野手に、\n外国人枠に掛からない野手が少ないため、\nトレードすることができません。\n※外国人枠を守るためには、１軍に６人以上の\n外国人枠に掛からない野手を残す必要があります。","max":291,"ln":5,"k":"dialog","c":"中堅の選手を条件に指定します。 ‖ コントロールに高い素質を感じる投手です。","d":"After the trade, the offering team's fielders\noutside the foreign player slots will be too few,\nso the trade cannot be made.\n*To protect the foreign slots, at least 6 fielders\noutside the foreign slots must remain on the 1st team.","e":"líneas [1, 2, 4, 5] superan 24 celdas (1056 px)"}
+{"i":10,"jp":"高校野球などのアマチュア野球から海外野球まで、","max":68,"k":"dialog","c":"ツーシームファストより ‖ 主に球場のセンター奥に","d":"From high school baseball and other amateur baseball to overseas baseball,","e":"74 bytes, máximo 68: acortar 6"}
+{"i":11,"jp":"いるということだよな。","max":32,"k":"dialog","c":"アピールが足りなかったでやんすね・・・ ‖ 試合開始前の操作選択の説明","d":"That means they're still there, right?","e":"38 bytes, máximo 32: acortar 6"}
+{"i":12,"jp":"えーーーっ！","max":17,"k":"dialog","c":"低めに制球できる ‖ １００％成功","d":"Well, from now on, we aim to be an unbeatable squad!","e":"52 bytes, máximo 17: acortar 35"}
+{"i":13,"jp":"はいー！","max":11,"k":"dialog","c":"形を整える作業ひとつでも頭を使う。 ‖ 【お笑いリバウンド】","g":[["はい","Yes"]],"d":"Even one task like shaping things takes thought.","e":"48 bytes, máximo 11: acortar 37"}
+{"i":14,"jp":"飲みたかったんですね。","max":32,"k":"dialog","c":"これなら明日もがんばれそうだ！ ‖ か、買ってきましたよ、","d":"With this, I can keep going tomorrow!","e":"37 bytes, máximo 32: acortar 5"}
+{"i":15,"jp":"のおかげだよ！","max":20,"k":"dialog","c":"ありがたいよ。よろしく頼む！ ‖ そうですね・・・今の","d":"Yeah. I bet the next one will go well.","e":"38 bytes, máximo 20: acortar 18"}
+{"i":16,"jp":"・・・・・・なにー！！","max":32,"k":"dialog","c":"そうですね・・・今の ‖ 共に汗水流して鍛錬に励むッス！！","d":"If you need anything, just say so!","e":"34 bytes, máximo 32: acortar 2"}
+{"i":17,"jp":"お、おう・・・！","max":23,"k":"dialog","c":"今ので結構疲れたんだけど・・・ ‖ さん、ヒット性の当たりを","d":"Alright! I'm gonna do this!!","e":"28 bytes, máximo 23: acortar 5"}
+{"i":18,"jp":"ヘッドコーチと出会った。","max":35,"k":"dialog","c":"　名選手を育てる能力も高いと評判だが、 ‖ まあ座れ。","d":"...You said that, then threw a fastball right down the middle!","e":"62 bytes, máximo 35: acortar 27"}
+{"i":19,"jp":"まあ座れ。","max":14,"k":"dialog","c":"ヘッドコーチと出会った。 ‖ お前も含めてチームメイトの","d":"I'm making you do 1000 sit-ups right now, yo!","e":"45 bytes, máximo 14: acortar 31"}
+{"i":20,"jp":"あぁ・・・分からんな。","max":32,"k":"dialog","c":"あきらめず、自分を信じて努力し続ける才能・・・ ‖ へぇ・・・そんな本を読んでるってことは","d":"Someone's standing out, shouting so loud...","e":"43 bytes, máximo 32: acortar 11"}
+{"i":21,"jp":"多くのファンから愛される選手になる。","max":53,"k":"dialog","c":"だが、そういう選手はどんなプレーもソツなくこなす ‖ 体を休めようかな。","d":"The talent to never give up, believe in yourself, and keep striving...","e":"70 bytes, máximo 53: acortar 17"}
+{"i":22,"jp":"千本クリアだ！","max":20,"k":"dialog","c":"最後まで受けられた時には、 ‖ 次を当てれば全球成功だぞ！！","d":"Delivers outstanding performance when it counts most,","e":"53 bytes, máximo 20: acortar 33"}
+{"i":23,"jp":"次を当てれば全球成功だぞ！！","max":41,"k":"dialog","c":"千本クリアだ！ ‖ 何をやろうとしていたか、サッパリ思い出せん。","d":"But players like that handle every play with skill and ease,","e":"60 bytes, máximo 41: acortar 19"}
+{"i":24,"jp":"早く貸せよ。","max":17,"k":"dialog","c":"　・ ‖ さんの言うことをバッチリ理解できた。","d":"Hand it over already.","e":"21 bytes, máximo 17: acortar 4"}
+{"i":25,"jp":"そうか。すごいよな、","max":29,"k":"dialog","c":"デラックスあんみつか・・・ ‖ 最初からハプニングだらけだったなぁ～。","d":"I see. You're really something,","e":"31 bytes, máximo 29: acortar 2"}

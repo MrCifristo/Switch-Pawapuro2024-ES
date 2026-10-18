@@ -1,0 +1,18 @@
+{
+ "files": [
+  "data/en/out/ui1/ui1.keyed.jsonl",
+  "data/en/out/exe1/exe1.keyed.jsonl",
+  "data/en/out/dlg1/dlg1.keyed.jsonl"
+ ],
+ "translations": 126247,
+ "valid": 126247,
+ "rejected": 0,
+ "written_instances": {
+  "exe": 125296,
+  "exe_pool": 23074,
+  "rdb": 8800
+ },
+ "exe_ext_left_japanese": 5243,
+ "rejected_codes": {},
+ "rejected_keys": {}
+}

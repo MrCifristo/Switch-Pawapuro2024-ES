@@ -1,0 +1,25 @@
+{"i":1,"jp":"選手情報ポップアップから入った場合にはアイテムは使えません。　　\n下記のところから選手特性アイテムに入って使うようにしてください。\n\n・アイテム→選手特性アイテム　　　　　　　　　　　\n・采配→選手情報→潜在能力データ→選手特性アイテム","max":345,"ln":5,"k":"dialog","c":"使用済表示なし ‖ 変更しました。","d":"Items cannot be used when entered from the Player Info popup.\nTo use them, go to Player Trait Items via the following:\n\n- Items > Player Trait Items\n- Management > Player Info > Potential Data > Player Trait Items","e":"líneas [1, 2, 5] superan 24 celdas (1056 px)"}
+{"i":2,"jp":"定期的な自動１・２軍入れ替えをしません。\n（ケガ回復やスランプ脱出などのときの入れ替えをのぞく）","max":141,"ln":2,"k":"dialog","c":"疲労の多い選手の入れ替え ‖ 区切り完封勝利","g":[["回復","Recov"]],"d":"Does not make automatic 1st/2nd team swaps regularly.\n(Excludes swaps for injury recovery or slump escape.)","e":"líneas [1, 2] superan 24 celdas (1056 px)"}
+{"i":3,"jp":"ペナント内に対象選手が複数存在するため、\n移籍することができません。","max":99,"ln":2,"k":"dialog","c":"トレードの依頼を取りやめます。 ‖ 対象選手が海外リーグ挑戦中のため、\n加入することができません","g":[["ペナント","Pennant"]],"d":"Cannot transfer because multiple target players\nexist in the Pennant.","e":"líneas [1] superan 24 celdas (1056 px)"}
+{"i":4,"jp":"ＦＡもしくは帰国してきた選手に対し使用すると１００％交渉が成功します。","max":104,"k":"dialog","c":"サイン入り色紙 ‖ の弾道が","d":"Guarantees 100% success in negotiations with FA or returning players.","e":"especificadores ['% s'] ≠ original [] (mismo orden)"}
+{"i":5,"jp":"左打者に強くなる。","max":26,"k":"dialog","c":"終盤にリードしているとき打力が上がるようになる。 ‖ 抑えでも本来の実力を発揮できるようになる。","d":"Stronger against left-handed batters.","e":"37 bytes, máximo 26: acortar 11"}
+{"i":6,"jp":"特訓！Ａ　失敗","max":20,"k":"dialog","c":"マリンボール伝授Ａ　投手 ‖ 毒舌ファイター２","d":"Special training! A Failure","e":"27 bytes, máximo 20: acortar 7"}
+{"i":7,"jp":"罰ゲームッスよ！","max":23,"k":"dialog","c":"ああ・・・思った以上に難しかったよ・・・ ‖ オレは、どんな勝負も本気でやりたいんです。","d":"This is a penalty game, ssu!","e":"28 bytes, máximo 23: acortar 5"}
+{"i":8,"jp":"悪いところばかりじゃなくて長所もきちんと","max":59,"k":"dialog","c":"どうやって指導するか考える」ってことですね・・・ ‖ 僕も自分のポジションに全力を尽くせる。","d":"Not just their bad points, but also their strengths, properly...","e":"64 bytes, máximo 59: acortar 5"}
+{"i":9,"jp":"こんなんで研究になるのか？","max":38,"k":"dialog","c":"まだ１回しか頼んでないじゃないか。 ‖ 何か根拠があるんだな。","d":"Is this really going to count as research?","e":"42 bytes, máximo 38: acortar 4"}
+{"i":10,"jp":"何か根拠があるんだな。","max":32,"k":"dialog","c":"こんなんで研究になるのか？ ‖ 無茶なことを言うなよ。","d":"There must be some basis for it, right?","e":"39 bytes, máximo 32: acortar 7"}
+{"i":11,"jp":"無茶なことを言うなよ。","max":32,"k":"dialog","c":"何か根拠があるんだな。 ‖ ボール！！！","d":"Don't say such unreasonable things.","e":"35 bytes, máximo 32: acortar 3"}
+{"i":12,"jp":"どうしようかのう。","max":26,"k":"dialog","c":"今日来てもらったのは他でもない。 ‖ 監督、申し訳ない。","d":"What should we do, I wonder?","e":"28 bytes, máximo 26: acortar 2"}
+{"i":13,"jp":"やはり、断る。","max":20,"k":"dialog","c":"オレがお茶の間のスターに！？ ‖ ううっ、ガンコ親父め！","d":"I'm turning it down after all.","e":"30 bytes, máximo 20: acortar 10"}
+{"i":14,"jp":"何、カン違いしてんだよ。","max":35,"k":"dialog","c":"ううっ、ガンコ親父め！ ‖ 何のことだ？","d":"What are you getting the wrong idea about?","e":"42 bytes, máximo 35: acortar 7"}
+{"i":15,"jp":"何のことだ？","max":17,"k":"dialog","c":"何、カン違いしてんだよ。 ‖ できるワケないだろ！","d":"What are you talking about?","e":"27 bytes, máximo 17: acortar 10"}
+{"i":16,"jp":"「オレの夢は、プロに入ってエースなることです。","max":68,"k":"dialog","c":"体全体でバットを振ることじゃ。 ‖ 　オレは先発しか頭にありません」","d":"\"My dream: go pro and become an ace.\n  I only think of starting.'","e":"2 líneas, máximo 1 (como el original)"}
+{"i":17,"jp":"ああ！　頼むぞ、","max":23,"k":"dialog","c":"練習しても、なかなか納得いかなくてさ。 ‖ すごい分厚い本だな・・・た、頼むよ。","d":"Ah! I'm counting on you,","e":"24 bytes, máximo 23: acortar 1"}
+{"i":18,"jp":"顔も野球も中途ハンパなアンタを好きになる人が","max":65,"k":"dialog","c":"生きてるんだから、がんばりなさいよ！ ‖ モテるワケないか！","d":"Someone who likes a half-baked guy like you in looks and baseball...","e":"68 bytes, máximo 65: acortar 3"}
+{"i":19,"jp":"でもそう簡単には１軍に上げてもらえないよ。","max":62,"k":"dialog","c":"１軍でないとプロ野球じゃないって ‖ そんなこんなで、心機一転","d":"I want cute girls too, but I can't easily get called up like this.","e":"66 bytes, máximo 62: acortar 4"}
+{"i":20,"jp":"１軍昇格を目指すことになった。","max":44,"k":"dialog","c":"そんなこんなで、心機一転 ‖ キレイな女医に会って","d":"I set my sights on promotion to the first team.","e":"47 bytes, máximo 44: acortar 3"}
+{"i":21,"jp":"病院にかつぎ込まれた日だな。","max":41,"k":"dialog","c":"何だかサイソクしたみたいでやんすね。 ‖ そのはね返ったボールがワイの銅像をこわして、","d":"The day I was carted off to the hospital, huh.","e":"46 bytes, máximo 41: acortar 5"}
+{"i":22,"jp":"立派な親父がおるんや。","max":32,"k":"dialog","c":"オマエがクビにならんように遣わされたんやと思う。 ‖ まあ、そう言うなや。","d":"You have a wonderful dad, you know.","e":"35 bytes, máximo 32: acortar 3"}
+{"i":23,"jp":"そうか、忘れんなよ。","max":29,"k":"dialog","c":"そうだな、そのうち必ず教えてやる。 ‖ ちょっと待ってくれ。","d":"Got it. Don't forget it, okay?","e":"30 bytes, máximo 29: acortar 1"}
+{"i":24,"jp":"野球選手にしようかしら？","max":35,"k":"dialog","c":"くんを目標にした ‖ オレも、気分転換に来たところなんで。","d":"Should I make him a baseball player?","e":"36 bytes, máximo 35: acortar 1"}
+{"i":25,"jp":"伝家の宝刀が抜けない状態ですね。","max":47,"k":"dialog","c":"【レギュラーリーグ大全集】 ‖ オマエでなくなった。","d":"Looks like the family's treasured blade won't come out.","e":"55 bytes, máximo 47: acortar 8"}

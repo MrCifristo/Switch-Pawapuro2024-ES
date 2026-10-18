@@ -5,6 +5,7 @@ Entrada:  data/en/out/<bloque>/*.jsonl — salidas compactas {"i", "en"} de los 
           nombre <lote>.<modelo>.jsonl o <prefijo>_<lote>.<modelo>.jsonl; su .map.json está en
           data/en/batches/<bloque>_<modelo>_c/ (o _retry_<n>_<modelo>_c para reintentos)
           --round N   número de ronda de reintento a generar (por defecto 1)
+          --size N    textos por lote de reintento (100; 25 para la API en xhigh, que razona más)
 Salida:   data/en/out/<bloque>/<bloque>.keyed.jsonl  {"key", "en", "model"} — la mejor versión
           válida de cada clave (los reintentos sustituyen a la original solo si validan)
           data/en/batches/<bloque>_retry_<N>_<modelo>_c/batch_NNN.jsonl (+ .map.json) con los textos
@@ -27,6 +28,7 @@ def main():
     args = sys.argv[1:]
     block = args[0]
     rnd = int(args[args.index('--round') + 1]) if '--round' in args else 1
+    size = int(args[args.index('--size') + 1]) if '--size' in args else 100
     out_dir = os.path.join(REPO, 'data', 'en', 'out', block)
     bdir = os.path.join(REPO, 'data', 'en', 'batches')
     uniq = V.load_unique()
@@ -80,9 +82,10 @@ def main():
         per_model[model].append((k, en, errs))
     for model, lst in per_model.items():
         d = os.path.join(bdir, f'{block}_retry_{rnd}_{model}_c'); os.makedirs(d, exist_ok=True)
-        for b in range(0, len(lst), 100):
-            chunk = lst[b:b + 100]; mp = {}
-            path = os.path.join(d, f'batch_{b // 100 + 1:03d}.jsonl')
+        for f in glob.glob(os.path.join(d, 'batch_*')): os.remove(f)   # la ronda se regenera entera
+        for b in range(0, len(lst), size):
+            chunk = lst[b:b + size]; mp = {}
+            path = os.path.join(d, f'batch_{b // size + 1:03d}.jsonl')
             with open(path, 'w', encoding='utf-8', newline='\n') as fp:
                 for n, (k, en, errs) in enumerate(chunk, 1):
                     o = compact_item(n, items_by_key[k], draft=en)

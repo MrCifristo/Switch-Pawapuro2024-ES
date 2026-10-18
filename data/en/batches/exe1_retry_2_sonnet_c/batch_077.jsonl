@@ -1,0 +1,25 @@
+{"i":1,"jp":"怪しい書物","max":14,"k":"ui_rdb","c":"いかにも縁起がよさそうな黄金に輝くまねき猫。 ‖ 特殊能力「外角必打」","d":"Suspicious Book","e":"15 bytes, máximo 14: acortar 1"}
+{"i":2,"jp":"無職","max":5,"k":"ui_rdb","c":"田淵のバット ‖ カレーライス説明","d":"Jobless","e":"7 bytes, máximo 5: acortar 2"}
+{"i":3,"jp":"普通早２","max":11,"k":"ui_rdb","c":"打率 .%03d/.%03d ‖ 筋力型２","d":"Normal Fast 2","e":"13 bytes, máximo 11: acortar 2"}
+{"i":4,"jp":"得点圏被打率差","max":20,"k":"ui_rdb","c":"経験値は変化しません。 ‖ ランナーあり安打(本塁打除く)","g":[["打率","AVG"]],"d":"RISP AVG Against Diff","e":"21 bytes, máximo 20: acortar 1"}
+{"i":5,"jp":"三男一女","max":11,"k":"ui_rdb","c":"参加チーム内のOB選手について\n\n１．入団当時の年齢からプロ ‖ どちらを上書きしますか？\n\n※現在もっているオリジナルボール","d":"3 Sons, 1 Daughter","e":"18 bytes, máximo 11: acortar 7"}
+{"i":6,"jp":"酢豚屋","max":8,"k":"ui_rdb","c":"有名なのかと思ったけど、 ‖ 親子丼屋","d":"Sweet & Sour Pork","e":"17 bytes, máximo 8: acortar 9"}
+{"i":7,"jp":"親子丼屋","max":11,"k":"ui_rdb","c":"酢豚屋 ‖ ピーナッツ和え屋","d":"Oyakodon Shop","e":"13 bytes, máximo 11: acortar 2"}
+{"i":8,"jp":"参加国・地域とメンバーが","max":35,"k":"ui_rdb","c":"遠／どお ‖ いよいよ金メダルへの","d":"Participating nations/regions and members","e":"41 bytes, máximo 35: acortar 6"}
+{"i":9,"jp":"連続試合失点","max":17,"k":"ui_rdb","c":"勝ち状態から逆転される ‖ なんだが、","d":"Consecutive Games Allowing a Run","e":"32 bytes, máximo 17: acortar 15"}
+{"i":10,"jp":"、さすが","max":11,"k":"ui_rdb","c":"心理／しんり ‖ はギャンブルですから。","d":", as expected","e":"13 bytes, máximo 11: acortar 2"}
+{"i":11,"jp":"不定値","max":8,"k":"ui_rdb","c":"国際大会代表１００％にする[ ‖ 鳥羽いない","d":"Undefined","e":"9 bytes, máximo 8: acortar 1"}
+{"i":12,"jp":"和風豪邸：昼","max":17,"k":"ui_rdb","c":"福島あづま（五輪）／カメラ24／夜／客あり ‖ 洋風豪邸：昼","d":"Japanese Mansion: Day","e":"21 bytes, máximo 17: acortar 4"}
+{"i":13,"jp":"洋風豪邸：昼","max":17,"k":"ui_rdb","c":"和風豪邸：昼 ‖ 横浜／カメラ03／昼／客なし","d":"Western Mansion: Day","e":"20 bytes, máximo 17: acortar 3"}
+{"i":14,"jp":"１軍監督出会い","max":20,"k":"ui_rdb","c":"メットライフ／カメラ03／昼／客なし ‖ 背景テスト分類","d":"1st Team Manager Meet","e":"21 bytes, máximo 20: acortar 1"}
+{"i":15,"jp":"若葉私服","max":11,"k":"ui_rdb","c":"ミゲル私服（２Ｄ） ‖ スパイク職人・２回目以降・ＮＧ","d":"Wakaba Casual","e":"13 bytes, máximo 11: acortar 2"}
+{"i":16,"jp":"南九州の","max":11,"k":"ui_rdb","c":"打ち砕いた者たち ‖ 隔年","d":"South Kyushu's","e":"14 bytes, máximo 11: acortar 3"}
+{"i":17,"jp":"隔年","max":5,"k":"ui_rdb","c":"南九州の ‖ 打てそうで打てない","d":"Biennial","e":"8 bytes, máximo 5: acortar 3"}
+{"i":18,"jp":"立ちループ","max":14,"k":"ui_rdb","c":"【打】外藤侠二２ ‖ ®こちらはデータ的にはストレートを得意としていますが、変化球","d":"Online Qualifier","e":"16 bytes, máximo 14: acortar 2"}
+{"i":19,"jp":"パワプロルーキー杯","max":26,"k":"ui_rdb","c":"もちろん相手にも見せられちゃうんです。 ‖ 特別オンライン枠選抜大会","g":[["パワプロ","Pawapuro"]],"d":"Special Online Slot Qualifier","e":"29 bytes, máximo 26: acortar 3"}
+{"i":20,"jp":"バッジ","max":8,"k":"ui_rdb","c":"が使えるようになりました。 ‖ 大会結果の報告済み履歴（最大３）をクリアしました。","d":"Permanent Non-Type 2","e":"20 bytes, máximo 8: acortar 12"}
+{"i":21,"jp":"投手交代をしない","max":23,"k":"ui_rdb","c":"自信あり ‖ %d月%d日　%s　ＴＯＰ１０","g":[["投手","P"]],"d":"%d/%d  %s  TOP 10","e":"especificadores ['%d', '%d', '%s'] ≠ original [] (mismo orden)"}
+{"i":22,"jp":"%d月%d日　%s　ＴＯＰ１０","max":32,"k":"ui_rdb","c":"投手交代をしない ‖ するとクリアとなります。","d":"Reach Base on a Walk","e":"especificadores [] ≠ original ['%d', '%d', '%s'] (mismo orden)"}
+{"i":23,"jp":"7点取れ","max":9,"k":"ui_rdb","c":"四球で出塁 ‖ レフトに打つ","d":"Hit to Left","e":"11 bytes, máximo 9: acortar 2"}
+{"i":24,"jp":"ライフUP","k":"ui_rdb","c":"なかなかの成績でした！ ‖ %s  ドラフト%d位","d":"%s  Draft Pick %d","e":"especificadores ['%s', '%d'] ≠ original [] (mismo orden)"}
+{"i":25,"jp":"%s  ドラフト%d位","max":20,"k":"ui_rdb","c":"ライフUP ‖ 医療","g":[["ドラフト","Draft"]],"d":"Medical","e":"especificadores [] ≠ original ['%s', '%d'] (mismo orden)"}

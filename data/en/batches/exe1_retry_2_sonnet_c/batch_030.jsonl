@@ -1,0 +1,25 @@
+{"i":1,"jp":"ボールの停止位置が","max":26,"k":"ui_rdb","c":"を超えると開発が完了できません。 ‖ サークル外はスコアを獲得できません。","d":"The ball's stopping position","e":"28 bytes, máximo 26: acortar 2"}
+{"i":2,"jp":"ファン感謝祭","max":17,"k":"ui_rdb","c":"詳細 ‖ オールスターＭＶＰ記念","d":"Fan Appreciation Day","e":"20 bytes, máximo 17: acortar 3"}
+{"i":3,"jp":"走塁練習極秘資料","max":23,"k":"ui_rdb","c":"ビルドパワドリンクＤＸ ‖ 右からどーぞ","g":[["走塁","Run"]],"d":"Base Running Practice Secret File","e":"33 bytes, máximo 23: acortar 10"}
+{"i":4,"jp":"送球の必勝本","max":17,"k":"ui_rdb","c":"送球の本 ‖ チームプレイ×の本","g":[["送球","Throw"]],"d":"Throwing Must-Win Book","e":"22 bytes, máximo 17: acortar 5"}
+{"i":5,"jp":"ＯＢ選手９","max":14,"k":"ui_rdb","c":"パワパーク ‖ シンカー方向投球数","d":"Alumni Player 9","e":"15 bytes, máximo 14: acortar 1"}
+{"i":6,"jp":"野球：投球ガイド[方向のみ]","max":37,"k":"ui_rdb","c":"打数 ‖ 野球：監督試合コマンド入力時間[3～5秒]","d":"Baseball: Pitch Guide [Direction Only]","e":"38 bytes, máximo 37: acortar 1"}
+{"i":7,"jp":"大会：トーナメント_COM強さ_ふつう","max":46,"k":"ui_rdb","c":"７チームでリーグ形式をプレイした回数 ‖ なりきり試合をプレイ","d":"Tournament - COM Strength: Normal","e":"copiar sin traducir los identificadores internos ['_COM']"}
+{"i":8,"jp":"秋の地区大会で敗北","max":26,"k":"ui_rdb","c":"リュウマチ ‖ 設置済","d":"Lost at fall district tourney","e":"29 bytes, máximo 26: acortar 3"}
+{"i":9,"jp":"%s、格上の%s校破る","max":24,"k":"ui_rdb","c":"%s%d年ぶり甲子園出場なるか ‖ 地方大会の魔物が顔をのぞかせる","d":"%s beats higher-ranked %s","e":"25 bytes, máximo 24: acortar 1"}
+{"i":10,"jp":"%s、公式戦%d連勝","max":21,"k":"ui_rdb","c":"地方大会の魔物が顔をのぞかせる ‖ %sは%d球団競合の末%sが引き当てる","d":"%s wins %d straight games","e":"25 bytes, máximo 21: acortar 4"}
+{"i":11,"jp":"%sは%d球団競合の末%sが引き当てる","max":44,"k":"ui_rdb","c":"%s、公式戦%d連勝 ‖ 豊かな心を育てる聖地","d":"%s is won by %s after %d teams compete","e":"especificadores ['%s', '%s', '%d'] ≠ original ['%s', '%d', '%s'] (mismo orden)"}
+{"i":12,"jp":"中級走塁術","max":14,"k":"ui_rdb","c":"読むと「負け運削除」経験値アップ。プレゼントすると相手選手の ‖ ミ+6、パ+6、安打時に確率でミート経験値++、本塁打時に確","g":[["走塁","Run"]],"d":"Mid Baserunning","e":"15 bytes, máximo 14: acortar 1"}
+{"i":13,"jp":"番記者","max":8,"k":"ui_rdb","c":"交渉材料・１００盗塁達成 ‖ 会社員","d":"Beat Reporter","e":"13 bytes, máximo 8: acortar 5"}
+{"i":14,"jp":"会社員","max":8,"k":"ui_rdb","c":"番記者 ‖ お好み焼き","d":"Salaryman","e":"9 bytes, máximo 8: acortar 1"}
+{"i":15,"jp":"サインとは","max":14,"k":"ui_rdb","c":"の１年、 ‖ お前はファンの","d":"An autograph is","e":"15 bytes, máximo 14: acortar 1"}
+{"i":16,"jp":"中学生","max":8,"k":"ui_rdb","c":"パパー！ ‖ うん、これで","d":"Middle Schooler","e":"15 bytes, máximo 8: acortar 7"}
+{"i":17,"jp":"くしたんだが","max":17,"k":"ui_rdb","c":"うのならトレード ‖ いだからもう少しココで","d":"I did my best, but","e":"18 bytes, máximo 17: acortar 1"}
+{"i":18,"jp":"入団前１","max":11,"k":"ui_rdb","c":"５０００００人　→ ‖ 月間ＭＶＰ獲得（ビジター）","d":"Pre-Signing 1","e":"13 bytes, máximo 11: acortar 2"}
+{"i":19,"jp":"大学の教室","max":14,"k":"ui_rdb","c":"洋風一戸建て普通内観（夜） ‖ ナゴヤドーム／カメラ24／昼／客あり","d":"University Classroom","e":"20 bytes, máximo 14: acortar 6"}
+{"i":20,"jp":"花見","max":5,"k":"ui_rdb","c":"ブルー／カメラ03／夜／客あり ‖ １軍ホーム試合後に食事に行く","d":"Hanami","e":"6 bytes, máximo 5: acortar 1"}
+{"i":21,"jp":"二上私服","max":11,"k":"ui_rdb","c":"スタミナ９９ ‖ 驚き。","d":"Futakami Casual","e":"15 bytes, máximo 11: acortar 4"}
+{"i":22,"jp":"本人誕生日","max":14,"k":"ui_rdb","c":"デート３（海辺） ‖ とかいうスターが誕生。","d":"Player's Birthday","e":"17 bytes, máximo 14: acortar 3"}
+{"i":23,"jp":"ML子供女学生３","max":19,"k":"ui_rdb","c":"ザコアメリカ２ ‖ ザコ子供男私服３","d":"ML Child Schoolgirl 3","e":"21 bytes, máximo 19: acortar 2"}
+{"i":24,"jp":"平野","max":5,"k":"ui_rdb","c":"雄太 ‖ 髙橋慶","d":"Hirano","e":"6 bytes, máximo 5: acortar 1"}
+{"i":25,"jp":"加島","max":5,"k":"ui_rdb","c":"宮尾 ‖ カーター","d":"Kajima","e":"6 bytes, máximo 5: acortar 1"}

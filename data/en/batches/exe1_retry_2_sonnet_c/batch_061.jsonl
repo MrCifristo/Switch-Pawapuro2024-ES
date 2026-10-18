@@ -1,0 +1,25 @@
+{"i":1,"jp":"成長時期","max":11,"k":"ui_rdb","c":"先頭本 ‖ 盗塁刺数。盗塁を阻止した数。","d":"Growth Period","e":"13 bytes, máximo 11: acortar 2"}
+{"i":2,"jp":"シーズン最少失策","max":23,"k":"ui_rdb","c":"連続試合２ケタ安打 ‖ シーズン連続30セーブ","g":[["失策","E"]],"d":"Fewest Errors in a Season","e":"25 bytes, máximo 23: acortar 2"}
+{"i":3,"jp":"最多犠飛","max":11,"k":"ui_rdb","c":"シーズン連続30セーブ ‖ 月間最多本塁打","d":"Most Sac Flies","e":"14 bytes, máximo 11: acortar 3"}
+{"i":4,"jp":"１軍２軍それぞれの人数制限の範囲でのみ","max":56,"k":"ui_rdb","c":"ＦＡ選手を獲得してチームを強化しましょう！ ‖ 日程の早送り","d":"Only within the roster limits of both the 1st and 2nd teams","e":"59 bytes, máximo 56: acortar 3"}
+{"i":5,"jp":"引退試合をした選手は","max":29,"k":"ui_rdb","c":"試合の終了後に花束をわたすイベントができます。 ‖ では転生選手が","d":"A player who had a retirement game","e":"34 bytes, máximo 29: acortar 5"}
+{"i":6,"jp":"SD_P_SCD_BAD1ケガ","max":18,"k":"ui_rdb","c":"２が返るはず ‖ SD_P_SCD_BAD1スランプ","d":"SD_P_SCD_BAD1ケガ","e":"caracteres no permitidos 'ガケ': solo ASCII imprimible (sin tildes, …, comillas tipográficas); 19 bytes, máximo 18: acortar 1"}
+{"i":7,"jp":"SD_P_SCD_BAD1スランプ","max":24,"k":"ui_rdb","c":"SD_P_SCD_BAD1ケガ ‖ 今日からパ・リーグが開幕です。","d":"SD_P_SCD_BAD1スランプ","e":"caracteres no permitidos 'スプラン': solo ASCII imprimible (sin tildes, …, comillas tipográficas); 25 bytes, máximo 24: acortar 1"}
+{"i":8,"jp":"湯川","max":5,"k":"ui_rdb","c":"新人本塁打記録３２を達成 ‖ 杉谷","d":"Yukawa","e":"6 bytes, máximo 5: acortar 1"}
+{"i":9,"jp":"杉谷","max":5,"k":"ui_rdb","c":"湯川 ‖ 半沢","d":"Sugitani","e":"8 bytes, máximo 5: acortar 3"}
+{"i":10,"jp":"半沢","max":5,"k":"ui_rdb","c":"杉谷 ‖ 野坂","d":"Hanzawa","e":"7 bytes, máximo 5: acortar 2"}
+{"i":11,"jp":"野坂","max":5,"k":"ui_rdb","c":"半沢 ‖ 弱点克服","d":"Nosaka","e":"6 bytes, máximo 5: acortar 1"}
+{"i":12,"jp":"弱点克服","max":11,"k":"ui_rdb","c":"野坂 ‖ ダブル覚醒","d":"Fix Weakness","e":"12 bytes, máximo 11: acortar 1"}
+{"i":13,"jp":"入団前の急成長","max":20,"k":"ui_rdb","c":"外野で打撃専念 ‖ スクリュー取得に挑戦する。","d":"Growth Spurt Before Joining","e":"27 bytes, máximo 20: acortar 7"}
+{"i":14,"jp":"コーチ変化球強化","max":23,"k":"ui_rdb","c":"通算与四球 ‖ 主に球速をアップする。","g":[["変化球","Breaking"]],"d":"Coach Breaking Ball Boost","e":"25 bytes, máximo 23: acortar 2"}
+{"i":15,"jp":"シーズン最初の試合に","max":29,"k":"ui_rdb","c":"還／かえ ‖ 芯／しん","d":"In the first game of the season","e":"31 bytes, máximo 29: acortar 2"}
+{"i":16,"jp":"主に球場のセンター奥に","max":32,"k":"ui_rdb","c":"高校野球などのアマチュア野球から海外野球まで、 ‖ 試合開始時に出場する９人または１０人の選手のこと","d":"Mainly deep in center field of the park","e":"39 bytes, máximo 32: acortar 7"}
+{"i":17,"jp":"その数がプラスだった分のこと","max":41,"k":"ui_rdb","c":"くとても遅い球種 ‖ の制限のこと","d":"The portion of that number that was positive","e":"44 bytes, máximo 41: acortar 3"}
+{"i":18,"jp":"などでランナーが出ても記録は","max":41,"k":"ui_rdb","c":"を結ぶ正方形のこと ‖ リリースから高く投げだされる","d":"Even if a runner gets on by such, not recorded","e":"46 bytes, máximo 41: acortar 5"}
+{"i":19,"jp":"ルーキーや調整選手が","max":29,"k":"ui_rdb","c":"投げられたストライクボールを ‖ ・コーチ、","d":"Rookies and conditioning players","e":"32 bytes, máximo 29: acortar 3"}
+{"i":20,"jp":"いちぐんとうろくまっしょう","max":38,"k":"ui_rdb","c":"アップロードしたオリジナル選手のこと ‖ 一二塁間","d":"Ichigun toroku massho (removal from roster)","e":"43 bytes, máximo 38: acortar 5"}
+{"i":21,"jp":"ひっぱり","max":11,"k":"ui_rdb","c":"ぱりーぐ ‖ ふぁうるふらい","d":"Pull hitting","e":"12 bytes, máximo 11: acortar 1"}
+{"i":22,"jp":"大盛りに挑戦Ａ","max":20,"k":"ui_rdb","c":"デパ地下Ｂ１ ‖ ジョンの海遊び１Ｂ","d":"Big Portion Challenge A","e":"23 bytes, máximo 20: acortar 3"}
+{"i":23,"jp":"細川美癒","max":11,"k":"ui_rdb","c":"<RED>表示経験点は合計された値です ‖ 轟コーチ","d":"Hosokawa Miyu","e":"13 bytes, máximo 11: acortar 2"}
+{"i":24,"jp":"桃野","max":5,"k":"ui_rdb","c":"結日 ‖ 主人公の筋力がより上がりやすくなる","d":"Momono","e":"6 bytes, máximo 5: acortar 1"}
+{"i":25,"jp":"観客Ｂ","max":8,"k":"ui_rdb","c":"案内ＮＰＣ ‖ 私のところに運ばれてきたのよ。","d":"Spectator B","e":"11 bytes, máximo 8: acortar 3"}

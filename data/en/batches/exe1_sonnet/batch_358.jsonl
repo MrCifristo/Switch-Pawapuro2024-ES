@@ -1,0 +1,100 @@
+{"key": "1d9d1002c6df", "jp": "（ガチャ", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "そこのユニフォームのお兄さん！", "next": "クワッ！"}, "ruby": [], "gloss": []}
+{"key": "66c87177d111", "jp": "足が", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ギャアアアアアアアッ！！！", "next": "シナリオ１"}, "ruby": [], "gloss": []}
+{"key": "f8a662d449a9", "jp": "シナリオ１", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "足が", "next": "バストアップ"}, "ruby": [], "gloss": []}
+{"key": "f40fb7785a89", "jp": "バストアップ", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "シナリオ１", "next": "電話イン　"}, "ruby": [], "gloss": []}
+{"key": "e3ec29d7e7d0", "jp": "電話イン　", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "バストアップ", "next": "バストアップチェック３なり"}, "ruby": [], "gloss": []}
+{"key": "0f69d47c2338", "jp": "バストアップチェック３なり", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "電話イン　", "next": "矢部　制服"}, "ruby": [], "gloss": []}
+{"key": "1bc98bfff430", "jp": "矢部　制服", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "バストアップチェック３なり", "next": "目つむり（大）　"}, "ruby": [], "gloss": [["矢部", "Yabe", "Yabe"]]}
+{"key": "f284bbd0f37f", "jp": "目つむり（大）　", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "矢部　制服", "next": "アイテム（頭）特有１　"}, "ruby": [], "gloss": []}
+{"key": "51ae77ecd229", "jp": "アイテム（頭）特有１　", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "目つむり（大）　", "next": "鬼柳青斬（ハルキ）"}, "ruby": [], "gloss": []}
+{"key": "7851b73a1a62", "jp": "鬼柳青斬（ハルキ）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "アイテム（頭）特有１　", "next": "凍美ゆるあ（ルーア）"}, "ruby": [], "gloss": []}
+{"key": "dbdc093813b9", "jp": "凍美ゆるあ（ルーア）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "鬼柳青斬（ハルキ）", "next": "宇井露羽"}, "ruby": [], "gloss": []}
+{"key": "372ee73dcb1e", "jp": "宇井露羽", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "凍美ゆるあ（ルーア）", "next": "バストアップチェック７ー３なり"}, "ruby": [], "gloss": []}
+{"key": "82292004c94c", "jp": "バストアップチェック７ー３なり", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "宇井露羽", "next": "バストアップチェック　ザコ４"}, "ruby": [], "gloss": []}
+{"key": "b8d265e67f3a", "jp": "バストアップチェック　ザコ４", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "バストアップチェック７ー３なり", "next": "ザコサラリーマン（ＬＩＶＥ２Ｄ）"}, "ruby": [], "gloss": []}
+{"key": "f078f4f97f59", "jp": "ザコサラリーマン（ＬＩＶＥ２Ｄ）", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "バストアップチェック　ザコ４", "next": "ザコ白衣女性（未対応）"}, "ruby": [], "gloss": []}
+{"key": "4c552ad2356b", "jp": "ザコ白衣女性（未対応）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコサラリーマン（ＬＩＶＥ２Ｄ）", "next": "ザコ黒人"}, "ruby": [], "gloss": []}
+{"key": "f2c51c9834ab", "jp": "ザコ黒人", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ白衣女性（未対応）", "next": "ザコ黒人オランダ"}, "ruby": [], "gloss": []}
+{"key": "e874357cb4f4", "jp": "ザコ黒人オランダ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ黒人", "next": "チームザコ　極亜久高校"}, "ruby": [], "gloss": []}
+{"key": "b4e7ada9a143", "jp": "チームザコ　極亜久高校", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ黒人オランダ", "next": "ザコ水着"}, "ruby": [], "gloss": []}
+{"key": "3644dd55cd88", "jp": "ザコ水着", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チームザコ　極亜久高校", "next": "Ｆ普通　アニメＯＦＦ　位置３"}, "ruby": [], "gloss": []}
+{"key": "556fea45a3a8", "jp": "Ｆ普通　アニメＯＦＦ　位置３", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ水着", "next": "Ｆ普通　アニメＯＦＦ　ゆっくり＆ウエイト"}, "ruby": [], "gloss": []}
+{"key": "35b1c5811ae2", "jp": "ヨコイドウ　", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "Ｆ普通　アニメＯＦＦ　ゆっくり＆ウエイト　下移動開始", "next": "Ｆ普通　アニメ・完全ランダム２－大"}, "ruby": [], "gloss": []}
+{"key": "0d52fb38a59e", "jp": "Ｆ普通　アニメ・完全ランダム２－大", "maxb": 51, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ヨコイドウ　", "next": "屋上"}, "ruby": [], "gloss": []}
+{"key": "a2090e26b758", "jp": "屋上", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "Ｆ普通　アニメ・完全ランダム２－大", "next": "学校廊下"}, "ruby": [], "gloss": []}
+{"key": "ab31141f25eb", "jp": "学校廊下", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "屋上", "next": "木村"}, "ruby": [], "gloss": []}
+{"key": "e4eba0b533f4", "jp": "木村", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "学校廊下", "next": "月斗"}, "ruby": [], "gloss": []}
+{"key": "0aff6914a7bf", "jp": "月斗", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "木村", "next": "ミック"}, "ruby": [], "gloss": []}
+{"key": "4fd2c5238eff", "jp": "ミック", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "月斗", "next": "ザコ女自校１"}, "ruby": [], "gloss": []}
+{"key": "9a9b2d14d5f1", "jp": "ザコ女自校１", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ミック", "next": "ザコ生徒冬服（男）３"}, "ruby": [], "gloss": []}
+{"key": "e0db7c767b1d", "jp": "ザコ生徒冬服（男）３", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ女自校１", "next": "ザコ記者３"}, "ruby": [], "gloss": []}
+{"key": "a9b51e7e2b80", "jp": "ザコ記者３", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ生徒冬服（男）３", "next": "ザコ男性私服１"}, "ruby": [], "gloss": []}
+{"key": "0c596fa3d5e7", "jp": "ザコ男性私服１", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ記者３", "next": "ザコ女性私服３"}, "ruby": [], "gloss": []}
+{"key": "5086805cf2e0", "jp": "ザコ女性私服３", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ男性私服１", "next": "ザコパワフル４"}, "ruby": [], "gloss": []}
+{"key": "39af1484faad", "jp": "ザコパワフル４", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ女性私服３", "next": "ザコドリーム２"}, "ruby": [], "gloss": []}
+{"key": "9c65f2805dbf", "jp": "ザコドリーム２", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコパワフル４", "next": "ザコどすこい２"}, "ruby": [], "gloss": []}
+{"key": "b44d7e066417", "jp": "ザコどすこい２", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコドリーム２", "next": "ザコギガバイツ（男）１"}, "ruby": [], "gloss": []}
+{"key": "5ee2b05bdfdf", "jp": "ザコギガバイツ（男）１", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコどすこい２", "next": "ザコアマゾネス（女）Ａ１"}, "ruby": [], "gloss": []}
+{"key": "1aefcc182754", "jp": "ザコアマゾネス（女）Ａ１", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコギガバイツ（男）１", "next": "ザコギガバイツ（女）Ａ１"}, "ruby": [], "gloss": []}
+{"key": "6eafe0368f8e", "jp": "ザコギガバイツ（女）Ａ１", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコアマゾネス（女）Ａ１", "next": "ザコ子供（女）Ｂ１"}, "ruby": [], "gloss": []}
+{"key": "498cf8083771", "jp": "ザコ子供（女）Ｂ１", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコギガバイツ（女）Ａ１", "next": "獅乃木_国ユニ"}, "ruby": [], "gloss": []}
+{"key": "02e5514fa6f3", "jp": "獅乃木_国ユニ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ザコ子供（女）Ｂ１", "next": "りぼん_制服"}, "ruby": [], "gloss": []}
+{"key": "004361fb2d00", "jp": "りぼん_制服", "maxb": 16, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "獅乃木_国ユニ", "next": "東條メガネ_帽子"}, "ruby": [], "gloss": []}
+{"key": "f938cd8a9952", "jp": "東條メガネ_帽子", "maxb": 22, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "りぼん_制服", "next": "リセット"}, "ruby": [], "gloss": []}
+{"key": "97b0a1c0a929", "jp": "リセット", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "東條メガネ_帽子", "next": "買い物上手＋"}, "ruby": [], "gloss": []}
+{"key": "6b9e124629e3", "jp": "買い物上手＋", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "リセット", "next": "野手特殊能力"}, "ruby": [], "gloss": []}
+{"key": "5ab2344d3106", "jp": "野手特殊能力", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "買い物上手＋", "next": "投手超特殊能力"}, "ruby": [], "gloss": [["特殊能力", "Special Ability", "Ability"]]}
+{"key": "19cf97af0b5b", "jp": "投手超特殊能力", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野手特殊能力", "next": "本「盗塁×の本」"}, "ruby": [], "gloss": [["特殊能力", "Special Ability", "Ability"], ["投手", "Pitcher", "P"]]}
+{"key": "60932fd3c5d5", "jp": "本「盗塁×の本」", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "投手超特殊能力", "next": "本「送球×の本」"}, "ruby": [], "gloss": [["盗塁", "Stealing", "Steal"]]}
+{"key": "b323afb45848", "jp": "本「送球×の本」", "maxb": 23, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "本「盗塁×の本」", "next": "加藤先生がやってきた！"}, "ruby": [], "gloss": [["送球", "Throwing", "Throw"]]}
+{"key": "2121075ec2e3", "jp": "４：バレンタイン", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "加藤先生がやってきた！", "next": "４：轟コーチから一言"}, "ruby": [], "gloss": [["レン", "Ren", "Ren"]]}
+{"key": "7190f35beae3", "jp": "４：轟コーチから一言", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "４：バレンタイン", "next": "連続１"}, "ruby": [], "gloss": []}
+{"key": "2712984df21c", "jp": "連続１", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "４：轟コーチから一言", "next": "イベント２"}, "ruby": [], "gloss": []}
+{"key": "724fa47276cf", "jp": "イベント２", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "連続１", "next": "【２７】ビデオ鑑賞"}, "ruby": [], "gloss": []}
+{"key": "1da169096196", "jp": "【２７】ビデオ鑑賞", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "イベント２", "next": "ＳＣ１　ルート３　定期イベント"}, "ruby": [], "gloss": []}
+{"key": "8b5f3d4d69a9", "jp": "ＳＣ１　ルート３　定期イベント", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "【２７】ビデオ鑑賞", "next": "【０６】階段ダッシュ"}, "ruby": [], "gloss": []}
+{"key": "50fd02073e6f", "jp": "【０６】階段ダッシュ", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ＳＣ１　ルート３　定期イベント", "next": "経験点取得"}, "ruby": [], "gloss": []}
+{"key": "4aac04387bfc", "jp": "経験点取得", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "【０６】階段ダッシュ", "next": "ＳＣ３　彼女イベント　ツンデレ"}, "ruby": [], "gloss": [["経験点", "Experience Points", "XP"]]}
+{"key": "04bea07dce61", "jp": "ＳＣ３　彼女イベント　ツンデレ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "経験点取得", "next": "試合前会話"}, "ruby": [], "gloss": []}
+{"key": "d8e1847e1e8e", "jp": "試合前会話", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ＳＣ３　彼女イベント　ツンデレ", "next": "１２前：ヴィランの野望（惑星）"}, "ruby": [], "gloss": []}
+{"key": "bbc8ca61b152", "jp": "１２前：ヴィランの野望（惑星）", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "試合前会話", "next": "１３前：悪逆（総統）"}, "ruby": [], "gloss": []}
+{"key": "7412de60388f", "jp": "１３前：悪逆（総統）", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１２前：ヴィランの野望（惑星）", "next": "１５前：鉄槌（轟翼）"}, "ruby": [], "gloss": []}
+{"key": "fd7a1ce20b8b", "jp": "１５前：鉄槌（轟翼）", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１３前：悪逆（総統）", "next": "ハンバーガーショップ"}, "ruby": [], "gloss": []}
+{"key": "2369fabb6699", "jp": "％）　値：", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スーパー銭湯", "next": "分岐Ａ"}, "ruby": [], "gloss": []}
+{"key": "562812f6330a", "jp": "分岐Ａ", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "％）　値：", "next": "継承選手加入てすと"}, "ruby": [], "gloss": []}
+{"key": "dd36cad126d0", "jp": "継承選手加入てすと", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "分岐Ａ", "next": "最季世界リーグ"}, "ruby": [], "gloss": []}
+{"key": "b47fddde7f69", "jp": "最季世界リーグ", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "継承選手加入てすと", "next": "ライバルズ定期シナリオ"}, "ruby": [], "gloss": []}
+{"key": "e093fe205202", "jp": "ライバルズ定期シナリオ", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "最季世界リーグ", "next": " 千将彼女 "}, "ruby": [], "gloss": []}
+{"key": "8323c71808f1", "jp": "ワールド高校試合前", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": " 千将彼女 ", "next": "ミッションクリア"}, "ruby": [], "gloss": []}
+{"key": "c59c9b183e2a", "jp": "ミッションクリア", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ワールド高校試合前", "next": "40に設定"}, "ruby": [], "gloss": []}
+{"key": "d49b74e5b973", "jp": "40に設定", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ミッションクリア", "next": "１軍に昇格しました。"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "f66aa469bcd8", "jp": "アイキャッチ確認", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１軍に昇格しました。", "next": "時間経過させるよ。"}, "ruby": [], "gloss": []}
+{"key": "16ac80704330", "jp": "場所移動させるよ", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "時間経過させるよ。", "next": "田団田８フラグ："}, "ruby": [], "gloss": []}
+{"key": "5138db42ace0", "jp": "田団田８フラグ：", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "場所移動させるよ", "next": "フラグをＯＮにしますか？"}, "ruby": [], "gloss": []}
+{"key": "56d11756ff39", "jp": "◆動物園", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "フラグをＯＮにしますか？", "next": "イベントてすと３なり。"}, "ruby": [], "gloss": []}
+{"key": "db0096ea3a96", "jp": "教室２", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "イベントてすと３なり。", "next": "継承４　グラウンド１"}, "ruby": [], "gloss": []}
+{"key": "40fd32f5ba63", "jp": "継承４　グラウンド１", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "教室２", "next": "マップ６"}, "ruby": [], "gloss": []}
+{"key": "b9f34ffabbc7", "jp": "マップ６", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "継承４　グラウンド１", "next": "マップ１９"}, "ruby": [], "gloss": []}
+{"key": "480f8cb3b96c", "jp": "マップ１９", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "マップ６", "next": "Ｏ１（継承）"}, "ruby": [], "gloss": []}
+{"key": "9d7bb0020012", "jp": "Ｏ１（継承）", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "マップ１９", "next": "Ｑ１０（継承）"}, "ruby": [], "gloss": []}
+{"key": "a43f0511e6a3", "jp": "Ｑ１０（継承）", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "Ｏ１（継承）", "next": "【マップ】入り口チェック２０"}, "ruby": [], "gloss": []}
+{"key": "1d2a026ebc0e", "jp": "【マップ】入り口チェック２０", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "Ｑ１０（継承）", "next": "説明／病気"}, "ruby": [], "gloss": []}
+{"key": "84aee9b46b4e", "jp": "説明／病気", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "【マップ】入り口チェック２０", "next": "継承選手／おでん"}, "ruby": [], "gloss": []}
+{"key": "6b081deb1963", "jp": "継承選手／おでん", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "説明／病気", "next": "矢部／散歩の先には"}, "ruby": [], "gloss": []}
+{"key": "d727852566cd", "jp": "矢部／散歩の先には", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "継承選手／おでん", "next": "コーチアピール"}, "ruby": [], "gloss": [["矢部", "Yabe", "Yabe"]]}
+{"key": "a8fbc12af54b", "jp": "コーチアピール", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "矢部／散歩の先には", "next": "白井初デート"}, "ruby": [], "gloss": []}
+{"key": "f7bb96b03551", "jp": "白井初デート", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "コーチアピール", "next": "コーチ解放"}, "ruby": [], "gloss": []}
+{"key": "2e641d26e9f5", "jp": "コーチ解放", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "白井初デート", "next": "１軍／２年１０月ＣＳ"}, "ruby": [], "gloss": []}
+{"key": "523ef8d3fbeb", "jp": "１軍／２年１０月ＣＳ", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "コーチ解放", "next": "２年７月スポーツニュース"}, "ruby": [], "gloss": []}
+{"key": "b8bc428545d6", "jp": "２年７月スポーツニュース", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "１軍／２年１０月ＣＳ", "next": "長谷川／激励　ＳＣ"}, "ruby": [], "gloss": []}
+{"key": "becd1f039c11", "jp": "長谷川／激励　ＳＣ", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "２年７月スポーツニュース", "next": "長谷川／テレビ"}, "ruby": [], "gloss": [["激励", "Encourage", "Cheer"]]}
+{"key": "38a21856c291", "jp": "長谷川／テレビ", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "長谷川／激励　ＳＣ", "next": "阿畑／オリ変２（オリ変あり）"}, "ruby": [], "gloss": []}
+{"key": "c32b394f901f", "jp": "阿畑／オリ変２（オリ変あり）", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "長谷川／テレビ", "next": "鉢柳／ＦＡの噂"}, "ruby": [], "gloss": []}
+{"key": "da274ee59bbf", "jp": "鉢柳／ＦＡの噂", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "阿畑／オリ変２（オリ変あり）", "next": "遊び／阿畑を尾行"}, "ruby": [], "gloss": []}
+{"key": "714978247921", "jp": "遊び／阿畑を尾行", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "鉢柳／ＦＡの噂", "next": "六道聖３"}, "ruby": [], "gloss": []}
+{"key": "d3755e942e87", "jp": "六道聖３", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "遊び／阿畑を尾行", "next": "アンヌ２"}, "ruby": [], "gloss": [["六道聖", "Rokudo Hijiri", "Rokudo Hijiri"]]}
+{"key": "27466ce6f0dc", "jp": "アンヌ２", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "六道聖３", "next": "アンヌ３"}, "ruby": [], "gloss": []}
+{"key": "fb99b215b324", "jp": "アンヌ３", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "アンヌ２", "next": "樽本／登場"}, "ruby": [], "gloss": []}
+{"key": "619a457f3f69", "jp": "樽本／登場", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "アンヌ３", "next": "樽本／練習"}, "ruby": [], "gloss": []}
+{"key": "ea6e174df0da", "jp": "樽本／練習", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "樽本／登場", "next": "遊び／姫のお見舞い"}, "ruby": [], "gloss": []}
+{"key": "c64a4fb94711", "jp": "遊び／姫のお見舞い", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "樽本／練習", "next": "遊び／幽霊／お化け屋敷"}, "ruby": [], "gloss": []}

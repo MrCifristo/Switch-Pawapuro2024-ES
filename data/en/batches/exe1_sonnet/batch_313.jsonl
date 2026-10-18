@@ -1,0 +1,100 @@
+{"key": "6efae5fee019", "jp": "オープンスタンス１３", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オープンスタンス１１", "next": "オープンスタンス１７"}, "ruby": [], "gloss": []}
+{"key": "f0c5e55faf7d", "jp": "オープンスタンス１７", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オープンスタンス１３", "next": "オープンスタンス５１"}, "ruby": [], "gloss": []}
+{"key": "b33b927b59f7", "jp": "オープンスタンス５１", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オープンスタンス１７", "next": "オープンスタンス６４"}, "ruby": [], "gloss": []}
+{"key": "761ee6695cb6", "jp": "オープンスタンス６４", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オープンスタンス５１", "next": "オープンスタンス１０８"}, "ruby": [], "gloss": []}
+{"key": "25c06dc8ccba", "jp": "オープンスタンス１０８", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オープンスタンス６４", "next": "オープンスタンス１１８"}, "ruby": [], "gloss": []}
+{"key": "d60e486a0179", "jp": "オープンスタンス１１８", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オープンスタンス１０８", "next": "オープンスタンス１３０"}, "ruby": [], "gloss": []}
+{"key": "9e7bdb2ea4a0", "jp": "オープンスタンス１３０", "maxb": 33, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オープンスタンス１１８", "next": "一本足１"}, "ruby": [], "gloss": []}
+{"key": "aede812a9790", "jp": "一本足１", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オープンスタンス１３０", "next": "滝本　太郎"}, "ruby": [], "gloss": []}
+{"key": "7084a5c4b466", "jp": "演出", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "パワ子", "next": "２回まで"}, "ruby": [], "gloss": []}
+{"key": "5cb7dba5d3ec", "jp": "２回まで", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "演出", "next": "５回から"}, "ruby": [], "gloss": []}
+{"key": "690232b23d40", "jp": "５回から", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "２回まで", "next": "タイブレーク８回～"}, "ruby": [], "gloss": []}
+{"key": "d2541e444dee", "jp": "タイブレーク８回～", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "５回から", "next": "タイブレーク１０回～"}, "ruby": [], "gloss": []}
+{"key": "afad8328a04c", "jp": "タイブレーク１０回～", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "タイブレーク８回～", "next": "８点"}, "ruby": [], "gloss": []}
+{"key": "f37a035d4c59", "jp": "８点", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "タイブレーク１０回～", "next": "能力"}, "ruby": [], "gloss": []}
+{"key": "21bb4421806f", "jp": "ホームもっと多め", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "能力", "next": "規定イニングを４回にします。"}, "ruby": [], "gloss": []}
+{"key": "dbdc73a70d7f", "jp": "　オートの強さ（守）", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "監督試合で一発勝負をおまかせにします。", "next": "球種ガイド"}, "ruby": [], "gloss": []}
+{"key": "924cf6cb2795", "jp": "球種ガイド", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "　オートの強さ（守）", "next": "選手交代"}, "ruby": [], "gloss": []}
+{"key": "ed69406a6301", "jp": "選手交代", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "球種ガイド", "next": "ＣＯＭの強さ（走）"}, "ruby": [], "gloss": []}
+{"key": "ce40e40c915c", "jp": "ＣＯＭの強さ（走）", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選手交代", "next": "オートの強さ（走）"}, "ruby": [], "gloss": []}
+{"key": "b96dddd61f85", "jp": "オートの強さ（走）", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ＣＯＭの強さ（走）", "next": "投球"}, "ruby": [], "gloss": []}
+{"key": "283112eb7d8b", "jp": "曇り", "maxb": 6, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "走塁の強さを「ふつう」にします。", "next": "調子MAX"}, "ruby": [], "gloss": []}
+{"key": "33a704c02c52", "jp": "調子MAX", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "曇り", "next": "確認する"}, "ruby": [], "gloss": []}
+{"key": "0b66aaff7c52", "jp": "ベンチにケガ人は入れません", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "現在あきとの入れ替えはできません。\n制作中につきもうしばらくお待ちください。ｍ（＿　＿）ｍ", "next": "ＤＨあり・対左"}, "ruby": [], "gloss": []}
+{"key": "0b249e25161e", "jp": "ＤＨあり・対左", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ベンチにケガ人は入れません", "next": "デザイン設定"}, "ruby": [], "gloss": []}
+{"key": "0d13b9db6f5b", "jp": "デザイン設定", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ＤＨあり・対左", "next": "チーム頭文字を入力します。"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "78060ff8017f", "jp": "ビジター編集", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "チーム頭文字を入力します。", "next": "中点をありに変更"}, "ruby": [], "gloss": []}
+{"key": "6cbcc8b5d672", "jp": "中点をありに変更", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ビジター編集", "next": "フチの色を設定します。"}, "ruby": [], "gloss": []}
+{"key": "d83f0bc507b0", "jp": "%lu回", "maxb": 6, "lines": 1, "specs": ["%lu"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "プレイ記録", "next": "プレイ時間"}, "ruby": [], "gloss": []}
+{"key": "42ee20fecc9f", "jp": "プレイ時間", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "%lu回", "next": "ＣＯＭ守備"}, "ruby": [], "gloss": []}
+{"key": "b12c163799f2", "jp": "ＣＯＭ守備", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "プレイ時間", "next": "ＣＯＭチームの補強思考設定"}, "ruby": [], "gloss": []}
+{"key": "a75e046eeee5", "jp": "ＣＯＭチームの補強思考設定", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ＣＯＭ守備", "next": "花火ナイト"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "581e4179f48c", "jp": "スターシェイカー", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "プロミネンスボール", "next": "%s敗 %sセーブ"}, "ruby": [], "gloss": []}
+{"key": "5b555b2bc058", "jp": "%s敗 %sセーブ", "maxb": 17, "lines": 1, "specs": ["%s", "%s"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スターシェイカー", "next": "その他のアイテム　選択中"}, "ruby": [], "gloss": [["セーブ", "Saves", "SV"]]}
+{"key": "81cf3e007dd6", "jp": "その他のアイテム　選択中", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "%s敗 %sセーブ", "next": "の評価"}, "ruby": [], "gloss": []}
+{"key": "c945b52e2d4e", "jp": "の評価", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "その他のアイテム　選択中", "next": "対エース○"}, "ruby": [], "gloss": []}
+{"key": "978accb4b83e", "jp": "人気者", "maxb": 9, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ポーカーフェイス", "next": "代打の神様"}, "ruby": [], "gloss": [["人気者", "Fan Favorite", "Fan Fav"]]}
+{"key": "9b6126c14757", "jp": "代打の神様", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "人気者", "next": "電光石火"}, "ruby": [], "gloss": [["代打の神様", "God of Pinch Hitting", "PH God"]]}
+{"key": "1c8517d01fbf", "jp": "電光石火", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "代打の神様", "next": "引っ張り屋"}, "ruby": [], "gloss": [["電光石火", "Lightning Fast", "Lightning"]]}
+{"key": "ed9fa7a87855", "jp": "引っ張り屋", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "電光石火", "next": "特殊コマンド：円陣"}, "ruby": [], "gloss": [["引っ張り屋", "Pull Master", "Pull Master"]]}
+{"key": "19b37ddd7a0b", "jp": "　主人公の技術が上がりやすくなる", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "特殊コマンド：円陣", "next": "【効果：愛の力】"}, "ruby": [], "gloss": [["技術", "Technique", "Tech"]]}
+{"key": "aaba36aa6ed5", "jp": "【効果：愛の力】", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "　主人公の技術が上がりやすくなる", "next": "【効果：ブレイクサポート】"}, "ruby": [], "gloss": []}
+{"key": "4104e8f5e90f", "jp": "【効果：ブレイクサポート】", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "【効果：愛の力】", "next": "（第２球種）カットボール"}, "ruby": [], "gloss": []}
+{"key": "682c21b040a3", "jp": "（第２球種）カットボール", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "【効果：ブレイクサポート】", "next": "超メタヤンシー"}, "ruby": [], "gloss": [["（第２球種）カットボール", "(2nd) Cutter", "(2nd) Cutter"]]}
+{"key": "cc2494fc7fc7", "jp": "超メタヤンシー", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "（第２球種）カットボール", "next": "サウンド設定を変更します。"}, "ruby": [], "gloss": []}
+{"key": "2642c39d5efe", "jp": "大ケガ", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "イニングに注目", "next": "この設定で打撃をプレイするにはオプション設定で打撃操作をマニュアルにしてください。"}, "ruby": [], "gloss": []}
+{"key": "94feee049f03", "jp": "コロンビア", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "この設定で打撃をプレイするにはオプション設定で打撃操作をマニュアルにしてください。", "next": "試合プレイ設定を変更します。"}, "ruby": [], "gloss": []}
+{"key": "7e585941fa3d", "jp": "１人がルールを設定して部屋を作成し、", "maxb": 54, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "試してみてください。", "next": "憧れ現役選手編"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "8a3e6e2d40e5", "jp": "ショップコマンド", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選択したバイト先によって、報酬も変わります。", "next": "は休むコマンドの効果が減ることがあります。"}, "ruby": [], "gloss": []}
+{"key": "d840998c5f77", "jp": "選ぶことで、", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "経験値は、一緒に練習したり、試合で獲得できます。", "next": "練習をすると"}, "ruby": [], "gloss": []}
+{"key": "759a914aed0b", "jp": "大会では、試合ごとに操作するチームを", "maxb": 54, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "オリジナル大会を開催できます。", "next": "ＣＯＭ同士の試合となります。"}, "ruby": [], "gloss": []}
+{"key": "74474ccbae79", "jp": "アイテム入手後に", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "シナリオを作成するときは、", "next": "を見ることができるようになります。"}, "ruby": [], "gloss": []}
+{"key": "7b4334d67c2b", "jp": "不正な値", "maxb": 12, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ルールについて", "next": "選手能力の詳細です。"}, "ruby": [], "gloss": []}
+{"key": "3a01592ad284", "jp": "試練の洞窟メイン", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "選手能力の詳細です。", "next": "男性8"}, "ruby": [], "gloss": []}
+{"key": "0a534abb7bc1", "jp": "男性8", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "試練の洞窟メイン", "next": "女性7"}, "ruby": [], "gloss": []}
+{"key": "5ddb92578e71", "jp": "女性7", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "男性8", "next": "女性8"}, "ruby": [], "gloss": []}
+{"key": "ef7bbe62f995", "jp": "女性8", "maxb": 7, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "女性7", "next": "矢部　明雄"}, "ruby": [], "gloss": []}
+{"key": "df96a5c1dcb3", "jp": "RELAY(大阪桐蔭Version)", "maxb": 26, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "WHEN THE SAINTS GO MARCHING IN（聖者の行進）", "next": "ＢＧＭ：パワプロ２０２０セット"}, "ruby": [], "gloss": []}
+{"key": "0074af5a238b", "jp": "ＢＧＭ：パワプロ２０２０セット", "maxb": 45, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "RELAY(大阪桐蔭Version)", "next": "オンライン接続を終了しますか？"}, "ruby": [], "gloss": [["パワプロ", "Pawapuro", "Pawapuro"]]}
+{"key": "0dfbd9d14572", "jp": "ロックオンレベル%d～%dまで設定可", "maxb": 46, "lines": 1, "specs": ["%d", "%d"], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "アンケート", "next": "達成項目、プレイ記録をサーバと同期しています。"}, "ruby": [], "gloss": [["設定", "Settings", "Setup"]]}
+{"key": "7691649b0fb7", "jp": "運営からのお知らせ（警告）", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "達成項目、プレイ記録をサーバと同期しています。", "next": "成長タイプ変更・普通"}, "ruby": [], "gloss": []}
+{"key": "65589dec8dc0", "jp": "成長タイプ変更・普通", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "運営からのお知らせ（警告）", "next": "走力強化指導"}, "ruby": [], "gloss": []}
+{"key": "fe109ac6a03e", "jp": "走力強化指導", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "成長タイプ変更・普通", "next": "精神強化指南書"}, "ruby": [], "gloss": [["走力", "Speed", "Speed"]]}
+{"key": "a5a550479846", "jp": "精神強化指南書", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "走力強化指導", "next": "強敵ほどワクワク"}, "ruby": [], "gloss": [["精神", "Mind", "Mind"]]}
+{"key": "8e26969f6738", "jp": "強敵ほどワクワク", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "精神強化指南書", "next": "必殺十文字炎"}, "ruby": [], "gloss": []}
+{"key": "12bf7f393609", "jp": "必殺十文字炎", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "強敵ほどワクワク", "next": "満塁時こそ活躍"}, "ruby": [], "gloss": []}
+{"key": "eae26e042324", "jp": "満塁時こそ活躍", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "必殺十文字炎", "next": "ゴールドカード"}, "ruby": [], "gloss": []}
+{"key": "982d902df836", "jp": "ゴールドカード", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "満塁時こそ活躍", "next": "銀の神龍石"}, "ruby": [], "gloss": []}
+{"key": "7c4354673132", "jp": "銀の神龍石", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ゴールドカード", "next": "ミート強化カード"}, "ruby": [], "gloss": []}
+{"key": "a7bea612a170", "jp": "ミート強化カード", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "銀の神龍石", "next": "スタミナ強化カード"}, "ruby": [], "gloss": [["ミート", "Contact", "Contact"]]}
+{"key": "bf5d10083400", "jp": "スタミナ強化カード", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ミート強化カード", "next": "捕球グラブ極"}, "ruby": [], "gloss": [["スタミナ", "Stamina", "Stamina"]]}
+{"key": "2ca2c4bad2f6", "jp": "捕球グラブ極", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スタミナ強化カード", "next": "春男の本"}, "ruby": [], "gloss": [["捕球", "Catching", "Catch"]]}
+{"key": "94b9d289559b", "jp": "春男の本", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "捕球グラブ極", "next": "終盤力の本"}, "ruby": [], "gloss": [["春男", "Spring Man", "Sprng"]]}
+{"key": "0f4e3cb7be74", "jp": "どすこいちゃんこ鍋", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "終盤力の本", "next": "天使降臨タイプエフェクト"}, "ruby": [], "gloss": []}
+{"key": "738586016c25", "jp": "「DJB-K」の", "maxb": 14, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "「駒坂　瞬」の", "next": "[サンバ]新島　早紀"}, "ruby": [], "gloss": []}
+{"key": "003c58584db1", "jp": "シュート成長ボール", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ヴァンプ高校", "next": "「チェンジアップ」を習得します。"}, "ruby": [], "gloss": [["シュート", "Shuuto", "Shuuto"]]}
+{"key": "13fe89ce906e", "jp": "ヨネボールの本", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "「チェンジアップ」を習得します。", "next": "「エクスカリバー」を習得します。"}, "ruby": [], "gloss": [["ヨネボール", "Yone Ball", "Yone Ball"]]}
+{"key": "1af969e023f3", "jp": "阪神キラーの本", "maxb": 21, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "「精神的支柱」を習得します。", "next": "「ホークスキラー」になります。"}, "ruby": [], "gloss": [["阪神キラー", "Tigers Killer", "Tigers Killer"]]}
+{"key": "fa1e646da35a", "jp": "完封勝利数", "maxb": 15, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "天久　光聖", "next": "スライダー方向投球数"}, "ruby": [], "gloss": [["勝利", "Wins", "W"], ["完封", "Shutout", "SHO"]]}
+{"key": "c26628888184", "jp": "スライダー方向投球数", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "完封勝利数", "next": "ボール投球数"}, "ruby": [], "gloss": [["スライダー", "Slider", "Slider"]]}
+{"key": "cfa28bfeed62", "jp": "ボール投球数", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "スライダー方向投球数", "next": "ライナーアウト数"}, "ruby": [], "gloss": []}
+{"key": "4c7d6be5f0c2", "jp": "ライナーアウト数", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ボール投球数", "next": "ミートスイング真芯数"}, "ruby": [], "gloss": []}
+{"key": "347173040229", "jp": "ミートスイング真芯数", "maxb": 30, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ライナーアウト数", "next": "打者ゴロアウト率"}, "ruby": [], "gloss": [["ミート", "Contact", "Contact"]]}
+{"key": "051686e288af", "jp": "打者ゴロアウト率", "maxb": 24, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ミートスイング真芯数", "next": "野球：操作タイプ[A]"}, "ruby": [], "gloss": []}
+{"key": "703c5d168798", "jp": "野球：操作タイプ[A]", "maxb": 27, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "打者ゴロアウト率", "next": "野球：打球の飛ぶレベル[ふつう]"}, "ruby": [], "gloss": []}
+{"key": "0d9aba14ab29", "jp": "野球：打球の飛ぶレベル[ふつう]", "maxb": 44, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野球：操作タイプ[A]", "next": "野球：通常試合[対人]"}, "ruby": [], "gloss": []}
+{"key": "bc681b735db2", "jp": "野球：通常試合[対人]", "maxb": 29, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野球：打球の飛ぶレベル[ふつう]", "next": "野球：キャッチャーウィンドウ[非表示]"}, "ruby": [], "gloss": []}
+{"key": "702c1a444139", "jp": "野球：キャッチャーウィンドウ[非表示]", "maxb": 53, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野球：通常試合[対人]", "next": "野球：走塁ガイド[あり]"}, "ruby": [], "gloss": [["キャッチャー", "Catcher Lead", "Catcher Lead"]]}
+{"key": "6757727b4315", "jp": "野球：走塁ガイド[あり]", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野球：キャッチャーウィンドウ[非表示]", "next": "その他：応援曲インポート回数"}, "ruby": [], "gloss": [["走塁", "Baserunning", "Run"]]}
+{"key": "62fbc8bcc1ce", "jp": "その他：応援曲インポート回数", "maxb": 42, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "野球：走塁ガイド[あり]", "next": "最大プレイ年数"}, "ruby": [], "gloss": []}
+{"key": "6a68f126bee3", "jp": "最大プレイ年数", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "その他：応援曲インポート回数", "next": "出番試合回数"}, "ruby": [], "gloss": []}
+{"key": "8d86a1de7676", "jp": "出番試合回数", "maxb": 18, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "最大プレイ年数", "next": "ベストナイン投手獲得回数"}, "ruby": [], "gloss": []}
+{"key": "0a5db3c59a5e", "jp": "ベストナイン投手獲得回数", "maxb": 36, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "出番試合回数", "next": "トレード実行回数"}, "ruby": [], "gloss": [["投手", "Pitcher", "P"]]}
+{"key": "5defa53f4ac3", "jp": "トレード実行回数", "maxb": null, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ベストナイン投手獲得回数", "next": "「球速超強化指導」使用回数"}, "ruby": [], "gloss": []}
+{"key": "feabf8c859c0", "jp": "「球速超強化指導」使用回数", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "トレード実行回数", "next": "ペナント：アイテム使用回数[アイテムID:32]"}, "ruby": [], "gloss": [["球速", "Velocity", "Velo"]]}
+{"key": "f04b88045c4b", "jp": "ペナント：試合形式[監督試合]", "maxb": 41, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ペナント：アイテム使用回数[アイテムID:145]", "next": "ペナント：COM打撃強さ[つよい]"}, "ruby": [], "gloss": [["ペナント", "Pennant", "Pennant"]]}
+{"key": "5380a4d33e41", "jp": "ペナント：COM打撃強さ[つよい]", "maxb": 41, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ペナント：試合形式[監督試合]", "next": "ペナント：特殊能力変化データクリア報告みない"}, "ruby": [], "gloss": [["ペナント", "Pennant", "Pennant"]]}
+{"key": "b7f263bb69d2", "jp": "ペナント：早送りメッセージみない", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ペナント：特殊能力変化データクリア報告みない", "next": "ペナント：その他報告みない"}, "ruby": [], "gloss": [["ペナント", "Pennant", "Pennant"]]}
+{"key": "18ac9606776c", "jp": "ペナント：その他報告みない", "maxb": 39, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ペナント：早送りメッセージみない", "next": "ペナント：カーソル移動：デジタル"}, "ruby": [], "gloss": [["ペナント", "Pennant", "Pennant"]]}
+{"key": "2119208a9f59", "jp": "ペナント：カーソル移動：デジタル", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ペナント：その他報告みない", "next": "ペナント：走塁レベル：めちゃつよ"}, "ruby": [], "gloss": [["ペナント", "Pennant", "Pennant"]]}
+{"key": "01d96f8a30bd", "jp": "ペナント：走塁レベル：めちゃつよ", "maxb": 48, "lines": 1, "specs": [], "tags": [], "kind": "ui_rdb", "ctx": {"prev": "ペナント：カーソル移動：デジタル", "next": "ペナント：選手交代：オート"}, "ruby": [], "gloss": [["ペナント", "Pennant", "Pennant"], ["走塁", "Baserunning", "Run"]]}

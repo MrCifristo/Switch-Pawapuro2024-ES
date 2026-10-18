@@ -10,7 +10,7 @@ Salida:   CLI: resumen por código de error y data/en/review/<nombre>.jsonl con 
 Valida:   por texto (todas sus instancias comparten la clave):
           empty      traducción vacía con japonés no vacío
           chars      solo ASCII imprimible y \\n; prohibidos los reservados { ^ (comillas internas)
-          bytes      len(enc(en)) <= maxb-1 (enc: ' → {, " → ^), con el maxb más estricto
+          bytes      len(enc(en)) <= maxb-1 (enc: ' → {, " → ^, % suelto → ％), con el maxb más estricto
           specs      mismos especificadores % en el mismo orden
           tags       mismas etiquetas de color <RED>… en el mismo orden
           ids        los identificadores internos ASCII del original (SD_P_EVENTIN, _Left…) aparecen
@@ -27,7 +27,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(REPO, 'tools')); sys.path.insert(0, os.path.join(REPO, 'tools', 'en'))
 
-SPEC = re.compile(r'%[-+ #0]*\d*(?:\.\d+)?[hlLqjzt]*[diouxXeEfgGcspn%]')
+SPEC = re.compile(r'%[-+ #0]*\d*(?:\.\d+)?[hlLqjzt]*[diouxXeEfgGaAcspn%]')   # mismo juego que VERIFY_EXE
 TAG = re.compile(r'<[A-Z_]{2,12}>')
 IDENT = re.compile(r'[A-Za-z0-9]*_[A-Za-z0-9_]+')
 SUBST = {"'": '{', '"': '^'}          # debe coincidir con SUBST_GLYPHS de build_font_pack.py
@@ -36,7 +36,19 @@ CELL = 44                              # ancho de celda FNTS (ancho completo)
 LINE_PX = 24 * CELL                    # 24 celdas por línea
 SPACE_PX = 12                          # el espacio tiene métrica 0; hueco observado ≈ 1/4 de celda
 
-def enc(text): return ''.join(SUBST.get(c, c) for c in text)
+def enc(text, jp=None):
+    """Texto tal como se escribe en el juego. Con jp: todo '%' que no forme uno de los especificadores
+    del original (en orden) pasa a '％' (mismo glifo, 3 bytes). Un % suelto ('50% Album' → '% A',
+    'Win %') se leería como especificador si el juego pasa el texto por printf; el original usa ％."""
+    if jp is not None and '%' in text:
+        want, k, pos, out = SPEC.findall(jp), 0, 0, []
+        for m in SPEC.finditer(text):
+            out.append(text[pos:m.start()].replace('%', '％'))
+            if k < len(want) and m.group() == want[k]: out.append(m.group()); k += 1
+            else: out.append(m.group().replace('%', '％'))
+            pos = m.end()
+        text = ''.join(out) + text[pos:].replace('%', '％')
+    return ''.join(SUBST.get(c, c) for c in text)
 
 _METRICS = None
 def metrics():
@@ -88,9 +100,9 @@ def check(unit, en):
     if bad: e('chars', f"caracteres no permitidos {''.join(bad)!r}: solo ASCII imprimible (sin tildes, …, comillas tipográficas)")
     if set(en) & RESERVED: e('chars', f"no usar {' '.join(sorted(RESERVED))}: están reservados")
     if unit.get('maxb') is not None:
-        nb = len(enc(en).encode('utf-8')); lim = unit['maxb'] - 1
+        nb = len(enc(en, jp).encode('utf-8')); lim = unit['maxb'] - 1
         if nb > lim: e('bytes', f'{nb} bytes, máximo {lim}: acortar {nb - lim}')
-    if SPEC.findall(en) != SPEC.findall(jp):
+    if SPEC.findall(enc(en, jp)) != SPEC.findall(jp):
         e('specs', f'especificadores {SPEC.findall(en)} ≠ original {SPEC.findall(jp)} (mismo orden)')
     if TAG.findall(en) != TAG.findall(jp):
         e('tags', f'etiquetas {TAG.findall(en)} ≠ original {TAG.findall(jp)} (copiar tal cual)')

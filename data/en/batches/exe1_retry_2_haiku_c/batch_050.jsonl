@@ -1,0 +1,25 @@
+{"i":1,"jp":"そうでやんすねぇ。","max":26,"k":"dialog","c":"バットだったんだ！ ‖ 　息子の願いをかなえるため、零武スーツを開発。","d":"Yeah, I suppose so...yansu.","e":"27 bytes, máximo 26: acortar 1"}
+{"i":2,"jp":"体育祭が行われた。","max":26,"k":"dialog","c":"初めて夏春連覇を果たした。 ‖ 夏の甲子園","d":"The sports festival was held.","e":"29 bytes, máximo 26: acortar 3"}
+{"i":3,"jp":"野球の世界大会が行われた。","max":38,"k":"dialog","c":"夏の甲子園大会 ‖ 世間でも顔を覚えられてきたみたいッス。","d":"The world baseball tournament was held.","e":"39 bytes, máximo 38: acortar 1"}
+{"i":4,"jp":"今月２６日にドラフト会議が行われる。","max":53,"k":"dialog","c":"お守りが選手たちに手渡された。 ‖ 実戦守備","g":[["ドラフト","Draft"]],"d":"The draft meeting will be held on the 26th this month.","e":"54 bytes, máximo 53: acortar 1"}
+{"i":5,"jp":"今年はいいことがありそうだ。","max":41,"k":"dialog","c":"は最近、 ‖ なんだか気分がどんよりしている","g":[["はい","Yes"]],"d":"Looks like this year will bring good things.","e":"44 bytes, máximo 41: acortar 3"}
+{"i":6,"jp":"みんな上機嫌だ。","max":23,"k":"dialog","c":"選んでほしいッス。 ‖ 役に立ったと思うッスよ！","d":"Everyone's in a great mood.","e":"27 bytes, máximo 23: acortar 4"}
+{"i":7,"jp":"\n※スキルレベルが不足しているため、十分に運転できません。","max":84,"ln":2,"k":"dialog","c":"なし（独身） ‖ スパイク職人工房","d":"\n*Cannot drive properly due to insufficient skill level.","e":"líneas [2] superan 24 celdas (1056 px)"}
+{"i":8,"jp":"既にこの枠にシナリオデータが存在します。\n上書きしてよろしいですか？\n※公開中のデータはプレイ履歴がクリアされます","max":166,"ln":3,"k":"dialog","c":"直球でアウトを奪う ‖ 試合データの入力が完了していません。\nシナリオ編集メニューに","d":"Scenario data already exists in this slot.\nOverwrite it?\n*Play history will be cleared for published data.","e":"líneas [3] superan 24 celdas (1056 px)"}
+{"i":9,"jp":"\n総合守備練習のレベルにも影響があります。","max":60,"ln":2,"k":"dialog","c":"ショップ画面です。 ‖ スタッフ契約を終了します。","d":"\nIt also affects the level of General Fielding Practice.","e":"líneas [2] superan 24 celdas (1056 px)"}
+{"i":10,"jp":"野球殿堂に入る条件について海外の成績も参考にします。※日本球界に入って以降の成績に限ります","k":"dialog","c":"手に入れた海外現役選手が帰国選手として登場することがあります ‖ 選手の入退団報告をみます(トレード報告をのぞく)","d":"Overseas records are also considered for Hall of Fame eligibility.\n*Only records after joining Japanese baseball count.","e":"2 líneas, máximo 1 (como el original)"}
+{"i":11,"jp":"ベストオーダーにいる成績の悪い選手は２軍に落とします。\n（チーム状況によって落ちない場合あり）","max":138,"ln":2,"k":"dialog","c":"成績の悪い選手の軍ロック優先 ‖ 達成記録","d":"Poor-performing players in the Best Order are sent to the Farm.\n(Depending on team status, they may not be sent down.)","e":"líneas [1, 2] superan 24 celdas (1056 px)"}
+{"i":12,"jp":"守備率による評価。","max":26,"k":"dialog","c":"沢村賞による評価。 ‖ 投球回に対する守備機会の数による評価。","d":"Rating based on Fielding Pct.","e":"29 bytes, máximo 26: acortar 3"}
+{"i":13,"jp":"過去にも多くの投手を泣かせた大ケガ。","max":53,"k":"dialog","c":"有名な移植手術が存在し、 ‖ ポスティング制度の利用を認めませんでした。","g":[["投手","P"]],"d":"A serious injury that sidelined many pitchers in the past.","e":"58 bytes, máximo 53: acortar 5"}
+{"i":14,"jp":"全投手の変化球の変化量がアップする　※試合と勝負で有効、複数所持していても効果は重複しません。","k":"dialog","c":"コントロール成長ボール ‖ 自操作時に相手選手のエラー率がアップする　※試合で有効、複数","g":[["変化球","Breaking Ball"],["投手","Pitcher"]],"d":"Increases the movement of all pitchers' Breaking Balls. *Effective in games and Showdowns. Effects do not stack even if multiple are owned.","e":"3434 px, máximo 3168 px"}
+{"i":15,"jp":"自操作時に相手選手のエラー率がアップする　※試合で有効、複数所持していても効果は重複しません。","k":"dialog","c":"全投手の変化球の変化量がアップする　※試合と勝負で有効、複数 ‖ リオプレ","g":[["エラー","Errors"]],"d":"Raises the opposing players' Error rate when you control them. *Effective in games. Effects do not stack even if multiple are owned.","e":"3218 px, máximo 3168 px"}
+{"i":16,"jp":"映画館に行こうよ。","max":26,"k":"dialog","c":"デバッグ分岐　アルバイト成功失敗判定 ‖ 試合に引き分け","d":"Let's go to the movie theater.","e":"30 bytes, máximo 26: acortar 4"}
+{"i":17,"jp":"チョコだったんだ。","max":26,"k":"dialog","c":"いやぁ、まあチョコは ‖ 野球とは関係ない","d":"It was chocolate after all.","e":"27 bytes, máximo 26: acortar 1"}
+{"i":18,"jp":"歴史的超大作！","max":20,"k":"dialog","c":"絶対また恋をする（ＥＰ） ‖ 相愛メモリーズ（ＥＰ）","d":"Historic Masterpiece!","e":"21 bytes, máximo 20: acortar 1"}
+{"i":19,"jp":"いろんな話をしたよな。","max":32,"k":"dialog","c":"でも、練習しておかないと落ち着かなくて・・・ ‖ 夢中になってがんばってたじゃない。","d":"We talked about all sorts of things, huh.","e":"41 bytes, máximo 32: acortar 9"}
+{"i":20,"jp":"午後の練習が始まるまでに頼むぜ～。","max":50,"k":"dialog","c":"グラウンド３０周、走ってこい！ ‖ アイツらは貴様に使い走りをさせて","d":"Get it done before afternoon practice starts, okay~.","e":"52 bytes, máximo 50: acortar 2"}
+{"i":21,"jp":"こりゃぁ、まだまだだな。","max":35,"k":"dialog","c":"やがてはギャルたちにモテモテだぞ。 ‖ ・・・何を言う。","d":"Yeah, you've still got a long way to go.","e":"40 bytes, máximo 35: acortar 5"}
+{"i":22,"jp":"もっともっとがんばるよ！","max":35,"k":"dialog","c":"その役目を終えたとき、 ‖ ダマされた・・・","d":"I'll keep working harder and harder!","e":"36 bytes, máximo 35: acortar 1"}
+{"i":23,"jp":"作り出してみせるぞ！","max":29,"k":"dialog","c":"絶対に投げられるようになるからな！ ‖ からだ！！","d":"I'll create it, just you watch!","e":"31 bytes, máximo 29: acortar 2"}
+{"i":24,"jp":"困るからな！","max":17,"k":"dialog","c":"そう言えば、先週までのキャンプには ‖ 来年もよろしくお願いします！","d":"That'd be trouble!","e":"18 bytes, máximo 17: acortar 1"}
+{"i":25,"jp":"まさか・・・帰って練習だ！　とか言うんじゃ・・・","max":71,"k":"dialog","c":"素晴らしいデス！！ ‖ コーチに指摘されたところを気を付けて","d":"Don't tell me... you're going to say 'Go home and practice!' or something...","e":"76 bytes, máximo 71: acortar 5"}

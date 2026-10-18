@@ -1,0 +1,100 @@
+{"i":1,"jp":"手首骨折","max":11,"k":"ui_rdb","c":"失点の通算記録です。 ‖ 1軍登録抹消（ケガのため）","d":"Broken Wrist","e":"12 bytes, máximo 11: acortar 1"}
+{"i":2,"jp":"10日以内のケガなら１軍のまま","max":40,"k":"ui_rdb","c":"報告設定 ‖ 成績が悪いという理由だけでは入れ替えをしません。","d":"Stay on 1st team if injury is 10 days or less","e":"45 bytes, máximo 40: acortar 5"}
+{"i":3,"jp":"区切り盗塁成功率","max":23,"k":"ui_rdb","c":"成績が悪いという理由だけでは入れ替えをしません。 ‖ 最多安打による評価。","g":[["盗塁","Steal"]],"d":"Milestone Steal Success Rate","e":"28 bytes, máximo 23: acortar 5"}
+{"i":4,"jp":"ＦＡで入団した","max":20,"k":"ui_rdb","c":"をしてみませんか。 ‖ チーム名１","d":"Signed as a free agent","e":"22 bytes, máximo 20: acortar 2"}
+{"i":5,"jp":"増加","max":5,"k":"ui_rdb","c":"高卒ルーキーパワーアップ ‖ 本日、オールスターファン投票の３回目の投票結果が","d":"Increase","e":"8 bytes, máximo 5: acortar 3"}
+{"i":6,"jp":"夏目","max":5,"k":"ui_rdb","c":"？冠王（三冠王＋？？？） ‖ 真野","d":"Natsume","e":"7 bytes, máximo 5: acortar 2"}
+{"i":7,"jp":"移籍初年度に活躍する","max":29,"k":"ui_rdb","c":"捕手にはあまり向いていないようです。 ‖ 全盛期が長い","d":"Shines in first year after transfer","e":"35 bytes, máximo 29: acortar 6"}
+{"i":8,"jp":"転生選手について","max":23,"k":"ui_rdb","c":"クライマックスシリーズについて ‖ オファー先のトレード実行後の野手人数が不足しているため、\nト","d":"About Reincarnated Players","e":"26 bytes, máximo 23: acortar 3"}
+{"i":9,"jp":"シーズン失点","max":17,"k":"ui_rdb","c":"同期入団選手 ‖ シーズン盗塁数","d":"Season Runs Allowed","e":"19 bytes, máximo 17: acortar 2"}
+{"i":10,"jp":"球団がその選手の","max":23,"k":"ui_rdb","c":"またはランナーがいる場合に ‖ 投手やプレーオフ","d":"the team to that player's","e":"25 bytes, máximo 23: acortar 2"}
+{"i":11,"jp":"継投／けいとう","max":20,"k":"ui_rdb","c":"ピッチャーの勝利数と敗戦数のうちの ‖ 次の回からは別の投手が投げる起用法","d":"Relay Pitching / keito","e":"22 bytes, máximo 20: acortar 2"}
+{"i":12,"jp":"外城","max":5,"k":"ui_rdb","c":"ステラ ‖ 管理相性","d":"Tonoki","e":"6 bytes, máximo 5: acortar 1"}
+{"i":13,"jp":"管理相性","max":11,"k":"ui_rdb","c":"外城 ‖ 自チーム確認","d":"Mgmt Chemistry","e":"14 bytes, máximo 11: acortar 3"}
+{"i":14,"jp":"極亜久商業高校選手Ａ","max":29,"k":"ui_rdb","c":"プールの監視員 ‖ 力王建設　キャプテン","d":"Gokuaku Commercial HS Player A","e":"30 bytes, máximo 29: acortar 1"}
+{"i":15,"jp":"継承５","max":8,"k":"ui_rdb","c":"ピグタ（未来編） ‖ 今日は、オイラが特技のコツを伝授するでやんす！","d":"Inherit 5","e":"9 bytes, máximo 8: acortar 1"}
+{"i":16,"jp":"縦－大","max":8,"k":"ui_rdb","c":"ザコ子供（女）Ｂ（ＬＩＶＥ２Ｄ） ‖ BG_st05_10_d_on_koshien（甲子園／カメ","d":"Vert - Large","e":"12 bytes, máximo 8: acortar 4"}
+{"i":17,"jp":"自室A（昼）","max":15,"k":"ui_rdb","c":"アーケード ‖ アオハル学園（アオハル祭ver.）","d":"Own Room A (Day)","e":"16 bytes, máximo 15: acortar 1"}
+{"i":18,"jp":"生徒会室","max":11,"k":"ui_rdb","c":"アオハル学園（アオハル祭ver.） ‖ 市民／カメラ10／昼／客あり","d":"Student Council Room","e":"20 bytes, máximo 11: acortar 9"}
+{"i":19,"jp":"肉屋","max":5,"k":"ui_rdb","c":"真ん中上でやんす！ ‖ ザコ生徒冬服（男）２","d":"Butcher","e":"7 bytes, máximo 5: acortar 2"}
+{"i":20,"jp":"風月","max":5,"k":"ui_rdb","c":"監督２０１８ ‖ ザコ生徒冬服男チーム２","d":"Fugetsu","e":"7 bytes, máximo 5: acortar 2"}
+{"i":21,"jp":"本１","max":5,"k":"ui_rdb","c":"秋月　三桜 ‖ マイナス本３（２０１８追加）","d":"Book 1","e":"6 bytes, máximo 5: acortar 1"}
+{"i":22,"jp":"１５後：鉄槌（轟翼）","max":29,"k":"ui_rdb","c":"５前：手段を選ばぬ者たち（轟翼） ‖ 継承OBとの練習２","d":"15 After: Hammer (Todoroki Tsubasa)","e":"35 bytes, máximo 29: acortar 6"}
+{"i":23,"jp":"同じ学校の女生徒４","max":26,"k":"ui_rdb","c":"タマール石油 ‖ 千将高校男子学生Ａ１","d":"Girl Student, Same School 4","e":"27 bytes, máximo 26: acortar 1"}
+{"i":24,"jp":"大東亜学園試合後","max":23,"k":"ui_rdb","c":" 千将選出キャラ  ‖ 金井：千将","d":"After Daitoa Gakuen Game","e":"24 bytes, máximo 23: acortar 1"}
+{"i":25,"jp":"キャラ別３","max":14,"k":"ui_rdb","c":"3に設定 ‖ 一打席勝負（投手３）てすとなり。","d":"Per-Character 3","e":"15 bytes, máximo 14: acortar 1"}
+{"i":26,"jp":"練習後／ボブ効果","max":23,"k":"ui_rdb","c":"ランダム７（アイテム） ‖ 矢部／ブログ","d":"After Practice/Bob Effect","e":"25 bytes, máximo 23: acortar 2"}
+{"i":27,"jp":"美一式２","max":11,"k":"ui_rdb","c":"姫のお願い（試合後） ‖ 西田／とりついた理由","d":"Beauty Set 2","e":"12 bytes, máximo 11: acortar 1"}
+{"i":28,"jp":"地方予選開始（試合後）","max":32,"k":"ui_rdb","c":"皆から頼られる選手だ。 ‖ うなずく","d":"Regional Qualifier Start (Post-Game)","e":"36 bytes, máximo 32: acortar 4"}
+{"i":29,"jp":"質問の答えは私の言葉じゃなくて","max":44,"k":"ui_rdb","c":"１９：夏大会地方決勝　試合前 ‖ ということで、これからも","d":"The answer to the question isn't my words, but","e":"46 bytes, máximo 44: acortar 2"}
+{"i":30,"jp":"万年２軍だったのにも関わらず","max":41,"k":"ui_rdb","c":"ああ、ボクもそう思ったよ。 ‖ ！　おめでとう～！","d":"Even though he was a perennial 2nd-stringer","e":"43 bytes, máximo 41: acortar 2"}
+{"i":31,"jp":"たまにはこういった","max":26,"k":"ui_rdb","c":"オマエに言った通り上がってきてやったぜ！ ‖ そうだ、確か弟の","d":"Once in a while, this kind of","e":"29 bytes, máximo 26: acortar 3"}
+{"i":32,"jp":"お店に行けば、数多の名古屋名物を","max":47,"k":"ui_rdb","c":"海に遊びにいったソイツは、 ‖ さんが次代をになうリーダーが","d":"If you go to the shop, countless Nagoya specialties","e":"51 bytes, máximo 47: acortar 4"}
+{"i":33,"jp":"最新の","max":8,"k":"ui_rdb","c":"なんと！　さすがだな。 ‖ パワリンＤＸを手に入れた。","d":"The latest","e":"10 bytes, máximo 8: acortar 2"}
+{"i":34,"jp":"婚約","max":5,"k":"ui_rdb","c":"プロジェクトを完成させるよ。 ‖ ぬおっ！","d":"Engaged","e":"7 bytes, máximo 5: acortar 2"}
+{"i":35,"jp":"じゃ、１軍で待ってるぜ・・・","max":41,"k":"ui_rdb","c":"助かった。 ‖ はぁ～、子供も子供なら親も親だな・・・","d":"Well then, I'll be waiting in the majors...","e":"43 bytes, máximo 41: acortar 2"}
+{"i":36,"jp":"さん、さっきと動きが","max":29,"k":"ui_rdb","c":"いいかなと思って。 ‖ ずっと練習してる","d":"Your moves are different from before,","e":"37 bytes, máximo 29: acortar 8"}
+{"i":37,"jp":"当日はオーナーと大使が我々西武の試合を","max":56,"k":"ui_rdb","c":"オッサン、誕生日おめでとー！ ‖ というわけで、今日の試合みんながんばろう！","g":[["西武","Lions"]],"d":"On the day, the owner and ambassador will watch our Lions game","e":"62 bytes, máximo 56: acortar 6"}
+{"i":38,"jp":"オーナーは試合よりもダチョウ丼に","max":47,"k":"ui_rdb","c":"試合で負ければそれ相応の責任をとることに ‖ ワイが聞きたいわ。","d":"The owner cares more about ostrich bowls than the game","e":"54 bytes, máximo 47: acortar 7"}
+{"i":39,"jp":"笑いすぎて死ぬかと思ったわって","max":44,"k":"ui_rdb","c":"あー、面白かった。 ‖ 野球は急にうまくはならへん。","d":"I thought I'd die from laughing so hard, he said","e":"48 bytes, máximo 44: acortar 4"}
+{"i":40,"jp":"考え方やトレーニング方法など","max":41,"k":"ui_rdb","c":"へぇ～、勉強家だなぁ～。 ‖ くん、どうしたの？","d":"His way of thinking, training methods, etc.","e":"43 bytes, máximo 41: acortar 2"}
+{"i":41,"jp":"チームのみんなの信頼もある","max":38,"k":"ui_rdb","c":"その感じですよ。 ‖ パワスポ愛","d":"He also has the trust of the whole team","e":"39 bytes, máximo 38: acortar 1"}
+{"i":42,"jp":"アレを毎日見てるうちに","max":32,"k":"ui_rdb","c":"あ、野球中継やってるでやんすね。 ‖ 。何しに来たの？","d":"Seeing that every day, I started to","e":"35 bytes, máximo 32: acortar 3"}
+{"i":43,"jp":"打ち込み","max":11,"k":"ui_rdb","c":"こりゃいかんオーバーワークだ。 ‖ ガーン、ショック・・・","d":"Batting Practice","e":"16 bytes, máximo 11: acortar 5"}
+{"i":44,"jp":"♪何と","k":"ui_rdb","c":"あ！　ボク、あれ歌おっと・・・ ‖ ♪うおーーーーーーー！","d":"♪What","e":"caracteres no permitidos '♪': solo ASCII imprimible (sin tildes, …, comillas tipográficas)"}
+{"i":45,"jp":"前に本屋に行ったときも女性向け雑誌を","max":53,"k":"ui_rdb","c":"コーチ、実はこの後ちょっと用事が・・・ ‖ 不安で仕方がないですから。","d":"When I went to the bookstore before, women's magazines","e":"54 bytes, máximo 53: acortar 1"}
+{"i":46,"jp":"【薬膳料理】","max":17,"k":"ui_rdb","c":"」だ！ ‖ じゃあ、遠慮なく・・・","d":"[Medicinal Cuisine]","e":"19 bytes, máximo 17: acortar 2"}
+{"i":47,"jp":"まさかモテモテって・・・","max":35,"k":"ui_rdb","c":"家まで５時間もかかった。 ‖ 様はお参りされたんですの？","d":"Don't tell me being popular means...","e":"36 bytes, máximo 35: acortar 1"}
+{"i":48,"jp":"出荷日変更が重なって","max":29,"k":"ui_rdb","c":"くん、今月何個買ったの？ ‖ ネットの予約注文の時間を","d":"Shipping date changes piled up and","e":"34 bytes, máximo 29: acortar 5"}
+{"i":49,"jp":"やはり、球界のプリンスこと","max":38,"k":"ui_rdb","c":"はは、確かに残念だったな。 ‖ ０：難易度ノーマル","d":"As expected, the Prince of baseball himself,","e":"44 bytes, máximo 38: acortar 6"}
+{"i":50,"jp":"わざわざオレが行きそうなライブを","max":47,"k":"ui_rdb","c":"それは興味深いな。 ‖ なんのライブなんだ？","d":"Went out of my way to find a live show I'd go to","e":"48 bytes, máximo 47: acortar 1"}
+{"i":51,"jp":"解説パネルの内容も","max":26,"k":"ui_rdb","c":"どこから行きましょうか。 ‖ 今からすっごく楽しみですよ！","d":"The explanation panels, too","e":"27 bytes, máximo 26: acortar 1"}
+{"i":52,"jp":"通常動作：不足","max":20,"k":"ui_rdb","c":"だったら１人で行ってくる。 ‖ 気になる物はあるか？","d":"Normal Moves: Lacking","e":"21 bytes, máximo 20: acortar 1"}
+{"i":53,"jp":"明日もあるし、","max":20,"k":"ui_rdb","c":"うん、行こうか。 ‖ お腹もかなりペコペコでしょう！","d":"We have tomorrow too,","e":"21 bytes, máximo 20: acortar 1"}
+{"i":54,"jp":"いからね・・・","max":20,"k":"ui_rdb","c":"次からもうちょい気をつけます。 ‖ お昼、まだだけど・・・どうする？","d":"...isn't good, you know...","e":"26 bytes, máximo 20: acortar 6"}
+{"i":55,"jp":"あそこの","max":11,"k":"ui_rdb","c":"で午後練に間に合いますね。 ‖ ギリギリセーフだよー。","d":"That place over","e":"15 bytes, máximo 11: acortar 4"}
+{"i":56,"jp":"時間に","max":8,"k":"ui_rdb","c":"いしてるんだ！ ‖ 私は読書をするつもりだけど。","d":"At the time","e":"11 bytes, máximo 8: acortar 3"}
+{"i":57,"jp":"捨てた人のこと","max":20,"k":"ui_rdb","c":"練習後に片付けに行こうと思うんですけど、 ‖ たちが持って帰ろう！","d":"The person who dumped them","e":"26 bytes, máximo 20: acortar 6"}
+{"i":58,"jp":"まさか前作を","max":17,"k":"ui_rdb","c":"見習って欲しいわ。 ‖ 私の熱い心が、","d":"Don't tell me the previous game","e":"31 bytes, máximo 17: acortar 14"}
+{"i":59,"jp":"国際大会優勝","max":17,"k":"ui_rdb","c":"タイトルアート購入数 ‖ 勝率第１位投手賞獲得","d":"Won Intl. Tournament","e":"20 bytes, máximo 17: acortar 3"}
+{"i":60,"jp":"シーズン50勝","max":16,"k":"ui_rdb","c":"オールスター二塁手部門選出 ‖ シーズン200本塁打","d":"50 wins in a season","e":"19 bytes, máximo 16: acortar 3"}
+{"i":61,"jp":"図鑑登録数３１５","max":23,"k":"ui_rdb","c":"早川あおいと遭遇する ‖ PTV本社ビル周辺のエントランスホールを散策","d":"Encyclopedia entries: 315","e":"25 bytes, máximo 23: acortar 2"}
+{"i":62,"jp":"100連勝達成","max":14,"k":"ui_rdb","c":"F級に昇格 ‖ 投球ランクがA以上になる","d":"Win 100 straight","e":"16 bytes, máximo 14: acortar 2"}
+{"i":63,"jp":"鈴島","max":5,"k":"ui_rdb","c":"神でありながら、童子の姿のままなことで\n人の世で修業を積むよ ‖ 光野聖良","d":"Suzushima","e":"9 bytes, máximo 5: acortar 4"}
+{"i":64,"jp":"光野聖良","max":11,"k":"ui_rdb","c":"鈴島 ‖ 南国リゾート学園理事長兼南国リゾート\n開発社長。千香の母でも","d":"Mitsuno Seira","e":"13 bytes, máximo 11: acortar 2"}
+{"i":65,"jp":"猫神優","max":8,"k":"ui_rdb","c":"打撃センスには光るモノがある外野手で、\n追い込まれた時の粘り ‖ やんきーズの番長軍団の一角。\nやせたり太ったりで選手としての","d":"Nekogami Yu","e":"11 bytes, máximo 8: acortar 3"}
+{"i":66,"jp":"波佐見駿一","max":14,"k":"ui_rdb","c":"神童裕二郎 ‖ 灰凶東野球部四天王イチおっさんくさく、\n割れたアゴ・グラサン","d":"Hasami Shunichi","e":"15 bytes, máximo 14: acortar 1"}
+{"i":67,"jp":"渋谷","max":5,"k":"ui_rdb","c":"灰凶東野球部四天王イチおっさんくさく、\n割れたアゴ・グラサン ‖ 涼風","d":"Shibuya","e":"7 bytes, máximo 5: acortar 2"}
+{"i":68,"jp":"涼風","max":5,"k":"ui_rdb","c":"渋谷 ‖ 稲田","d":"Suzukaze","e":"8 bytes, máximo 5: acortar 3"}
+{"i":69,"jp":"館橋水奈都","max":14,"k":"ui_rdb","c":"堅実なプレイを見せる二塁手。\nハンサムだが、何事も美しいかど ‖ 投手でもなんでもうまくこなす好選手。\nできる故にむなしさを感","d":"Tatehashi Minato","e":"16 bytes, máximo 14: acortar 2"}
+{"i":70,"jp":"宮田良哉","max":11,"k":"ui_rdb","c":"スカウの実の食べ過ぎで思わぬパワーアッ\nプを果たした矢部くん ‖ 佐渡","d":"Miyata Ryoya","e":"12 bytes, máximo 11: acortar 1"}
+{"i":71,"jp":"淡手","max":5,"k":"ui_rdb","c":"佐部利保英 ‖ アミみん","d":"Sabuto Yasuhide","e":"15 bytes, máximo 5: acortar 10"}
+{"i":72,"jp":"滝本＆須藤","max":14,"k":"ui_rdb","c":"アバタボール５４号 ‖ 神谷　カルロス　俊樹＆梨亜","d":"Takimoto & Sudo","e":"15 bytes, máximo 14: acortar 1"}
+{"i":73,"jp":"本郷　正宗＆霧崎","max":23,"k":"ui_rdb","c":"神谷　カルロス　俊樹＆梨亜 ‖ やっぱり力不足だと思います。","d":"Hongo Masamune & Kirisaki","e":"25 bytes, máximo 23: acortar 2"}
+{"i":74,"jp":"をされる際には","max":20,"k":"ui_rdb","c":"が取れるものか。 ‖ 不眠不休／ふみんふきゅう","d":"when being subjected to","e":"23 bytes, máximo 20: acortar 3"}
+{"i":75,"jp":"の仲間がこの","max":17,"k":"ui_rdb","c":"うようなヤツが相手なんだろ？ ‖ むのは・・・","d":"'s companions are this","e":"22 bytes, máximo 17: acortar 5"}
+{"i":76,"jp":"苦手を","max":8,"k":"ui_rdb","c":"言って、ずっと楽器の ‖ おお、よく来た、","d":"Weakness ","e":"9 bytes, máximo 8: acortar 1"}
+{"i":77,"jp":"のままに振り回す","max":23,"k":"ui_rdb","c":"欲望／よくぼう ‖ 小浪一刀流／こなみいっとうりゅう","d":"is thrown around at will","e":"24 bytes, máximo 23: acortar 1"}
+{"i":78,"jp":"【第六天魔王】","max":20,"k":"ui_rdb","c":"夢はデッカく、人類最強！ ‖ 【御屋形様】","d":"[Demon King Sixth Heaven]","e":"25 bytes, máximo 20: acortar 5"}
+{"i":79,"jp":"秘密兵器","max":11,"k":"ui_rdb","c":"火の国 ‖ クールガイ","d":"Secret Weapon","e":"13 bytes, máximo 11: acortar 2"}
+{"i":80,"jp":"転がせ","max":8,"k":"ui_rdb","c":"クールガイ ‖ １人に対して１つのアイテムしか使用できません。","d":"Grounder!","e":"9 bytes, máximo 8: acortar 1"}
+{"i":81,"jp":"母なる大地に身を置いて","max":32,"k":"ui_rdb","c":"大地に映ゆる東西の ‖ どかないとケガするぞ！","d":"Planting yourself on Mother Earth","e":"33 bytes, máximo 32: acortar 1"}
+{"i":82,"jp":"ただし、大会にエントリーできるのは","max":50,"k":"ui_rdb","c":"ところで何を鍛えるかな。 ‖ エントリー済のチームがある場合は、","d":"However, the only ones who can enter the tournament are","e":"55 bytes, máximo 50: acortar 5"}
+{"i":83,"jp":"をしたりすると","max":20,"k":"ui_rdb","c":"なんでも、 ‖ もあるそうだ。","d":"When you do things like","e":"23 bytes, máximo 20: acortar 3"}
+{"i":84,"jp":"も香りが強くて","max":20,"k":"ui_rdb","c":"もいいですが ‖ 緑茶にも近い風味で、","d":"also has a strong aroma","e":"23 bytes, máximo 20: acortar 3"}
+{"i":85,"jp":"両打席習得","max":14,"k":"ui_rdb","c":"２軍監督の ‖ 遊撃手の守備練習","d":"Learn Switch Hit","e":"16 bytes, máximo 14: acortar 2"}
+{"i":86,"jp":"落葉-茶","max":9,"k":"ui_rdb","c":"フィルター／オーダーメイドスパイク ‖ 国際大会・オーストラリア／左外","d":"Fallen-Brn","e":"10 bytes, máximo 9: acortar 1"}
+{"i":87,"jp":"クベンシス","max":14,"k":"ui_rdb","c":"エロ爺 ‖ ゴミ屋","d":"Perverted Old Man","e":"17 bytes, máximo 14: acortar 3"}
+{"i":88,"jp":"サド","max":5,"k":"ui_rdb","c":"ゴミ屋 ‖ スカトロ","d":"Sadist","e":"6 bytes, máximo 5: acortar 1"}
+{"i":89,"jp":"清水","max":5,"k":"ui_rdb","c":"〈記録の反映について〉\nランキングボードへの記録反映は\nオン ‖ 日本ハム","d":"Shimizu","e":"7 bytes, máximo 5: acortar 2"}
+{"i":90,"jp":"満塁打率","max":11,"k":"ui_rdb","c":"盗塁を許した数。 ‖ 代打本塁打の歴代シーズン記録です。","g":[["打率","AVG"]],"d":"Bases Loaded AVG","e":"16 bytes, máximo 11: acortar 5"}
+{"i":91,"jp":"肩脱臼","max":8,"k":"ui_rdb","c":"勝利数、防御率、勝率、奪三振の投手四冠の達成記録です。 ‖ 現役ドラフトで退団","d":"Sh. Disloc","e":"10 bytes, máximo 8: acortar 2"}
+{"i":92,"jp":"中根","max":5,"k":"ui_rdb","c":"セネタース ‖ 原田","d":"Nakane","e":"6 bytes, máximo 5: acortar 1"}
+{"i":93,"jp":"原田","max":5,"k":"ui_rdb","c":"中根 ‖ アトムズ","d":"Harada","e":"6 bytes, máximo 5: acortar 1"}
+{"i":94,"jp":"土橋","max":5,"k":"ui_rdb","c":"アトムズ ‖ シュリッター","d":"Tsuchihashi","e":"11 bytes, máximo 5: acortar 6"}
+{"i":95,"jp":"一方、","max":8,"k":"ui_rdb","c":"チームから離れた場合 ‖ １軍で固定したい選手には１軍ロックを","d":"However, ","e":"9 bytes, máximo 8: acortar 1"}
+{"i":96,"jp":"シーズン９０勝達成","max":26,"k":"ui_rdb","c":"COMチームの予備投票を行います。 ‖ シーズン１００勝達成","d":"Reached 90 Wins in a Season","e":"27 bytes, máximo 26: acortar 1"}
+{"i":97,"jp":"友田","max":5,"k":"ui_rdb","c":"連続試合打点１４を達成 ‖ 小木","d":"Tomoda","e":"6 bytes, máximo 5: acortar 1"}
+{"i":98,"jp":"がウリの","max":11,"k":"ui_rdb","c":"ランク特殊能力の練習効果がアップします。 ‖ 右腕。","d":"known for his","e":"13 bytes, máximo 11: acortar 2"}
+{"i":99,"jp":"素質◎","max":8,"k":"ui_rdb","c":"高校時代には夏の全国大会でベスト４入りした経験を持つ。 ‖ サイドスローが向いています。","d":"Talent ++","e":"9 bytes, máximo 8: acortar 1"}
+{"i":100,"jp":"カーブ方向強化","max":20,"k":"ui_rdb","c":"主な獲得タイトルなど ‖ ストレート方向習得","g":[["カーブ","Curve"]],"d":"Curve Direction Boost","e":"21 bytes, máximo 20: acortar 1"}
