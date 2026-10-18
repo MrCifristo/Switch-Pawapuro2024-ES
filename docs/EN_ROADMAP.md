@@ -1,6 +1,6 @@
 # Roadmap — Traducción al inglés de Pawapuro 2024-2025
 > Plan por fases · Proyecto personal de Milton
-> Estado: F0–F2 cerradas · F3 en revisión (glosario y guía listos, falta aprobación) · Actualizado: octubre 2026
+> Estado: F0–F3 cerradas (2026-10-17) · F4 siguiente · Actualizado: octubre 2026
 
 ## 1. Contexto
 
@@ -100,6 +100,10 @@ Las coordenadas `ent_fpos` de las escenas son de la v1.8.0: no sirven para empar
    abreviaturas permitidas en menús, cómo acortar.
 
 **Cierre:** glosario revisado por Milton antes de la traducción masiva.
+
+**Resultado (2026-10-17):** cerrada. Milton revisó las 668 entradas en una página de revisión
+(artifact): 666 aprobadas, 2 ajustadas (`粘り打ち` → *Tough Out*; protagonista por defecto
+`パワプロ` → *Pijudo*, la marca sigue *Pawapuro*). Voz de personajes: propuesta, se ajusta en F4.
 
 ### F4 — Pipeline de traducción masiva
 

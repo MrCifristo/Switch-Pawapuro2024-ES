@@ -2,527 +2,528 @@
 # jp: nombre en el juego · en: nombre completo · en_short: cabe en el slot propio (bytes ≤ max_bytes)
 # Fuente de la lista: tablas de punteros del main 1.15.0 + patrones 「X」を習得/のコツ/経験値.
 # source=claude: propuesta pendiente de revisión de Milton. Honoríficos y nombres propios se conservan.
+# Revisado por Milton el 2026-10-17 (página de revisión): source=milton aprobado; milton-edit = cambiado tras su revisión.
 jp	en	en_short	max_bytes	category	freq	ko	source
-弾道	Trajectory	Traj	5	stat	56	탄도	claude
-ミート	Contact	Contact	8	stat	313	미트	claude
-パワー	Power	Power	8	stat	500	파워	claude
-走力	Speed	Speed	5	stat	199	주력	claude
-肩力	Arm Strength	Arm	5	stat	160	견력	claude
-守備力	Fielding	Fielding	8	stat	193	수비력	claude
-捕球	Catching	Catch	5	stat	211	포구	claude
-サブポジ捕手	Sub-Position C	Sub-Position C		position	2	서브포지포	claude
-サブポジ一塁	Sub-Position 1B	Sub-Position 1B	17	position	3	서브포지1루	claude
-サブポジ二塁	Sub-Position 2B	Sub-Position 2B	17	position	3	서브포지2루	claude
-サブポジ三塁	Sub-Position 3B	Sub-Position 3B	17	position	3	서브포지3루	claude
-サブポジ遊撃	Sub-Position SS	Sub-Position SS		position	3	서브포지유	claude
-サブポジ外野	Sub-Position OF	Sub-Position OF		position	3	서브포지외	claude
-球速	Velocity	Velo	5	stat	274	구속	claude
-チャンス	Clutch	Clutch	11	batter	372	찬스	claude
-対左投手	vs. Lefty Pitchers	vs LHP	11	batter	51	대좌투수	claude
-盗塁	Stealing	Steal	5	batter	492	도루	claude
-走塁	Baserunning	Run	5	batter	236	주루	claude
-送球	Throwing	Throw	5	batter	223	송구	claude
-ケガしにくさ	Durability	Durability	17	common	38	부상강인도	claude
-キャッチャー	Catcher Lead	Catcher Lead	17	batter	122	포수	claude
-アベレージヒッター	Average Hitter	Average Hitter	26	batter	20	어베리지히터	claude
-パワーヒッター	Power Hitter	Power Hitter	20	batter	30	파워히터	claude
-プルヒッター	Pull Hitter	Pull Hitter		batter	28	풀히터	claude
-広角打法	Spray Hitter	Spray Hit	11	batter	33	광각타법	claude
-内野安打○	Infield Hit +	Infield Hit +	14	batter	17	내야안타○	claude
-流し打ち	Opposite Field	Oppo Field	11	batter	62	밀어치기	claude
-固め打ち	Multi-Hit	Multi-Hit		batter	17	몰아치기	claude
-粘り打ち	Grinder	Grinder		batter	19	끈기타법	claude
-悪球打ち	Bad-Ball Hitter	Bad-Ball	11	batter	17	악구타법	claude
-意外性	Surprise Power	Surprise	8	batter	22	의외성	claude
-バント○	Bunt +	Bunt +	11	batter	20	번트○	claude
-バント職人	Bunt Master	Bunt Master	14	batter	20	번트장인	claude
-初球○	First Pitch +	1st Pit+	8	batter	14	초구○	claude
-代打○	Pinch Hitter +	PH +	8	batter	15	대타○	claude
-チャンスメーカー	Table Setter	Table Setter	23	batter	22	찬스메이커	claude
-ヘッドスライディング	Headfirst Slide	Headfirst Slide	29	batter	23	헤드슬라이딩	claude
-ホーム突入	Home Plate Rush	Home Rush	14	batter	16	홈돌입	claude
-満塁男	Bases-Loaded Man	Bases Lo	8	batter	33	만루남	claude
-サヨナラ男	Walk-Off Man	Walk-Off Man		batter	32	끝내기사	claude
-逆境○	Adversity +	Adverse+	8	batter	18	역경○	claude
-ハイボールヒッター	High-Ball Hitter	High-Ball Hitter	26	batter	23	하이볼히터	claude
-ローボールヒッター	Low-Ball Hitter	Low-Ball Hitter	26	batter	23	로우볼히터	claude
-対エース○	vs. Ace +	vs. Ace +		batter	16	대에이스○	claude
-ムード○	Mood Maker	Mood Maker	11	batter	19	무드○	claude
-ムード×消す	Remove Bad Mood	Remove Bad Mood		item	1	분위기×지	claude
-威圧感	Intimidation	Intimid.	8	common	59	위압감	claude
-レーザービーム	Laser Beam	Laser Beam	20	batter	28	레이저빔	claude
-守備職人	Defensive Wizard	Def Wizard	11	batter	32	수비장인	claude
-高速チャージ	Quick Charge	Quick Charge	17	batter	16	고속차지	claude
-ホーム死守	Plate Blocker	Plate Blocker	14	batter	17	홈사수	claude
-プレッシャーラン	Pressure Run	Pressure Run	23	batter	17	프레셔런	claude
-いぶし銀	Unsung Hero	Unsung Hero	11	batter	23	숨은명수	claude
-三振消す	Remove Strikeouts	Remove Strikeouts		item	1	삼진삭	claude
-併殺消す	Remove Double Plays	Remove Double Plays		item	1	병살삭	claude
-エラー消す	Remove Errors	Remove Errors		item	1	에러지우	claude
-かく乱	Disruption	Disrupt	8	batter	21	교란	claude
-インコースヒッター	Inside Hitter	Inside Hitter	26	batter	25	인코스히터	claude
-アウトコースヒッター	Outside Hitter	Outside Hitter	29	batter	25	아웃코스히터	claude
-対変化球○	vs. Breaking Ball +	vs Breaking+	14	batter	17	대변화구○	claude
-ダメ押し	Insurance Run	Insurance	11	batter	20	쐐기타	claude
-国際大会○	International +	Intl +	14	common	7	국제대회○	claude
-ラインドライブ	Line Drive	Line Drive	20	batter	24	라인드라이브	claude
-カット打ち	Foul Off	Foul Off	14	batter	15	커트타법	claude
-決勝打	Go-Ahead Hit	Go-Ahead	8	batter	30	결승타	claude
-マルチ弾	Multi-Homer	Multi-Homer		batter	13	멀티포	claude
-リベンジ	Revenge	Revenge	11	batter	51	리벤지	claude
-窮地○	Two-Strike +	2-Strk+	8	batter	13	궁지○	claude
-対ストレート○	vs. Fastball +	vs. Fastball +	20	batter	15	직구대응○	claude
-勝負師	Gambler	Gambler	8	batter	18	승부사	claude
-左腕キラー	Lefty Killer	Lefty Killer	14	batter	13	좌완킬러	claude
-芸術的流し打ち	Artistic Opposite	Artistic Opposite		gold	13	예술적밀어치기	claude
-魔術師	Magician	Magician	8	gold	12	마술사	claude
-伝説のサヨナラ男	Legendary Walk-Off	Legendary Walk-Off		gold	12	전설의끝내기맨	claude
-安打製造機	Hit Machine	Hit Machine	14	gold	29	안타제조기	claude
-アーチスト	Artist	Artist	14	gold	28	아티스트	claude
-恐怖の満塁男	Fearsome Slammer	Fearsome Slammer		gold	12	공포의만루맨	claude
-代打の神様	God of Pinch Hitting	PH God	14	gold	13	대타의신	claude
-扇風機	Windmill	Windmill	8	batter	11	선풍기	claude
-一球入魂	One-Pitch Focus	1-Pit Focus	11	gold	11	일구입혼	claude
-重戦車	Heavy Tank	Hvy Tank	8	gold	12	중전차	claude
-高速ベースラン	High-Speed Runner	High-Speed Runner	20	gold	12	고속베이스런	claude
-気迫ヘッド	Fiery Headfirst	Fiery Dive	14	gold	12	기백헤드	claude
-電光石火	Lightning Fast	Lightning	11	gold	13	전광석화	claude
-ストライク送球	Strike Throw	Strike Throw		gold	14	스트라이크송구	claude
-鉄の壁	Iron Wall	Iron Wl	8	gold	10	철의벽	claude
-鉄人	Iron Man	IronM	5	gold	33	철인	claude
-切り込み隊長	Leadoff Captain	Leadoff Captain	17	gold	19	돌격대장	claude
-高速レーザー	Speed Laser	Speed Laser	17	gold	12	고속레이저	claude
-球界の頭脳	Baseball Brain	Baseball Brain		gold	12	야구두뇌	claude
-ささやき戦術	Whisper Tactics	Whisper Tactics	17	gold	18	속삭임전술	claude
-火事場の馬鹿力	Clutch Strength	Clutch Strength		gold	17	위기의괴력	claude
-大番狂わせ	Upset	Upset	14	gold	18	대이변	claude
-広角砲	Spray Cannon	Spray Gn	8	gold	23	광각포	claude
-バズーカ送球	Bazooka Throw	Bazooka Throw	17	gold	18	바주카송구	claude
-メッタ打ち	Hit Barrage	Hit Barrage	14	gold	16	무차별타	claude
-ロケットスタート	Rocket Start	Rocket Start	23	gold	17	로켓스타트	claude
-高球必打	High-Ball Slayer	High Slayer	11	gold	19	고구필타	claude
-低球必打	Low-Ball Slayer	Low Slayer	11	gold	19	저구필타	claude
-内角必打	Inside Slayer	In Slayer	11	gold	19	몸쪽필타	claude
-外角必打	Outside Slayer	Out Slayer	11	gold	19	바깥필타	claude
-精神的支柱	Pillar of Strength	Team Pillar	14	gold	17	정신적지주	claude
-エースキラー	Ace Killer	Ace Killer	17	gold	19	에이스킬러	claude
-引っ張り屋	Pull Master	Pull Master		gold	24	당겨치기왕	claude
-トリックスター	Trickster	Trickster	20	gold	22	트릭스터	claude
-逆襲	Counterattack	Rally	5	gold	22	역습	claude
-ヒートアップ	Heat Up	Heat Up	17	gold	18	히트업	claude
-渾身の決勝打	Mighty Go-Ahead	Mighty Go-Ahead		gold	11	혼신의결승타	claude
-コントロール	Control	Control	17	stat	284	컨트롤	claude
-スタミナ	Stamina	Stamina	11	stat	271	스태미나	claude
-ツーシームファスト	Two-Seam Fastball	Two-Seam Fastball	26	pitch	15	투심패스트볼	claude
-ムービングファスト	Moving Fastball	Moving Fastball	26	pitch	21	무빙패스트볼	claude
-超スローボール	Eephus	Eephus	20	pitch	16	초슬로볼	claude
-スライダー	Slider	Slider	14	pitch	176	슬라이더	claude
-Ｈスライダー	H-Slider	H-Slider	17	pitch	17	H슬라이더	claude
-カットボール	Cutter	Cutter	17	pitch	37	커터볼	claude
-（第２球種）スライダー	(2nd) Slider	(2nd) Slider	32	pitch	1	（제2구종）슬라이더	claude
-（第２球種）Ｈスライダー	(2nd) H-Slider	(2nd) H-Slider	35	pitch	1	（제2구종）Ｈ슬라이더	claude
-（第２球種）カットボール	(2nd) Cutter	(2nd) Cutter	35	pitch	1	（제2구종）커트볼	claude
-カーブ	Curve	Curve	8	pitch	197	커브	claude
-スローカーブ	Slow Curve	Slow Curve	17	pitch	26	슬로우커브	claude
-ドロップ	Drop	Drop	11	pitch	48	드롭	claude
-Ｄカーブ	D-Curve	D-Curve	11	pitch	2	D커브	claude
-スラーブ	Slurve	Slurve	11	pitch	32	슬러브	claude
-ナックルカーブ	Knuckle Curve	Knuckle Curve	20	pitch	20	너클커브	claude
-パワーカーブ	Power Curve	Power Curve	17	pitch	24	파워커브	claude
-（第２球種）カーブ	(2nd) Curve	(2nd) Curve	26	pitch	1	（제2구종）커브	claude
-（第２球種）スローカーブ	(2nd) Slow Curve	(2nd) Slow Curve	35	pitch	1	（제2구종）슬로우커브	claude
-（第２球種）ドロップ	(2nd) Drop	(2nd) Drop	29	pitch	1	（제2구종）드롭	claude
-（第２球種）Ｄカーブ	(2nd) D-Curve	(2nd) D-Curve	29	pitch	1	（제2구종）Ｄ커브	claude
-（第２球種）スラーブ	(2nd) Slurve	(2nd) Slurve	29	pitch	1	（제2구종）슬러브	claude
-（第２球種）ナックルカーブ	(2nd) Knuckle Curve	(2nd) Knuckle Curve	38	pitch	1	（제2구종）너클커브	claude
-（第２球種）パワーカーブ	(2nd) Power Curve	(2nd) Power Curve	35	pitch	1	（제2구종）파워커브	claude
-フォーク	Forkball	Forkball	11	pitch	120	포크	claude
-パーム	Palmball	Palmball	8	pitch	21	팜	claude
-チェンジアップ	Changeup	Changeup	20	pitch	27	체인지업	claude
-Ｖスライダー	V-Slider	V-Slider	17	pitch	17	V슬라이더	claude
-ナックル	Knuckleball	Knuckleball	11	pitch	45	너클	claude
-ＳＦＦ	SFF	SFF		pitch	16		claude
-（第２球種）フォーク	(2nd) Forkball	(2nd) Forkball	29	pitch	1	（제2구종）포크	claude
-（第２球種）パーム	(2nd) Palmball	(2nd) Palmball	26	pitch	1	（제2구종）팜	claude
-（第２球種）チェンジアップ	(2nd) Changeup	(2nd) Changeup	38	pitch	1	（제2구종）체인지업	claude
-（第２球種）Ｖスライダー	(2nd) V-Slider	(2nd) V-Slider	35	pitch	1	（제2구종）Ｖ슬라이더	claude
-（第２球種）ナックル	(2nd) Knuckleball	(2nd) Knuckleball	29	pitch	2	（제2구종）너클	claude
-（第２球種）ＳＦＦ	(2nd) SFF	(2nd) SFF	26	pitch	1	(제2구종)SFF	claude
-スクリュー	Screwball	Screwball	14	pitch	25	스크루	claude
-シンカー	Sinker	Sinker	11	pitch	110	싱커	claude
-Ｈシンカー	H-Sinker	H-Sinker	14	pitch	17	H싱커	claude
-サークルチェンジ	Circle Change	Circle Change	23	pitch	24	서클체인지	claude
-（第２球種）スクリュー	(2nd) Screwball	(2nd) Screwball	32	pitch	1	（제2구종）스크루	claude
-（第２球種）シンカー	(2nd) Sinker	(2nd) Sinker	29	pitch	1	（제2구종）싱커	claude
-（第２球種）Ｈシンカー	(2nd) H-Sinker	(2nd) H-Sinker	32	pitch	1	（제2구종）Ｈ싱커	claude
-（第２球種）サークルチェンジ	(2nd) Circle Change	(2nd) Circle Change	41	pitch	1	（제2구종）서클체인지	claude
-シュート	Shuuto	Shuuto	11	pitch	154	슈트	claude
-Ｈシュート	H-Shuuto	H-Shuuto	14	pitch	17	H슈트	claude
-シンキングツーシーム	Sinking Two-Seam	Sinking Two-Seam	29	pitch	18	싱킹 투심	claude
-（第２球種）シュート	(2nd) Shuuto	(2nd) Shuuto	29	pitch	1	（제2구종）슈트	claude
-（第２球種）Ｈシュート	(2nd) H-Shuuto	(2nd) H-Shuuto	32	pitch	1	（제2구종）Ｈ슈트	claude
-（第２球種）シンキングツーシーム	(2nd) Sinking Two-Seam	(2nd) Sinking Two-Seam	47	pitch	1	（제2구종）싱킹투심	claude
-ストレート	Fastball	Fastball	14	pitch	434	직구	claude
-新球種	New Pitch	New Pit	8	pitch	60	새구종	claude
-ライジング系	Rising Type	Rising Type	17	pitch	2	라이징계열	claude
-新球種（スロット１）	New Pitch (Slot 1)	New Pitch (Slot 1)	29	pitch	1	신구종（슬롯1）	claude
-新球種（スロット２）	New Pitch (Slot 2)	New Pitch (Slot 2)	29	pitch	1	신구종（슬롯2）	claude
-新球種（スロット３）	New Pitch (Slot 3)	New Pitch (Slot 3)	29	pitch	1	신구종（슬롯3）	claude
-新球種（スロット４）	New Pitch (Slot 4)	New Pitch (Slot 4)	29	pitch	1	신구종（슬롯4）	claude
-新球種（スロット５）	New Pitch (Slot 5)	New Pitch (Slot 5)	29	pitch	1	신구종（슬롯5）	claude
-新球種（スロット６）	New Pitch (Slot 6)	New Pitch (Slot 6)	29	pitch	1	신구종（슬롯6）	claude
-先発適性	Starter Aptitude	SP Apt	11	pitcher	16	선발적성	claude
-中継ぎ適性	Reliever Aptitude	Reliever Aptitude		pitcher	15	중간계투	claude
-抑え適性	Closer Aptitude	Closer Aptitude		pitcher	16	마무리	claude
-打たれ強さ	Resilience	Resilience		pitcher	40	피안타내성	claude
-対ピンチ	Pinch Pitching	Pinch Pitching		pitcher	37	위기대응	claude
-対左打者	vs. Lefty Batters	vs LHB	11	pitcher	46	대좌타자	claude
-ノビ	Hop	Hop	5	pitcher	94	볼끝	claude
-クイック	Quick Delivery	Quick	11	pitcher	65	퀵모션	claude
-回復	Recovery	Recov	5	pitcher	194	회복	claude
-キレ○	Sharpness +	Sharp +	8	pitcher	19	예리○	claude
-打球反応○	Reaction +	Reaction +	14	pitcher	15	타구반응○	claude
-牽制○	Pickoff +	Pickoff+	8	pitcher	15	견제○	claude
-緩急○	Change of Pace +	Pace +	8	pitcher	15	완급○	claude
-ポーカーフェイス	Poker Face	Poker Face	23	pitcher	21	포커페이스	claude
-闘志	Fighting Spirit	Fight	5	pitcher	56	투지	claude
-低め○	Low Pitches +	Low Pitches +		pitcher	19	저구○	claude
-重い球	Heavy Ball	Heavy Ball		pitcher	31	묵직구	claude
-軽い球消す	Remove Light Ball	Remove Light Ball		item	1	가벼운공	claude
-尻上がり	Late Bloomer	Late Bloomer		pitcher	21	후반상승	claude
-根性○	Guts +	Guts +	8	pitcher	15	근성○	claude
-リリース○	Release +	Release +	14	pitcher	14	릴리스○	claude
-球持ち○	Ball Hold +	Ball Hold +		pitcher	14	볼유지○	claude
-奪三振	Strikeout Artist	K Artist	8	pitcher	241	탈삼진	claude
-ジャイロボール	Gyroball	Gyroball	20	pitcher	21	자이로볼	claude
-逃げ球	Escape Ball	Escape	8	pitcher	20	도피구	claude
-一発消す	Remove Gopher Ball	Remove Gopher Ball		item	1	한방지	claude
-勝ち運	Win Luck	Win Luck	8	pitcher	17	승운	claude
-負け運消す	Remove Loss Luck	Remove Loss Luck		item	1	패배운제	claude
-対強打者○	vs. Slugger +	vs. Slugger +	14	pitcher	16	강타전○	claude
-クロスファイヤー	Crossfire	Crossfire	23	pitcher	25	크로스파이어	claude
-四球消す	Remove Walks	Remove Walks		item	1	볼넷삭	claude
-短気消す	Remove Short Temper	Remove Short Temper		item	1	급한성	claude
-寸前×消す	Remove Choke	Remove Choke		item	1	직전×지우	claude
-スロースターター消す	Remove Slow Starter	Remove Slow Starter	29	item	1	슬로스타터제거	claude
-力配分	Pacing	Pacing	8	pitcher	11	힘배분	claude
-抜け球消す	Remove Hanging Ball	Remove Hanging Ball		item	1	빠진공지	claude
-乱調消す	Remove Wildness	Remove Wildness		item	1	난조제	claude
-緊急登板○	Emergency Relief +	Emergency +	14	pitcher	16	긴급등판○	claude
-球速安定	Steady Velocity	Steady Velo	11	pitcher	18	구속안정	claude
-内角攻め	Pound Inside	Pound Inside		pitcher	29	몸쪽공략	claude
-回またぎ○	Multi-Inning +	Multi-Inning +		pitcher	18	연투○	claude
-対ランナー×消す	Remove vs. Runner -	Remove vs. Runner -	22	item	1	주자대응×삭제	claude
-真っスラ	Natural Cutter	Nat Cutter	11	pitcher	19	직슬라	claude
-ナチュラルシュート	Natural Shuuto	Natural Shuuto	26	pitcher	18	내추럴슈트	claude
-フライボールピッチャー	Fly-Ball Pitcher	Fly-Ball Pitcher	32	pitcher	17	플라이볼피처	claude
-立ち上がり○	Strong Start	Strong Start	17	pitcher	16	초반안정○	claude
-荒れ球	Erratic Ball	Erratic Ball		pitcher	14	난폭구	claude
-投打躍動	Two-Way Dynamo	Two-Way	11	gold	29	투타약동	claude
-全開	Full Throttle	Full!	5	pitcher	22	만개	claude
-要所○	Clutch Pitching	Clutch+	8	pitcher	12	요소○	claude
-ゴロピッチャー	Ground-Ball Pitcher	Ground-Ball Pitcher	20	pitcher	16	땅볼피처	claude
-対ランナー○	vs. Runner +	vs. Runner +	17	pitcher	13	주자대응○	claude
-怪童	Prodigy	Prdgy	5	gold	20	괴동	claude
-驚異の切れ味	Amazing Sharpness	Amazing Sharpness	17	gold	13	경이적예리함	claude
-不屈の魂	Indomitable Soul	Indomitable Soul		gold	16	불굴의혼	claude
-ガラスのハート	Glass Heart	Glass Heart	20	pitcher	11	유리멘탈	claude
-左キラー	Lefty Killer	Lefty Killer		gold	26	좌완킬러	claude
-強心臓	Lion Heart	Lion Hrt	8	gold	18	강심장	claude
-ノミの心臓	Flea Heart	Flea Heart		pitcher	12	벼룩심장	claude
-走者釘付	Runner Pin	Runner Pin	11	gold	15	주자속박	claude
-怪物球威	Monster Stuff	Monster	11	gold	17	괴물구위	claude
-ドクターＫ	Doctor K	Doctor K	14	gold	15	닥터K	claude
-変幻自在	Shapeshifter	Shapeshift	11	gold	17	변환자재	claude
-本塁打厳禁	No Homers	No Homers	14	gold	19	홈런엄금	claude
-精密機械	Precision Machine	Precision	11	gold	20	정밀기계	claude
-鉄腕	Iron Arm	IronA	5	gold	26	철완	claude
-ガソリンタンク	Gas Tank	Gas Tank	20	gold	16	가솔린탱크	claude
-ハイスピンジャイロ	High-Spin Gyro	High-Spin Gyro	26	gold	16	하이스핀자이로	claude
-勝利の星	Winning Star	Winning Star		gold	14	승리의별	claude
-ド根性	True Grit	Tru Grit	8	gold	18	왕근성	claude
-終盤力	Late Power	LatePwr	8	gold	14	종반력	claude
-内角無双	Inside Dominance	Inside King	11	gold	18	몸쪽무쌍	claude
-主砲キラー	Slugger Killer	Slugger Killer	14	gold	19	주포킬러	claude
-ギアチェンジ	Gear Change	Gear Change	17	gold	19	기어체인지	claude
-トップギア	Top Gear	Top Gear	14	gold	16	톱기어	claude
-闘魂	Fighting Soul	Soul	5	gold	19	투혼	claude
-ディレイドアーム	Delayed Arm	Delayed Arm	23	gold	14	딜레이드암	claude
-クロスキャノン	Cross Cannon	Cross Cannon	20	gold	14	크로스캐논	claude
-暴れ球	Wild Ball	Wild Bl	8	pitcher	14	난동구	claude
-超投打躍動	Super Two-Way Dynamo	Super 2-Way	14	gold	14	초투타약동	claude
-完全燃焼	Burn It All	Burn It All	11	gold	16	완전연소	claude
-人気者	Fan Favorite	Fan Fav	8	common	25	인기남	claude
-強振多用	Swings Hard	Swings Hard	11	tendency	15	강타위주	claude
-ミート多用	Contact Swings	Contact Swings	14	tendency	15	미트위주	claude
-積極打法	Aggressive Hitting	Aggr Hit	11	tendency	18	적극타법	claude
-慎重打法	Patient Hitting	Patient Hit	11	tendency	15	신중타법	claude
-積極盗塁	Aggressive Stealing	Aggr Steal	11	tendency	14	적극도루	claude
-慎重盗塁	Careful Stealing	Safe Steal	11	tendency	14	신중도루	claude
-積極走塁	Aggressive Running	Aggr Run	11	tendency	13	적극주루	claude
-積極守備	Aggressive Defense	Aggr Def	11	tendency	13	적극수비	claude
-チームプレイ○	Team Player +	Team Player +	20	tendency	10	팀플레이○	claude
-チームプレイ×	Team Player -	Team Player -	19	tendency	11	팀플레이×	claude
-選球眼	Batting Eye	Eye	8	tendency	63	선구안	claude
-野手調子安定	Steady Form (Fielder)	Steady (F)	17	tendency	5	야수조자안정	claude
-野手調子極端	Streaky (Fielder)	Streaky (Fielder)	17	tendency	4	야수컨디션	claude
-速球中心	Fastball Focus	FB Focus	11	tendency	16	속구중심	claude
-変化球中心	Breaking Ball Focus	BB Focus	14	tendency	23	변화구중심	claude
-テンポ○	Good Tempo	Good Tempo	11	tendency	13	템포○	claude
-投球位置左	Mound Position Left	Mound Left	14	tendency	15	투구위치좌	claude
-投球位置右	Mound Position Right	Mound Right	14	tendency	15	투구위치우	claude
-投手調子安定	Steady Form (Pitcher)	Steady (P)	17	tendency	5	투수조절안정	claude
-投手調子極端	Streaky (Pitcher)	Streaky (Pitcher)	17	tendency	4	투수컨디션	claude
-フル出場	Plays Every Inning	Every Inn.	11	tendency	8	풀출장	claude
-調子極端	Streaky	Streaky	11	tendency	15	컨디션	claude
-調子安定	Steady Form	Steady Form	11	tendency	20	조자안정	claude
-軽い球	Light Ball	Light Ball		negative	12	경쾌구	claude
-一発	Gopher Ball	Gophr	5	negative	93	한방	claude
-寸前	Choke	Choke	5	negative	16	직전	claude
-四球	Walks	Walks	5	negative	104	사구	claude
-スロースターター	Slow Starter	Slow Starter	23	negative	13	슬로스타터	claude
-負け運	Loss Luck	Loss Luck		negative	12	패운	claude
-短気	Short Temper	Tempr	5	negative	15	다혈	claude
-抜け球	Hanging Ball	Hanging Ball		negative	8	빠짐구	claude
-乱調	Wildness	Wild	5	negative	12	난조	claude
-三振	Strikeouts	K's	5	negative	472	삼진	claude
-代打要員	Pinch Hitter	PH Role	11	role	8	대타요원	claude
-代走要員	Pinch Runner	PR Role	11	role	1	대주요원	claude
-守備要員	Defensive Sub	Def Sub	11	role	1	수비요원	claude
-途中交代	Mid-Game Sub	Mid Sub	11	role	1	도중교체	claude
-ムード×	Bad Mood	Bad Mood	10	negative	11	무드×	claude
-エラー	Errors	Errors	8	negative	85	에러	claude
-巨人キラー	Giants Killer	Giants Killer		team	7	요미우리	claude
-中日キラー	Dragons Killer	Dragons Killer		team	6	주니치킬	claude
-広島キラー	Carp Killer	Carp Killer		team	6	히로시마	claude
-ヤクルトキラー	Swallows Killer	Swallows Killer	20	team	5	야쿠르트킬러	claude
-ＤｅＮＡキラー	BayStars Killer	BayStars Killer	20	team	5	DeNA킬러	claude
-阪神キラー	Tigers Killer	Tigers Killer	14	team	6	한신킬러	claude
-楽天キラー	Eagles Killer	Eagles Killer		team	6	라쿠텐킬	claude
-ファイターズキラー	Fighters Killer	Fighters Killer	26	team	5	파이터스킬러	claude
-西武キラー	Lions Killer	Lions Killer		team	5	세이부킬	claude
-オリックスキラー	Buffaloes Killer	Buffaloes Killer	23	team	6	오릭스킬러	claude
-ロッテキラー	Marines Killer	Marines Killer	17	team	6	롯데킬러	claude
-ホークスキラー	Hawks Killer	Hawks Killer	20	team	6	호크스킬러	claude
-併殺	Double Plays	DP	5	negative	51	병살	claude
-春男	Spring Man	Sprng	5	common	7	춘맨	claude
-夏男	Summer Man	Summr	5	common	8	하맨	claude
-秋男	Autumn Man	Autmn	5	common	6	추맨	claude
-お祭り男	Festival Man	Festival Man		common	8	축제맨	claude
-おまかせ	Auto	Auto	14	usage	152	맡김	claude
-完投	Complete Game	CG	5	usage	69	완투	claude
-調子次第	Depends on Form	By Form	11	usage	3	컨디션	claude
-スタミナ限界	Until Tired	Until Tired		usage	2	스태미나한	claude
-スタミナ温存	Save Stamina	Save Stamina		usage	2	스태미나아	claude
-勝利投手	Winning Pitcher	Win Pitcher	11	usage	20	승리투수	claude
-守護神	Guardian	Guardian	8	usage	36	수호신	claude
-セーブ狙い	Save Hunter	Save Hunter		usage	3	세이브노	claude
-中継ぎエース	Ace Reliever	Ace Reliever		usage	9	중간계투에	claude
-リード時	When Leading	When Ahead	11	usage	4	리드시	claude
-接戦時	Close Games	Close	8	usage	4	접전시	claude
-ビハインドでも	Even When Behind	Even When Behind		usage	4	뒤진상황에서	claude
-敗戦処理	Mop-Up	Mop-Up	11	usage	3	패전처리	claude
-左のワンポイント	Lefty Specialist	Lefty Specialist	23	usage	1	좌완원포인트	claude
-絶倫	Tireless	Tirls	5	super	2	절륜	claude
-奪力	Strikeout Force	K-Frc	5	super	1	탈력	claude
-気迫	Fervor	Fervr	5	super	41	기백	claude
-闘気	Battle Aura	Aura	5	super	1	투기	claude
-剛球	Power Ball	PwrBl	5	super	12	강속	claude
-豪力	Mighty	Might	5	super	1	호력	claude
-呪縛	Curse	Curse	5	super	2	주박	claude
-神速	Godspeed	Godsp	5	super	1	신속	claude
-緊迫	Tension	Tense	5	super	6	긴박	claude
-援護	Run Support	Suppt	5	super	15	지원	claude
-寡黙	Silent	Quiet	5	super	6	과묵	claude
-弱気	Timid	Timid	5	super	13	소심	claude
-先発投手	Starting Pitcher	Starter	11	role	39	선발투수	claude
-先発中継ぎ	Swingman	Swingman		role	2	선발겸중	claude
-中継ぎ投手	Relief Pitcher	Relief Pitcher		role	13	중간계투	claude
-抑え投手	Closer	Closer		role	8	마무리	claude
-短く持つ	Choke Up	Choke Up		batter	2	짧게잡	claude
-国際大会×	International -	Intl -	13	common	9	국제대회×	claude
-オープナー	Opener	Opener	14	role	1	오프너	claude
-ショートスターター	Short Starter	Short Starter	26	role	2	쇼트스타터	claude
-休養	Rest	Rest	5	usage	16	휴양	claude
-対ランナー〇	vs. Runner +	vs. Runner +	17	pitcher	4	대주자○	claude
-対ランナー	vs. Runner	vs. Runner	14	pitcher	28	대주자	claude
-対ストレート〇	vs. Fastball +	vs. Fastball +	20	batter	5	대직구○	claude
-ストレートキラー	Fastball Killer	Fastball Killer	23	gold	4	직구킬러	claude
-おかわり	Seconds	Seconds	11	gold	10	리필	claude
-交流戦○	Interleague +	Interlg +	11	common	4	교류전○	claude
-交流戦×	Interleague -	Interlg -	10	common	1	교류전×	claude
-サンデー○	Sunday +	Sunday +	14	common	4	선데이○	claude
-サンデー×	Sunday -	Sunday -	13	common	1	선데이×	claude
-外国人○	vs. Imports +	vs Imprt +	11	common	2	외국인○	claude
-外国人×	vs. Imports -	vs Imprt-	10	common	1	외국인×	claude
-シリーズ男	Series Man	Series Man	14	common	2	시리즈맨	claude
-逆シリーズ男	Anti-Series Man	Anti-Series Man		common	1	역시리즈사	claude
-ホーム○	Home +	Home +	11	common	5	홈○	claude
-ホーム×	Home -	Home -	10	common	1	홈×	claude
-ビジター○	Road +	Road +	14	common	5	원정○	claude
-ビジター×	Road -	Road -	13	common	1	원정×	claude
-デイゲーム○	Day Game +	Day Game +	17	common	5	데이게임○	claude
-デイゲーム×	Day Game -	Day Game -	16	common	1	데이게임×	claude
-ナイトゲーム○	Night Game +	Night Game +	20	common	5	나이트게임○	claude
-ナイトゲーム×	Night Game -	Night Game -	19	common	1	나이트게임×	claude
-ドーム○	Dome +	Dome +	11	common	4	돔○	claude
-ドーム×	Dome -	Dome -	10	common	1	돔×	claude
-古巣に強い	Old Team +	Old Team +		common	1	전소속팀	claude
-古巣に弱い	Old Team -	Old Team -		common	1	전소속팀	claude
-ミスター２ラン	Mr. 2-Run	Mr. 2-Run	20	gold	3	미스터2런	claude
-ミスター３ラン	Mr. 3-Run	Mr. 3-Run	20	gold	4	미스터3런	claude
-Ｂｉｇ　Ｆｌｙ	Big Fly	Big Fly		gold	0		claude
-ＳＨＯ－ＴＩＭＥ	SHO-TIME	SHO-TIME		gold	0		claude
-対ピンチアップ	Pinch Pitching Up	Pinch Pitching Up	20	item	1	위기대응업	claude
-対左打者アップ	vs. Lefty Batters Up	vs. Lefty Batters Up	20	item	1	좌타자대응업	claude
-打たれ強さアップ	Resilience Up	Resilience Up	23	item	1	맷집업	claude
-ケガしにくさアップ	Durability Up	Durability Up	26	item	1	부상강인도UP	claude
-ノビアップ	Hop Up	Hop Up	14	item	1	구위업	claude
-クイックアップ	Quick Delivery Up	Quick Delivery Up	20	item	1	퀵모션업	claude
-回復アップ	Recovery Up	Recovery Up	14	item	1	회복업	claude
-軽い球削除	Remove Light Ball	Remove Light Ball		item	2	가벼운공	claude
-一発削除	Remove Gopher Ball	Rm Gopher	11	item	2	일발삭제	claude
-寸前削除	Remove Choke	Rm Choke	11	item	2	직전삭제	claude
-四球削除	Remove Walks	Rm Walks	11	item	2	사구삭제	claude
-スロースターター削除	Remove Slow Starter	Remove Slow Starter	29	item	2	슬로스타터삭제	claude
-負け運削除	Remove Loss Luck	Remove Loss Luck		item	2	패배운삭	claude
-短気削除	Remove Short Temper	Rm Temper	11	item	2	단기삭제	claude
-抜け球削除	Remove Hanging Ball	Remove Hanging Ball		item	2	빠진공삭	claude
-力配分削除	Remove Pacing	Remove Pacing	14	item	2	힘배분삭제	claude
-乱調削除	Remove Wildness	Rm Wild	11	item	2	난조삭제	claude
-チャンスアップ	Clutch Up	Clutch Up	20	item	1	찬스업	claude
-対左投手アップ	vs. Lefty Pitchers Up	vs LHP Up	20	item	1	좌투수대응업	claude
-キャッチャーアップ	Catcher Lead Up	Catcher Lead Up	26	item	1	포수업	claude
-盗塁アップ	Stealing Up	Stealing Up	14	item	1	도루업	claude
-走塁アップ	Baserunning Up	Baserunning Up	14	item	1	주루UP	claude
-送球アップ	Throwing Up	Throwing Up	14	item	1	송구업	claude
-三振削除	Remove Strikeouts	Rm K's	11	item	2	삼진삭제	claude
-ムード×削除	Remove Bad Mood	Remove Bad Mood		item	2	분위기×삭	claude
-エラー削除	Remove Errors	Remove Errors	14	item	2	에러삭제	claude
-チームプレイ×削除	Remove Team Player -	Remove Team Player -	25	item	1	팀플레이×삭제	claude
-併殺削除	Remove Double Plays	Rm DP	11	item	2	병살삭제	claude
-速球・変化球中心削除	Remove Pitch Focus	Remove Pitch Focus		item	1	직구・변화구중심삭	claude
-投手立ち位置削除	Remove Mound Position	Remove Mound Position	23	item	1	투수위치삭제	claude
-対ランナー削除	Remove vs. Runner	Remove vs. Runner	20	item	2	주자대응삭제	claude
-先発適性×	Starter Aptitude -	SP Apt -	13	pitcher	1	선발적성×	claude
-先発適性○	Starter Aptitude +	SP Apt +	14	pitcher	1	선발적성○	claude
-先発適性◎	Starter Aptitude ++	SP Apt ++	14	pitcher	1	선발적성◎	claude
-先発適性アップ	Starter Aptitude Up	Starter Aptitude Up	20	item	2	선발적성업	claude
-中継ぎ適性×	Reliever Aptitude -	Reliever Aptitude -		pitcher	1	중간계투적	claude
-中継ぎ適性○	Reliever Aptitude +	Reliever Aptitude +		pitcher	1	중계적성○	claude
-中継ぎ適性◎	Reliever Aptitude ++	Reliever Aptitude ++		pitcher	1	중계적성◎	claude
-中継ぎ適性アップ	Reliever Aptitude Up	Reliever Aptitude Up	23	item	2	중간계투적성업	claude
-抑え適性×	Closer Aptitude -	Closer Aptitude -		pitcher	1	마무리적	claude
-抑え適性○	Closer Aptitude +	Closer Aptitude +		pitcher	1	마감적성○	claude
-抑え適性◎	Closer Aptitude ++	Closer Aptitude ++		pitcher	1	마감적성◎	claude
-抑え適性アップ	Closer Aptitude Up	Closer Aptitude Up	20	item	2	마무리적성업	claude
-コーチ先発適性アップ	Coach: Starter Up	Coach: Starter Up	29	item	1	코치선발적성향상	claude
-コーチ中継ぎ適性アップ	Coach: Reliever Up	Coach: Reliever Up	32	item	1	코치중간계투적성향상	claude
-コーチ抑え適性アップ	Coach: Closer Up	Coach: Closer Up	29	item	1	코치마무리적성향상	claude
-弾道アップ	Trajectory Up	Trajectory Up	14	item	5	탄도업	claude
-コーチ弾道アップ	Coach: Trajectory Up	Coach: Trajectory Up	23	item	1	코치탄도향상	claude
-鉄仮面	Iron Mask	IronMask	8	legend	2	철가면	claude
-青い稲妻	Blue Lightning	Blue Lightning		legend	2	파란번	claude
-バックスクリーン男	Backscreen Man	Backscreen Man	26	legend	1	백스크린남자	claude
-牛若丸	Ushiwakamaru	Ushiwaka	8	legend	2	우시	claude
-ささやきやぶり	Whisper Breaker	Whisper Breaker	20	legend	1	속삭임파괴	claude
-ブンブン丸	Bunbunmaru	Bunbunmaru	14	legend	1	붕붕마루	claude
-スーパーカートリオ	Supercar Trio	Supercar Trio	26	legend	4	슈퍼카트리오	claude
-絶好調男	Mr. Hot Streak	Hot Streak	11	legend	3	절호조남	claude
-４月男	April Man	April	8	common	1	４월촉	claude
-５月男	May Man	May Man	8	common	1	5월남	claude
-６月男	June Man	June Man	8	common	1	6월남	claude
-７月男	July Man	July Man	8	common	1	7월의	claude
-８月男	August Man	August	8	common	1	8월의	claude
-９月男	September Man	Sept.	8	common	1	9월남	claude
-雨男	Rain Man	Rain	5	common	1	우천	claude
-伝説の夏男	Legendary Summer Man	Legendary Summer Man		legend	1	전설의여	claude
-伝説のお祭り男	Legendary Festival Man	Legendary Festival Man		legend	1	전설의분위기	claude
-シリーズ最強男	Series' Strongest Man	Series' Strongest Man		legend	1	시리즈최강의	claude
-屋外球場○	Outdoor Park +	Outdoor Park +	14	common	1	실외구장○	claude
-屋外球場×	Outdoor Park -	Outdoor -	13	common	1	실외구장×	claude
-ストレート○	Fastball +	Fastball +	17	common	16	직구○	claude
-ストレート×	Fastball -	Fastball -	16	common	1	직구×	claude
-変化球○	Breaking Ball +	Breaking +	11	common	19	변화구○	claude
-変化球×	Breaking Ball -	Breaking -	10	common	1	변화구×	claude
-先頭打者○	Leadoff Batter +	Leadoff +	14	common	1	선두타자○	claude
-先頭打者×	Leadoff Batter -	Leadoff -	13	common	1	선두타자×	claude
-初対決○	First Meeting +	1st Meet +	11	common	1	첫대결○	claude
-初対決×	First Meeting -	1st Meet-	10	common	1	첫대결×	claude
-アベック砲	Twin Cannons	Twin Cannons	14	legend	2	커플포	claude
-最強アベック砲	Ultimate Twin Cannons	Best Twin Cannons	20	legend	1	최강커플포	claude
-打撲	Bruise	Bump	5	injury	4	멍	claude
-突き指	Jammed Finger	Jammed Finger		injury	1	지삠	claude
-筋肉痛	Muscle Soreness	Soreness	8	injury	9	근육통	claude
-肉離れ	Muscle Strain	Muscle Strain		injury	1	근파열	claude
-ねんざ	Sprain	Sprain	8	injury	3	염좌	claude
-肘痛	Elbow Pain	Elbow	5	injury	1	주통	claude
-肩痛	Shoulder Pain	Shldr	5	injury	1	견통	claude
-脇腹痛	Side Strain	Side	8	injury	1	협복통	claude
-腰痛	Back Pain	Back	5	injury	2	요통	claude
-リュウマチ	Rheumatism	Rheumatism	14	injury	1	류머티즘	claude
-ぎっくり腰	Back Spasm	Back Spasm	14	injury	1	허리삐끗	claude
-頬骨骨折	Cheekbone Fracture	Cheek Frac.	11	injury	1	협골골절	claude
-鎖骨骨折	Collarbone Fracture	Clvcl Frac.	11	injury	1	쇄골골절	claude
-ヒザ靭帯断裂	Torn Knee Ligament	Torn Knee Ligament		injury	1	무릎인대파	claude
-アキレス腱痛	Achilles Pain	Achilles Pain		injury	1	아킬레스건통	claude
-アキレス腱断裂	Torn Achilles	Torn Achilles		injury	2	아킬레스건파열	claude
-寸前消す	Remove Choke	Remove Choke		item	1	직전지	claude
-代打起用○	Pinch-Hit Use +	PH Use +	14	manager	1	대타기용○	claude
-代打起用◎	Pinch-Hit Use ++	PH Use ++	14	manager	1	대타기용◎	claude
-投手起用○	Pitcher Use +	Pitcher Use +	14	manager	1	투수기용○	claude
-バント指示○	Bunt Calls +	Bunt Calls +	17	manager	1	번트지시○	claude
-バント指示◎	Bunt Calls ++	Bunt Calls ++	17	manager	1	번트지시◎	claude
-盗塁指示○	Steal Calls +	Steal Calls +	14	manager	1	도루지시○	claude
-盗塁指示◎	Steal Calls ++	Steal Calls ++	14	manager	1	도루지시◎	claude
-バント警戒	Bunt Alert	Bunt Alert	14	manager	4	번트경계	claude
-盗塁警戒	Steal Alert	Steal Alert	11	manager	2	도루경계	claude
-流線型打線	Streamlined Lineup	Stream Lineup	14	manager	2	유선형타선	claude
-必勝リレー	Winning Relay	Winning Relay		manager	6	필승릴레	claude
-情熱	Passion	Passn	5	manager	29	정열	claude
-気合	Spirit	Spirt	5	manager	245	기합	claude
-ID野球	ID Baseball	ID Ball	7	manager	4	ID야구	claude
-スモールベースボール	Small Ball	Small Ball	29	manager	2	스몰베이스볼	claude
-ビッグベースボール	Big Ball	Big Ball	26	manager	2	빅베이스볼	claude
-奪三振ショー	Strikeout Show	Strikeout Show	17	manager	4	탈삼진쇼	claude
-激励	Encourage	Cheer	5	manager	18	격려	claude
-抜擢	Promote	Promo	5	manager	4	발탁	claude
-ベテラン起用	Use Veterans	Use Veterans	17	manager	2	베테랑기용	claude
-ミラクル	Miracle	Miracle	11	manager	32	미라클	claude
-積極采配	Aggressive Managing	Aggr Manage	11	manager	1	적극붉핼	claude
-慎重采配	Careful Managing	Safe Manage	11	manager	1	신중붉핼	claude
-一発多用	Swing for the Fences	Swing Big	11	manager	1	한방다용	claude
-サイン多用	Lots of Signs	Lots of Signs	14	manager	1	사인다용	claude
-あばたボール	Abata Ball	Abata Ball		original-pitch	3		claude
-エクスカリバー	Excalibur	Excalibur	20	original-pitch	6	엑스칼리버	claude
-エモボール	Emo Ball	Emo Ball	14	original-pitch	6	에모볼	claude
-カイザーライジング	Kaiser Rising	Kaiser Rising	26	original-pitch	7	카이저 라이징	claude
-カミソリシュート	Razor Shuuto	Razor Shuuto	23	original-pitch	7	카미소리슈트	claude
-クレッセントムーン	Crescent Moon	Crescent Moon	26	original-pitch	8	크레센트 문	claude
-コントロール＆スタミナ	Control & Stamina	Control & Stamina		item	2		claude
-コントロール＆スタミナ＆球速	Control & Stamina & Velocity	Control & Stamina & Velocity		item	1		claude
-シンカー（スクリュー）	Sinker (Screwball)	Sinker (Screwball)		pitch	2		claude
-スイーパー	Sweeper	Sweeper	14	pitch	5	스위퍼	claude
-スタードライブ	Star Drive	Star Drive	20	original-pitch	4	스타 드라이브	claude
-ドクターK	Doctor K	Doctor K		gold	10		claude
-ドロップカーブ	Drop Curve	Drop Curve	20	pitch	20	드롭커브	claude
-フォトンブレイザー	Photon Blazer	Photon Blazer	26	original-pitch	4	포톤블레이저	claude
-ブレッドシュート	Bread Shuuto	Bread Shuuto	23	original-pitch	4	브레드슈트	claude
-マリンボール	Marine Ball	Marine Ball	17	original-pitch	27	마린볼	claude
-ミラージュナックル	Mirage Knuckle	Mirage Knuckle	26	original-pitch	5	미라지너클	claude
-ミート＆パワー	Contact & Power	Contact & Power		item	2		claude
-ミート＆パワー＆弾道	Contact & Power & Trajectory	Contact & Power & Trajectory		item	1		claude
-ヨシボール	Yoshi Ball	Yoshi Ball	14	original-pitch	7	요시볼	claude
-ヨネボール	Yone Ball	Yone Ball	14	original-pitch	6	요네볼	claude
-ランブルフォール	Rumble Fall	Rumble Fall	23	original-pitch	6	럼블폴	claude
-変化球	Breaking Ball	Breaking	8	pitch	715	변화구	claude
-天使降臨	Angel's Descent	Angel Dscnt	11	original-pitch	6	천사강림	claude
-威圧感（野手）	Intimidation (Fielder)	Intimid. (F)	20	common	3	위압감(야수)	claude
-守備力＆捕球	Fielding & Catching	Fielding & Catching		item	2		claude
-守備力＆捕球＆肩力	Fielding & Catching & Arm	Fielding & Catching & Arm		item	1		claude
-投手威圧感	Pitcher Intimidation	Pitcher Intim.	14	gold	10	투수위압감	claude
-爆速ストレート	Blazing Fastball	Blazing Fastball	20	original-pitch	9	폭속스트레이트	claude
-獅子憤刃	Lion's Fury Blade	Lion Blade	11	original-pitch	5	시시훈진	claude
-超真魔球改	Super True Magic Ball Kai	True Magic Kai	14	original-pitch	8	초진마구	claude
-邪眼球	Evil Eye Ball	Evil Eye	8	original-pitch	4	자간큐	claude
-野手威圧感	Fielder Intimidation	Fielder Intim.	14	gold	8	야수위압감	claude
+弾道	Trajectory	Traj	5	stat	56	탄도	milton
+ミート	Contact	Contact	8	stat	313	미트	milton
+パワー	Power	Power	8	stat	500	파워	milton
+走力	Speed	Speed	5	stat	199	주력	milton
+肩力	Arm Strength	Arm	5	stat	160	견력	milton
+守備力	Fielding	Fielding	8	stat	193	수비력	milton
+捕球	Catching	Catch	5	stat	211	포구	milton
+サブポジ捕手	Sub-Position C	Sub-Position C		position	2	서브포지포	milton
+サブポジ一塁	Sub-Position 1B	Sub-Position 1B	17	position	3	서브포지1루	milton
+サブポジ二塁	Sub-Position 2B	Sub-Position 2B	17	position	3	서브포지2루	milton
+サブポジ三塁	Sub-Position 3B	Sub-Position 3B	17	position	3	서브포지3루	milton
+サブポジ遊撃	Sub-Position SS	Sub-Position SS		position	3	서브포지유	milton
+サブポジ外野	Sub-Position OF	Sub-Position OF		position	3	서브포지외	milton
+球速	Velocity	Velo	5	stat	274	구속	milton
+チャンス	Clutch	Clutch	11	batter	372	찬스	milton
+対左投手	vs. Lefty Pitchers	vs LHP	11	batter	51	대좌투수	milton
+盗塁	Stealing	Steal	5	batter	492	도루	milton
+走塁	Baserunning	Run	5	batter	236	주루	milton
+送球	Throwing	Throw	5	batter	223	송구	milton
+ケガしにくさ	Durability	Durability	17	common	38	부상강인도	milton
+キャッチャー	Catcher Lead	Catcher Lead	17	batter	122	포수	milton
+アベレージヒッター	Average Hitter	Average Hitter	26	batter	20	어베리지히터	milton
+パワーヒッター	Power Hitter	Power Hitter	20	batter	30	파워히터	milton
+プルヒッター	Pull Hitter	Pull Hitter		batter	28	풀히터	milton
+広角打法	Spray Hitter	Spray Hit	11	batter	33	광각타법	milton
+内野安打○	Infield Hit +	Infield Hit +	14	batter	17	내야안타○	milton
+流し打ち	Opposite Field	Oppo Field	11	batter	62	밀어치기	milton
+固め打ち	Multi-Hit	Multi-Hit		batter	17	몰아치기	milton
+粘り打ち	Tough Out	Tough Out		batter	19	끈기타법	milton-edit
+悪球打ち	Bad-Ball Hitter	Bad-Ball	11	batter	17	악구타법	milton
+意外性	Surprise Power	Surprise	8	batter	22	의외성	milton
+バント○	Bunt +	Bunt +	11	batter	20	번트○	milton
+バント職人	Bunt Master	Bunt Master	14	batter	20	번트장인	milton
+初球○	First Pitch +	1st Pit+	8	batter	14	초구○	milton
+代打○	Pinch Hitter +	PH +	8	batter	15	대타○	milton
+チャンスメーカー	Table Setter	Table Setter	23	batter	22	찬스메이커	milton
+ヘッドスライディング	Headfirst Slide	Headfirst Slide	29	batter	23	헤드슬라이딩	milton
+ホーム突入	Home Plate Rush	Home Rush	14	batter	16	홈돌입	milton
+満塁男	Bases-Loaded Man	Bases Lo	8	batter	33	만루남	milton
+サヨナラ男	Walk-Off Man	Walk-Off Man		batter	32	끝내기사	milton
+逆境○	Adversity +	Adverse+	8	batter	18	역경○	milton
+ハイボールヒッター	High-Ball Hitter	High-Ball Hitter	26	batter	23	하이볼히터	milton
+ローボールヒッター	Low-Ball Hitter	Low-Ball Hitter	26	batter	23	로우볼히터	milton
+対エース○	vs. Ace +	vs. Ace +		batter	16	대에이스○	milton
+ムード○	Mood Maker	Mood Maker	11	batter	19	무드○	milton
+ムード×消す	Remove Bad Mood	Remove Bad Mood		item	1	분위기×지	milton
+威圧感	Intimidation	Intimid.	8	common	59	위압감	milton
+レーザービーム	Laser Beam	Laser Beam	20	batter	28	레이저빔	milton
+守備職人	Defensive Wizard	Def Wizard	11	batter	32	수비장인	milton
+高速チャージ	Quick Charge	Quick Charge	17	batter	16	고속차지	milton
+ホーム死守	Plate Blocker	Plate Blocker	14	batter	17	홈사수	milton
+プレッシャーラン	Pressure Run	Pressure Run	23	batter	17	프레셔런	milton
+いぶし銀	Unsung Hero	Unsung Hero	11	batter	23	숨은명수	milton
+三振消す	Remove Strikeouts	Remove Strikeouts		item	1	삼진삭	milton
+併殺消す	Remove Double Plays	Remove Double Plays		item	1	병살삭	milton
+エラー消す	Remove Errors	Remove Errors		item	1	에러지우	milton
+かく乱	Disruption	Disrupt	8	batter	21	교란	milton
+インコースヒッター	Inside Hitter	Inside Hitter	26	batter	25	인코스히터	milton
+アウトコースヒッター	Outside Hitter	Outside Hitter	29	batter	25	아웃코스히터	milton
+対変化球○	vs. Breaking Ball +	vs Breaking+	14	batter	17	대변화구○	milton
+ダメ押し	Insurance Run	Insurance	11	batter	20	쐐기타	milton
+国際大会○	International +	Intl +	14	common	7	국제대회○	milton
+ラインドライブ	Line Drive	Line Drive	20	batter	24	라인드라이브	milton
+カット打ち	Foul Off	Foul Off	14	batter	15	커트타법	milton
+決勝打	Go-Ahead Hit	Go-Ahead	8	batter	30	결승타	milton
+マルチ弾	Multi-Homer	Multi-Homer		batter	13	멀티포	milton
+リベンジ	Revenge	Revenge	11	batter	51	리벤지	milton
+窮地○	Two-Strike +	2-Strk+	8	batter	13	궁지○	milton
+対ストレート○	vs. Fastball +	vs. Fastball +	20	batter	15	직구대응○	milton
+勝負師	Gambler	Gambler	8	batter	18	승부사	milton
+左腕キラー	Lefty Killer	Lefty Killer	14	batter	13	좌완킬러	milton
+芸術的流し打ち	Artistic Opposite	Artistic Opposite		gold	13	예술적밀어치기	milton
+魔術師	Magician	Magician	8	gold	12	마술사	milton
+伝説のサヨナラ男	Legendary Walk-Off	Legendary Walk-Off		gold	12	전설의끝내기맨	milton
+安打製造機	Hit Machine	Hit Machine	14	gold	29	안타제조기	milton
+アーチスト	Artist	Artist	14	gold	28	아티스트	milton
+恐怖の満塁男	Fearsome Slammer	Fearsome Slammer		gold	12	공포의만루맨	milton
+代打の神様	God of Pinch Hitting	PH God	14	gold	13	대타의신	milton
+扇風機	Windmill	Windmill	8	batter	11	선풍기	milton
+一球入魂	One-Pitch Focus	1-Pit Focus	11	gold	11	일구입혼	milton
+重戦車	Heavy Tank	Hvy Tank	8	gold	12	중전차	milton
+高速ベースラン	High-Speed Runner	High-Speed Runner	20	gold	12	고속베이스런	milton
+気迫ヘッド	Fiery Headfirst	Fiery Dive	14	gold	12	기백헤드	milton
+電光石火	Lightning Fast	Lightning	11	gold	13	전광석화	milton
+ストライク送球	Strike Throw	Strike Throw		gold	14	스트라이크송구	milton
+鉄の壁	Iron Wall	Iron Wl	8	gold	10	철의벽	milton
+鉄人	Iron Man	IronM	5	gold	33	철인	milton
+切り込み隊長	Leadoff Captain	Leadoff Captain	17	gold	19	돌격대장	milton
+高速レーザー	Speed Laser	Speed Laser	17	gold	12	고속레이저	milton
+球界の頭脳	Baseball Brain	Baseball Brain		gold	12	야구두뇌	milton
+ささやき戦術	Whisper Tactics	Whisper Tactics	17	gold	18	속삭임전술	milton
+火事場の馬鹿力	Clutch Strength	Clutch Strength		gold	17	위기의괴력	milton
+大番狂わせ	Upset	Upset	14	gold	18	대이변	milton
+広角砲	Spray Cannon	Spray Gn	8	gold	23	광각포	milton
+バズーカ送球	Bazooka Throw	Bazooka Throw	17	gold	18	바주카송구	milton
+メッタ打ち	Hit Barrage	Hit Barrage	14	gold	16	무차별타	milton
+ロケットスタート	Rocket Start	Rocket Start	23	gold	17	로켓스타트	milton
+高球必打	High-Ball Slayer	High Slayer	11	gold	19	고구필타	milton
+低球必打	Low-Ball Slayer	Low Slayer	11	gold	19	저구필타	milton
+内角必打	Inside Slayer	In Slayer	11	gold	19	몸쪽필타	milton
+外角必打	Outside Slayer	Out Slayer	11	gold	19	바깥필타	milton
+精神的支柱	Pillar of Strength	Team Pillar	14	gold	17	정신적지주	milton
+エースキラー	Ace Killer	Ace Killer	17	gold	19	에이스킬러	milton
+引っ張り屋	Pull Master	Pull Master		gold	24	당겨치기왕	milton
+トリックスター	Trickster	Trickster	20	gold	22	트릭스터	milton
+逆襲	Counterattack	Rally	5	gold	22	역습	milton
+ヒートアップ	Heat Up	Heat Up	17	gold	18	히트업	milton
+渾身の決勝打	Mighty Go-Ahead	Mighty Go-Ahead		gold	11	혼신의결승타	milton
+コントロール	Control	Control	17	stat	284	컨트롤	milton
+スタミナ	Stamina	Stamina	11	stat	271	스태미나	milton
+ツーシームファスト	Two-Seam Fastball	Two-Seam Fastball	26	pitch	15	투심패스트볼	milton
+ムービングファスト	Moving Fastball	Moving Fastball	26	pitch	21	무빙패스트볼	milton
+超スローボール	Eephus	Eephus	20	pitch	16	초슬로볼	milton
+スライダー	Slider	Slider	14	pitch	176	슬라이더	milton
+Ｈスライダー	H-Slider	H-Slider	17	pitch	17	H슬라이더	milton
+カットボール	Cutter	Cutter	17	pitch	37	커터볼	milton
+（第２球種）スライダー	(2nd) Slider	(2nd) Slider	32	pitch	1	（제2구종）슬라이더	milton
+（第２球種）Ｈスライダー	(2nd) H-Slider	(2nd) H-Slider	35	pitch	1	（제2구종）Ｈ슬라이더	milton
+（第２球種）カットボール	(2nd) Cutter	(2nd) Cutter	35	pitch	1	（제2구종）커트볼	milton
+カーブ	Curve	Curve	8	pitch	197	커브	milton
+スローカーブ	Slow Curve	Slow Curve	17	pitch	26	슬로우커브	milton
+ドロップ	Drop	Drop	11	pitch	48	드롭	milton
+Ｄカーブ	D-Curve	D-Curve	11	pitch	2	D커브	milton
+スラーブ	Slurve	Slurve	11	pitch	32	슬러브	milton
+ナックルカーブ	Knuckle Curve	Knuckle Curve	20	pitch	20	너클커브	milton
+パワーカーブ	Power Curve	Power Curve	17	pitch	24	파워커브	milton
+（第２球種）カーブ	(2nd) Curve	(2nd) Curve	26	pitch	1	（제2구종）커브	milton
+（第２球種）スローカーブ	(2nd) Slow Curve	(2nd) Slow Curve	35	pitch	1	（제2구종）슬로우커브	milton
+（第２球種）ドロップ	(2nd) Drop	(2nd) Drop	29	pitch	1	（제2구종）드롭	milton
+（第２球種）Ｄカーブ	(2nd) D-Curve	(2nd) D-Curve	29	pitch	1	（제2구종）Ｄ커브	milton
+（第２球種）スラーブ	(2nd) Slurve	(2nd) Slurve	29	pitch	1	（제2구종）슬러브	milton
+（第２球種）ナックルカーブ	(2nd) Knuckle Curve	(2nd) Knuckle Curve	38	pitch	1	（제2구종）너클커브	milton
+（第２球種）パワーカーブ	(2nd) Power Curve	(2nd) Power Curve	35	pitch	1	（제2구종）파워커브	milton
+フォーク	Forkball	Forkball	11	pitch	120	포크	milton
+パーム	Palmball	Palmball	8	pitch	21	팜	milton
+チェンジアップ	Changeup	Changeup	20	pitch	27	체인지업	milton
+Ｖスライダー	V-Slider	V-Slider	17	pitch	17	V슬라이더	milton
+ナックル	Knuckleball	Knuckleball	11	pitch	45	너클	milton
+ＳＦＦ	SFF	SFF		pitch	16		milton
+（第２球種）フォーク	(2nd) Forkball	(2nd) Forkball	29	pitch	1	（제2구종）포크	milton
+（第２球種）パーム	(2nd) Palmball	(2nd) Palmball	26	pitch	1	（제2구종）팜	milton
+（第２球種）チェンジアップ	(2nd) Changeup	(2nd) Changeup	38	pitch	1	（제2구종）체인지업	milton
+（第２球種）Ｖスライダー	(2nd) V-Slider	(2nd) V-Slider	35	pitch	1	（제2구종）Ｖ슬라이더	milton
+（第２球種）ナックル	(2nd) Knuckleball	(2nd) Knuckleball	29	pitch	2	（제2구종）너클	milton
+（第２球種）ＳＦＦ	(2nd) SFF	(2nd) SFF	26	pitch	1	(제2구종)SFF	milton
+スクリュー	Screwball	Screwball	14	pitch	25	스크루	milton
+シンカー	Sinker	Sinker	11	pitch	110	싱커	milton
+Ｈシンカー	H-Sinker	H-Sinker	14	pitch	17	H싱커	milton
+サークルチェンジ	Circle Change	Circle Change	23	pitch	24	서클체인지	milton
+（第２球種）スクリュー	(2nd) Screwball	(2nd) Screwball	32	pitch	1	（제2구종）스크루	milton
+（第２球種）シンカー	(2nd) Sinker	(2nd) Sinker	29	pitch	1	（제2구종）싱커	milton
+（第２球種）Ｈシンカー	(2nd) H-Sinker	(2nd) H-Sinker	32	pitch	1	（제2구종）Ｈ싱커	milton
+（第２球種）サークルチェンジ	(2nd) Circle Change	(2nd) Circle Change	41	pitch	1	（제2구종）서클체인지	milton
+シュート	Shuuto	Shuuto	11	pitch	154	슈트	milton
+Ｈシュート	H-Shuuto	H-Shuuto	14	pitch	17	H슈트	milton
+シンキングツーシーム	Sinking Two-Seam	Sinking Two-Seam	29	pitch	18	싱킹 투심	milton
+（第２球種）シュート	(2nd) Shuuto	(2nd) Shuuto	29	pitch	1	（제2구종）슈트	milton
+（第２球種）Ｈシュート	(2nd) H-Shuuto	(2nd) H-Shuuto	32	pitch	1	（제2구종）Ｈ슈트	milton
+（第２球種）シンキングツーシーム	(2nd) Sinking Two-Seam	(2nd) Sinking Two-Seam	47	pitch	1	（제2구종）싱킹투심	milton
+ストレート	Fastball	Fastball	14	pitch	434	직구	milton
+新球種	New Pitch	New Pit	8	pitch	60	새구종	milton
+ライジング系	Rising Type	Rising Type	17	pitch	2	라이징계열	milton
+新球種（スロット１）	New Pitch (Slot 1)	New Pitch (Slot 1)	29	pitch	1	신구종（슬롯1）	milton
+新球種（スロット２）	New Pitch (Slot 2)	New Pitch (Slot 2)	29	pitch	1	신구종（슬롯2）	milton
+新球種（スロット３）	New Pitch (Slot 3)	New Pitch (Slot 3)	29	pitch	1	신구종（슬롯3）	milton
+新球種（スロット４）	New Pitch (Slot 4)	New Pitch (Slot 4)	29	pitch	1	신구종（슬롯4）	milton
+新球種（スロット５）	New Pitch (Slot 5)	New Pitch (Slot 5)	29	pitch	1	신구종（슬롯5）	milton
+新球種（スロット６）	New Pitch (Slot 6)	New Pitch (Slot 6)	29	pitch	1	신구종（슬롯6）	milton
+先発適性	Starter Aptitude	SP Apt	11	pitcher	16	선발적성	milton
+中継ぎ適性	Reliever Aptitude	Reliever Aptitude		pitcher	15	중간계투	milton
+抑え適性	Closer Aptitude	Closer Aptitude		pitcher	16	마무리	milton
+打たれ強さ	Resilience	Resilience		pitcher	40	피안타내성	milton
+対ピンチ	Pinch Pitching	Pinch Pitching		pitcher	37	위기대응	milton
+対左打者	vs. Lefty Batters	vs LHB	11	pitcher	46	대좌타자	milton
+ノビ	Hop	Hop	5	pitcher	94	볼끝	milton
+クイック	Quick Delivery	Quick	11	pitcher	65	퀵모션	milton
+回復	Recovery	Recov	5	pitcher	194	회복	milton
+キレ○	Sharpness +	Sharp +	8	pitcher	19	예리○	milton
+打球反応○	Reaction +	Reaction +	14	pitcher	15	타구반응○	milton
+牽制○	Pickoff +	Pickoff+	8	pitcher	15	견제○	milton
+緩急○	Change of Pace +	Pace +	8	pitcher	15	완급○	milton
+ポーカーフェイス	Poker Face	Poker Face	23	pitcher	21	포커페이스	milton
+闘志	Fighting Spirit	Fight	5	pitcher	56	투지	milton
+低め○	Low Pitches +	Low Pitches +		pitcher	19	저구○	milton
+重い球	Heavy Ball	Heavy Ball		pitcher	31	묵직구	milton
+軽い球消す	Remove Light Ball	Remove Light Ball		item	1	가벼운공	milton
+尻上がり	Late Bloomer	Late Bloomer		pitcher	21	후반상승	milton
+根性○	Guts +	Guts +	8	pitcher	15	근성○	milton
+リリース○	Release +	Release +	14	pitcher	14	릴리스○	milton
+球持ち○	Ball Hold +	Ball Hold +		pitcher	14	볼유지○	milton
+奪三振	Strikeout Artist	K Artist	8	pitcher	241	탈삼진	milton
+ジャイロボール	Gyroball	Gyroball	20	pitcher	21	자이로볼	milton
+逃げ球	Escape Ball	Escape	8	pitcher	20	도피구	milton
+一発消す	Remove Gopher Ball	Remove Gopher Ball		item	1	한방지	milton
+勝ち運	Win Luck	Win Luck	8	pitcher	17	승운	milton
+負け運消す	Remove Loss Luck	Remove Loss Luck		item	1	패배운제	milton
+対強打者○	vs. Slugger +	vs. Slugger +	14	pitcher	16	강타전○	milton
+クロスファイヤー	Crossfire	Crossfire	23	pitcher	25	크로스파이어	milton
+四球消す	Remove Walks	Remove Walks		item	1	볼넷삭	milton
+短気消す	Remove Short Temper	Remove Short Temper		item	1	급한성	milton
+寸前×消す	Remove Choke	Remove Choke		item	1	직전×지우	milton
+スロースターター消す	Remove Slow Starter	Remove Slow Starter	29	item	1	슬로스타터제거	milton
+力配分	Pacing	Pacing	8	pitcher	11	힘배분	milton
+抜け球消す	Remove Hanging Ball	Remove Hanging Ball		item	1	빠진공지	milton
+乱調消す	Remove Wildness	Remove Wildness		item	1	난조제	milton
+緊急登板○	Emergency Relief +	Emergency +	14	pitcher	16	긴급등판○	milton
+球速安定	Steady Velocity	Steady Velo	11	pitcher	18	구속안정	milton
+内角攻め	Pound Inside	Pound Inside		pitcher	29	몸쪽공략	milton
+回またぎ○	Multi-Inning +	Multi-Inning +		pitcher	18	연투○	milton
+対ランナー×消す	Remove vs. Runner -	Remove vs. Runner -	22	item	1	주자대응×삭제	milton
+真っスラ	Natural Cutter	Nat Cutter	11	pitcher	19	직슬라	milton
+ナチュラルシュート	Natural Shuuto	Natural Shuuto	26	pitcher	18	내추럴슈트	milton
+フライボールピッチャー	Fly-Ball Pitcher	Fly-Ball Pitcher	32	pitcher	17	플라이볼피처	milton
+立ち上がり○	Strong Start	Strong Start	17	pitcher	16	초반안정○	milton
+荒れ球	Erratic Ball	Erratic Ball		pitcher	14	난폭구	milton
+投打躍動	Two-Way Dynamo	Two-Way	11	gold	29	투타약동	milton
+全開	Full Throttle	Full!	5	pitcher	22	만개	milton
+要所○	Clutch Pitching	Clutch+	8	pitcher	12	요소○	milton
+ゴロピッチャー	Ground-Ball Pitcher	Ground-Ball Pitcher	20	pitcher	16	땅볼피처	milton
+対ランナー○	vs. Runner +	vs. Runner +	17	pitcher	13	주자대응○	milton
+怪童	Prodigy	Prdgy	5	gold	20	괴동	milton
+驚異の切れ味	Amazing Sharpness	Amazing Sharpness	17	gold	13	경이적예리함	milton
+不屈の魂	Indomitable Soul	Indomitable Soul		gold	16	불굴의혼	milton
+ガラスのハート	Glass Heart	Glass Heart	20	pitcher	11	유리멘탈	milton
+左キラー	Lefty Killer	Lefty Killer		gold	26	좌완킬러	milton
+強心臓	Lion Heart	Lion Hrt	8	gold	18	강심장	milton
+ノミの心臓	Flea Heart	Flea Heart		pitcher	12	벼룩심장	milton
+走者釘付	Runner Pin	Runner Pin	11	gold	15	주자속박	milton
+怪物球威	Monster Stuff	Monster	11	gold	17	괴물구위	milton
+ドクターＫ	Doctor K	Doctor K	14	gold	15	닥터K	milton
+変幻自在	Shapeshifter	Shapeshift	11	gold	17	변환자재	milton
+本塁打厳禁	No Homers	No Homers	14	gold	19	홈런엄금	milton
+精密機械	Precision Machine	Precision	11	gold	20	정밀기계	milton
+鉄腕	Iron Arm	IronA	5	gold	26	철완	milton
+ガソリンタンク	Gas Tank	Gas Tank	20	gold	16	가솔린탱크	milton
+ハイスピンジャイロ	High-Spin Gyro	High-Spin Gyro	26	gold	16	하이스핀자이로	milton
+勝利の星	Winning Star	Winning Star		gold	14	승리의별	milton
+ド根性	True Grit	Tru Grit	8	gold	18	왕근성	milton
+終盤力	Late Power	LatePwr	8	gold	14	종반력	milton
+内角無双	Inside Dominance	Inside King	11	gold	18	몸쪽무쌍	milton
+主砲キラー	Slugger Killer	Slugger Killer	14	gold	19	주포킬러	milton
+ギアチェンジ	Gear Change	Gear Change	17	gold	19	기어체인지	milton
+トップギア	Top Gear	Top Gear	14	gold	16	톱기어	milton
+闘魂	Fighting Soul	Soul	5	gold	19	투혼	milton
+ディレイドアーム	Delayed Arm	Delayed Arm	23	gold	14	딜레이드암	milton
+クロスキャノン	Cross Cannon	Cross Cannon	20	gold	14	크로스캐논	milton
+暴れ球	Wild Ball	Wild Bl	8	pitcher	14	난동구	milton
+超投打躍動	Super Two-Way Dynamo	Super 2-Way	14	gold	14	초투타약동	milton
+完全燃焼	Burn It All	Burn It All	11	gold	16	완전연소	milton
+人気者	Fan Favorite	Fan Fav	8	common	25	인기남	milton
+強振多用	Swings Hard	Swings Hard	11	tendency	15	강타위주	milton
+ミート多用	Contact Swings	Contact Swings	14	tendency	15	미트위주	milton
+積極打法	Aggressive Hitting	Aggr Hit	11	tendency	18	적극타법	milton
+慎重打法	Patient Hitting	Patient Hit	11	tendency	15	신중타법	milton
+積極盗塁	Aggressive Stealing	Aggr Steal	11	tendency	14	적극도루	milton
+慎重盗塁	Careful Stealing	Safe Steal	11	tendency	14	신중도루	milton
+積極走塁	Aggressive Running	Aggr Run	11	tendency	13	적극주루	milton
+積極守備	Aggressive Defense	Aggr Def	11	tendency	13	적극수비	milton
+チームプレイ○	Team Player +	Team Player +	20	tendency	10	팀플레이○	milton
+チームプレイ×	Team Player -	Team Player -	19	tendency	11	팀플레이×	milton
+選球眼	Batting Eye	Eye	8	tendency	63	선구안	milton
+野手調子安定	Steady Form (Fielder)	Steady (F)	17	tendency	5	야수조자안정	milton
+野手調子極端	Streaky (Fielder)	Streaky (Fielder)	17	tendency	4	야수컨디션	milton
+速球中心	Fastball Focus	FB Focus	11	tendency	16	속구중심	milton
+変化球中心	Breaking Ball Focus	BB Focus	14	tendency	23	변화구중심	milton
+テンポ○	Good Tempo	Good Tempo	11	tendency	13	템포○	milton
+投球位置左	Mound Position Left	Mound Left	14	tendency	15	투구위치좌	milton
+投球位置右	Mound Position Right	Mound Right	14	tendency	15	투구위치우	milton
+投手調子安定	Steady Form (Pitcher)	Steady (P)	17	tendency	5	투수조절안정	milton
+投手調子極端	Streaky (Pitcher)	Streaky (Pitcher)	17	tendency	4	투수컨디션	milton
+フル出場	Plays Every Inning	Every Inn.	11	tendency	8	풀출장	milton
+調子極端	Streaky	Streaky	11	tendency	15	컨디션	milton
+調子安定	Steady Form	Steady Form	11	tendency	20	조자안정	milton
+軽い球	Light Ball	Light Ball		negative	12	경쾌구	milton
+一発	Gopher Ball	Gophr	5	negative	93	한방	milton
+寸前	Choke	Choke	5	negative	16	직전	milton
+四球	Walks	Walks	5	negative	104	사구	milton
+スロースターター	Slow Starter	Slow Starter	23	negative	13	슬로스타터	milton
+負け運	Loss Luck	Loss Luck		negative	12	패운	milton
+短気	Short Temper	Tempr	5	negative	15	다혈	milton
+抜け球	Hanging Ball	Hanging Ball		negative	8	빠짐구	milton
+乱調	Wildness	Wild	5	negative	12	난조	milton
+三振	Strikeouts	K's	5	negative	472	삼진	milton
+代打要員	Pinch Hitter	PH Role	11	role	8	대타요원	milton
+代走要員	Pinch Runner	PR Role	11	role	1	대주요원	milton
+守備要員	Defensive Sub	Def Sub	11	role	1	수비요원	milton
+途中交代	Mid-Game Sub	Mid Sub	11	role	1	도중교체	milton
+ムード×	Bad Mood	Bad Mood	10	negative	11	무드×	milton
+エラー	Errors	Errors	8	negative	85	에러	milton
+巨人キラー	Giants Killer	Giants Killer		team	7	요미우리	milton
+中日キラー	Dragons Killer	Dragons Killer		team	6	주니치킬	milton
+広島キラー	Carp Killer	Carp Killer		team	6	히로시마	milton
+ヤクルトキラー	Swallows Killer	Swallows Killer	20	team	5	야쿠르트킬러	milton
+ＤｅＮＡキラー	BayStars Killer	BayStars Killer	20	team	5	DeNA킬러	milton
+阪神キラー	Tigers Killer	Tigers Killer	14	team	6	한신킬러	milton
+楽天キラー	Eagles Killer	Eagles Killer		team	6	라쿠텐킬	milton
+ファイターズキラー	Fighters Killer	Fighters Killer	26	team	5	파이터스킬러	milton
+西武キラー	Lions Killer	Lions Killer		team	5	세이부킬	milton
+オリックスキラー	Buffaloes Killer	Buffaloes Killer	23	team	6	오릭스킬러	milton
+ロッテキラー	Marines Killer	Marines Killer	17	team	6	롯데킬러	milton
+ホークスキラー	Hawks Killer	Hawks Killer	20	team	6	호크스킬러	milton
+併殺	Double Plays	DP	5	negative	51	병살	milton
+春男	Spring Man	Sprng	5	common	7	춘맨	milton
+夏男	Summer Man	Summr	5	common	8	하맨	milton
+秋男	Autumn Man	Autmn	5	common	6	추맨	milton
+お祭り男	Festival Man	Festival Man		common	8	축제맨	milton
+おまかせ	Auto	Auto	14	usage	152	맡김	milton
+完投	Complete Game	CG	5	usage	69	완투	milton
+調子次第	Depends on Form	By Form	11	usage	3	컨디션	milton
+スタミナ限界	Until Tired	Until Tired		usage	2	스태미나한	milton
+スタミナ温存	Save Stamina	Save Stamina		usage	2	스태미나아	milton
+勝利投手	Winning Pitcher	Win Pitcher	11	usage	20	승리투수	milton
+守護神	Guardian	Guardian	8	usage	36	수호신	milton
+セーブ狙い	Save Hunter	Save Hunter		usage	3	세이브노	milton
+中継ぎエース	Ace Reliever	Ace Reliever		usage	9	중간계투에	milton
+リード時	When Leading	When Ahead	11	usage	4	리드시	milton
+接戦時	Close Games	Close	8	usage	4	접전시	milton
+ビハインドでも	Even When Behind	Even When Behind		usage	4	뒤진상황에서	milton
+敗戦処理	Mop-Up	Mop-Up	11	usage	3	패전처리	milton
+左のワンポイント	Lefty Specialist	Lefty Specialist	23	usage	1	좌완원포인트	milton
+絶倫	Tireless	Tirls	5	super	2	절륜	milton
+奪力	Strikeout Force	K-Frc	5	super	1	탈력	milton
+気迫	Fervor	Fervr	5	super	41	기백	milton
+闘気	Battle Aura	Aura	5	super	1	투기	milton
+剛球	Power Ball	PwrBl	5	super	12	강속	milton
+豪力	Mighty	Might	5	super	1	호력	milton
+呪縛	Curse	Curse	5	super	2	주박	milton
+神速	Godspeed	Godsp	5	super	1	신속	milton
+緊迫	Tension	Tense	5	super	6	긴박	milton
+援護	Run Support	Suppt	5	super	15	지원	milton
+寡黙	Silent	Quiet	5	super	6	과묵	milton
+弱気	Timid	Timid	5	super	13	소심	milton
+先発投手	Starting Pitcher	Starter	11	role	39	선발투수	milton
+先発中継ぎ	Swingman	Swingman		role	2	선발겸중	milton
+中継ぎ投手	Relief Pitcher	Relief Pitcher		role	13	중간계투	milton
+抑え投手	Closer	Closer		role	8	마무리	milton
+短く持つ	Choke Up	Choke Up		batter	2	짧게잡	milton
+国際大会×	International -	Intl -	13	common	9	국제대회×	milton
+オープナー	Opener	Opener	14	role	1	오프너	milton
+ショートスターター	Short Starter	Short Starter	26	role	2	쇼트스타터	milton
+休養	Rest	Rest	5	usage	16	휴양	milton
+対ランナー〇	vs. Runner +	vs. Runner +	17	pitcher	4	대주자○	milton
+対ランナー	vs. Runner	vs. Runner	14	pitcher	28	대주자	milton
+対ストレート〇	vs. Fastball +	vs. Fastball +	20	batter	5	대직구○	milton
+ストレートキラー	Fastball Killer	Fastball Killer	23	gold	4	직구킬러	milton
+おかわり	Seconds	Seconds	11	gold	10	리필	milton
+交流戦○	Interleague +	Interlg +	11	common	4	교류전○	milton
+交流戦×	Interleague -	Interlg -	10	common	1	교류전×	milton
+サンデー○	Sunday +	Sunday +	14	common	4	선데이○	milton
+サンデー×	Sunday -	Sunday -	13	common	1	선데이×	milton
+外国人○	vs. Imports +	vs Imprt +	11	common	2	외국인○	milton
+外国人×	vs. Imports -	vs Imprt-	10	common	1	외국인×	milton
+シリーズ男	Series Man	Series Man	14	common	2	시리즈맨	milton
+逆シリーズ男	Anti-Series Man	Anti-Series Man		common	1	역시리즈사	milton
+ホーム○	Home +	Home +	11	common	5	홈○	milton
+ホーム×	Home -	Home -	10	common	1	홈×	milton
+ビジター○	Road +	Road +	14	common	5	원정○	milton
+ビジター×	Road -	Road -	13	common	1	원정×	milton
+デイゲーム○	Day Game +	Day Game +	17	common	5	데이게임○	milton
+デイゲーム×	Day Game -	Day Game -	16	common	1	데이게임×	milton
+ナイトゲーム○	Night Game +	Night Game +	20	common	5	나이트게임○	milton
+ナイトゲーム×	Night Game -	Night Game -	19	common	1	나이트게임×	milton
+ドーム○	Dome +	Dome +	11	common	4	돔○	milton
+ドーム×	Dome -	Dome -	10	common	1	돔×	milton
+古巣に強い	Old Team +	Old Team +		common	1	전소속팀	milton
+古巣に弱い	Old Team -	Old Team -		common	1	전소속팀	milton
+ミスター２ラン	Mr. 2-Run	Mr. 2-Run	20	gold	3	미스터2런	milton
+ミスター３ラン	Mr. 3-Run	Mr. 3-Run	20	gold	4	미스터3런	milton
+Ｂｉｇ　Ｆｌｙ	Big Fly	Big Fly		gold	0		milton
+ＳＨＯ－ＴＩＭＥ	SHO-TIME	SHO-TIME		gold	0		milton
+対ピンチアップ	Pinch Pitching Up	Pinch Pitching Up	20	item	1	위기대응업	milton
+対左打者アップ	vs. Lefty Batters Up	vs. Lefty Batters Up	20	item	1	좌타자대응업	milton
+打たれ強さアップ	Resilience Up	Resilience Up	23	item	1	맷집업	milton
+ケガしにくさアップ	Durability Up	Durability Up	26	item	1	부상강인도UP	milton
+ノビアップ	Hop Up	Hop Up	14	item	1	구위업	milton
+クイックアップ	Quick Delivery Up	Quick Delivery Up	20	item	1	퀵모션업	milton
+回復アップ	Recovery Up	Recovery Up	14	item	1	회복업	milton
+軽い球削除	Remove Light Ball	Remove Light Ball		item	2	가벼운공	milton
+一発削除	Remove Gopher Ball	Rm Gopher	11	item	2	일발삭제	milton
+寸前削除	Remove Choke	Rm Choke	11	item	2	직전삭제	milton
+四球削除	Remove Walks	Rm Walks	11	item	2	사구삭제	milton
+スロースターター削除	Remove Slow Starter	Remove Slow Starter	29	item	2	슬로스타터삭제	milton
+負け運削除	Remove Loss Luck	Remove Loss Luck		item	2	패배운삭	milton
+短気削除	Remove Short Temper	Rm Temper	11	item	2	단기삭제	milton
+抜け球削除	Remove Hanging Ball	Remove Hanging Ball		item	2	빠진공삭	milton
+力配分削除	Remove Pacing	Remove Pacing	14	item	2	힘배분삭제	milton
+乱調削除	Remove Wildness	Rm Wild	11	item	2	난조삭제	milton
+チャンスアップ	Clutch Up	Clutch Up	20	item	1	찬스업	milton
+対左投手アップ	vs. Lefty Pitchers Up	vs LHP Up	20	item	1	좌투수대응업	milton
+キャッチャーアップ	Catcher Lead Up	Catcher Lead Up	26	item	1	포수업	milton
+盗塁アップ	Stealing Up	Stealing Up	14	item	1	도루업	milton
+走塁アップ	Baserunning Up	Baserunning Up	14	item	1	주루UP	milton
+送球アップ	Throwing Up	Throwing Up	14	item	1	송구업	milton
+三振削除	Remove Strikeouts	Rm K's	11	item	2	삼진삭제	milton
+ムード×削除	Remove Bad Mood	Remove Bad Mood		item	2	분위기×삭	milton
+エラー削除	Remove Errors	Remove Errors	14	item	2	에러삭제	milton
+チームプレイ×削除	Remove Team Player -	Remove Team Player -	25	item	1	팀플레이×삭제	milton
+併殺削除	Remove Double Plays	Rm DP	11	item	2	병살삭제	milton
+速球・変化球中心削除	Remove Pitch Focus	Remove Pitch Focus		item	1	직구・변화구중심삭	milton
+投手立ち位置削除	Remove Mound Position	Remove Mound Position	23	item	1	투수위치삭제	milton
+対ランナー削除	Remove vs. Runner	Remove vs. Runner	20	item	2	주자대응삭제	milton
+先発適性×	Starter Aptitude -	SP Apt -	13	pitcher	1	선발적성×	milton
+先発適性○	Starter Aptitude +	SP Apt +	14	pitcher	1	선발적성○	milton
+先発適性◎	Starter Aptitude ++	SP Apt ++	14	pitcher	1	선발적성◎	milton
+先発適性アップ	Starter Aptitude Up	Starter Aptitude Up	20	item	2	선발적성업	milton
+中継ぎ適性×	Reliever Aptitude -	Reliever Aptitude -		pitcher	1	중간계투적	milton
+中継ぎ適性○	Reliever Aptitude +	Reliever Aptitude +		pitcher	1	중계적성○	milton
+中継ぎ適性◎	Reliever Aptitude ++	Reliever Aptitude ++		pitcher	1	중계적성◎	milton
+中継ぎ適性アップ	Reliever Aptitude Up	Reliever Aptitude Up	23	item	2	중간계투적성업	milton
+抑え適性×	Closer Aptitude -	Closer Aptitude -		pitcher	1	마무리적	milton
+抑え適性○	Closer Aptitude +	Closer Aptitude +		pitcher	1	마감적성○	milton
+抑え適性◎	Closer Aptitude ++	Closer Aptitude ++		pitcher	1	마감적성◎	milton
+抑え適性アップ	Closer Aptitude Up	Closer Aptitude Up	20	item	2	마무리적성업	milton
+コーチ先発適性アップ	Coach: Starter Up	Coach: Starter Up	29	item	1	코치선발적성향상	milton
+コーチ中継ぎ適性アップ	Coach: Reliever Up	Coach: Reliever Up	32	item	1	코치중간계투적성향상	milton
+コーチ抑え適性アップ	Coach: Closer Up	Coach: Closer Up	29	item	1	코치마무리적성향상	milton
+弾道アップ	Trajectory Up	Trajectory Up	14	item	5	탄도업	milton
+コーチ弾道アップ	Coach: Trajectory Up	Coach: Trajectory Up	23	item	1	코치탄도향상	milton
+鉄仮面	Iron Mask	IronMask	8	legend	2	철가면	milton
+青い稲妻	Blue Lightning	Blue Lightning		legend	2	파란번	milton
+バックスクリーン男	Backscreen Man	Backscreen Man	26	legend	1	백스크린남자	milton
+牛若丸	Ushiwakamaru	Ushiwaka	8	legend	2	우시	milton
+ささやきやぶり	Whisper Breaker	Whisper Breaker	20	legend	1	속삭임파괴	milton
+ブンブン丸	Bunbunmaru	Bunbunmaru	14	legend	1	붕붕마루	milton
+スーパーカートリオ	Supercar Trio	Supercar Trio	26	legend	4	슈퍼카트리오	milton
+絶好調男	Mr. Hot Streak	Hot Streak	11	legend	3	절호조남	milton
+４月男	April Man	April	8	common	1	４월촉	milton
+５月男	May Man	May Man	8	common	1	5월남	milton
+６月男	June Man	June Man	8	common	1	6월남	milton
+７月男	July Man	July Man	8	common	1	7월의	milton
+８月男	August Man	August	8	common	1	8월의	milton
+９月男	September Man	Sept.	8	common	1	9월남	milton
+雨男	Rain Man	Rain	5	common	1	우천	milton
+伝説の夏男	Legendary Summer Man	Legendary Summer Man		legend	1	전설의여	milton
+伝説のお祭り男	Legendary Festival Man	Legendary Festival Man		legend	1	전설의분위기	milton
+シリーズ最強男	Series' Strongest Man	Series' Strongest Man		legend	1	시리즈최강의	milton
+屋外球場○	Outdoor Park +	Outdoor Park +	14	common	1	실외구장○	milton
+屋外球場×	Outdoor Park -	Outdoor -	13	common	1	실외구장×	milton
+ストレート○	Fastball +	Fastball +	17	common	16	직구○	milton
+ストレート×	Fastball -	Fastball -	16	common	1	직구×	milton
+変化球○	Breaking Ball +	Breaking +	11	common	19	변화구○	milton
+変化球×	Breaking Ball -	Breaking -	10	common	1	변화구×	milton
+先頭打者○	Leadoff Batter +	Leadoff +	14	common	1	선두타자○	milton
+先頭打者×	Leadoff Batter -	Leadoff -	13	common	1	선두타자×	milton
+初対決○	First Meeting +	1st Meet +	11	common	1	첫대결○	milton
+初対決×	First Meeting -	1st Meet-	10	common	1	첫대결×	milton
+アベック砲	Twin Cannons	Twin Cannons	14	legend	2	커플포	milton
+最強アベック砲	Ultimate Twin Cannons	Best Twin Cannons	20	legend	1	최강커플포	milton
+打撲	Bruise	Bump	5	injury	4	멍	milton
+突き指	Jammed Finger	Jammed Finger		injury	1	지삠	milton
+筋肉痛	Muscle Soreness	Soreness	8	injury	9	근육통	milton
+肉離れ	Muscle Strain	Muscle Strain		injury	1	근파열	milton
+ねんざ	Sprain	Sprain	8	injury	3	염좌	milton
+肘痛	Elbow Pain	Elbow	5	injury	1	주통	milton
+肩痛	Shoulder Pain	Shldr	5	injury	1	견통	milton
+脇腹痛	Side Strain	Side	8	injury	1	협복통	milton
+腰痛	Back Pain	Back	5	injury	2	요통	milton
+リュウマチ	Rheumatism	Rheumatism	14	injury	1	류머티즘	milton
+ぎっくり腰	Back Spasm	Back Spasm	14	injury	1	허리삐끗	milton
+頬骨骨折	Cheekbone Fracture	Cheek Frac.	11	injury	1	협골골절	milton
+鎖骨骨折	Collarbone Fracture	Clvcl Frac.	11	injury	1	쇄골골절	milton
+ヒザ靭帯断裂	Torn Knee Ligament	Torn Knee Ligament		injury	1	무릎인대파	milton
+アキレス腱痛	Achilles Pain	Achilles Pain		injury	1	아킬레스건통	milton
+アキレス腱断裂	Torn Achilles	Torn Achilles		injury	2	아킬레스건파열	milton
+寸前消す	Remove Choke	Remove Choke		item	1	직전지	milton
+代打起用○	Pinch-Hit Use +	PH Use +	14	manager	1	대타기용○	milton
+代打起用◎	Pinch-Hit Use ++	PH Use ++	14	manager	1	대타기용◎	milton
+投手起用○	Pitcher Use +	Pitcher Use +	14	manager	1	투수기용○	milton
+バント指示○	Bunt Calls +	Bunt Calls +	17	manager	1	번트지시○	milton
+バント指示◎	Bunt Calls ++	Bunt Calls ++	17	manager	1	번트지시◎	milton
+盗塁指示○	Steal Calls +	Steal Calls +	14	manager	1	도루지시○	milton
+盗塁指示◎	Steal Calls ++	Steal Calls ++	14	manager	1	도루지시◎	milton
+バント警戒	Bunt Alert	Bunt Alert	14	manager	4	번트경계	milton
+盗塁警戒	Steal Alert	Steal Alert	11	manager	2	도루경계	milton
+流線型打線	Streamlined Lineup	Stream Lineup	14	manager	2	유선형타선	milton
+必勝リレー	Winning Relay	Winning Relay		manager	6	필승릴레	milton
+情熱	Passion	Passn	5	manager	29	정열	milton
+気合	Spirit	Spirt	5	manager	245	기합	milton
+ID野球	ID Baseball	ID Ball	7	manager	4	ID야구	milton
+スモールベースボール	Small Ball	Small Ball	29	manager	2	스몰베이스볼	milton
+ビッグベースボール	Big Ball	Big Ball	26	manager	2	빅베이스볼	milton
+奪三振ショー	Strikeout Show	Strikeout Show	17	manager	4	탈삼진쇼	milton
+激励	Encourage	Cheer	5	manager	18	격려	milton
+抜擢	Promote	Promo	5	manager	4	발탁	milton
+ベテラン起用	Use Veterans	Use Veterans	17	manager	2	베테랑기용	milton
+ミラクル	Miracle	Miracle	11	manager	32	미라클	milton
+積極采配	Aggressive Managing	Aggr Manage	11	manager	1	적극붉핼	milton
+慎重采配	Careful Managing	Safe Manage	11	manager	1	신중붉핼	milton
+一発多用	Swing for the Fences	Swing Big	11	manager	1	한방다용	milton
+サイン多用	Lots of Signs	Lots of Signs	14	manager	1	사인다용	milton
+あばたボール	Abata Ball	Abata Ball		original-pitch	3		milton
+エクスカリバー	Excalibur	Excalibur	20	original-pitch	6	엑스칼리버	milton
+エモボール	Emo Ball	Emo Ball	14	original-pitch	6	에모볼	milton
+カイザーライジング	Kaiser Rising	Kaiser Rising	26	original-pitch	7	카이저 라이징	milton
+カミソリシュート	Razor Shuuto	Razor Shuuto	23	original-pitch	7	카미소리슈트	milton
+クレッセントムーン	Crescent Moon	Crescent Moon	26	original-pitch	8	크레센트 문	milton
+コントロール＆スタミナ	Control & Stamina	Control & Stamina		item	2		milton
+コントロール＆スタミナ＆球速	Control & Stamina & Velocity	Control & Stamina & Velocity		item	1		milton
+シンカー（スクリュー）	Sinker (Screwball)	Sinker (Screwball)		pitch	2		milton
+スイーパー	Sweeper	Sweeper	14	pitch	5	스위퍼	milton
+スタードライブ	Star Drive	Star Drive	20	original-pitch	4	스타 드라이브	milton
+ドクターK	Doctor K	Doctor K		gold	10		milton
+ドロップカーブ	Drop Curve	Drop Curve	20	pitch	20	드롭커브	milton
+フォトンブレイザー	Photon Blazer	Photon Blazer	26	original-pitch	4	포톤블레이저	milton
+ブレッドシュート	Bread Shuuto	Bread Shuuto	23	original-pitch	4	브레드슈트	milton
+マリンボール	Marine Ball	Marine Ball	17	original-pitch	27	마린볼	milton
+ミラージュナックル	Mirage Knuckle	Mirage Knuckle	26	original-pitch	5	미라지너클	milton
+ミート＆パワー	Contact & Power	Contact & Power		item	2		milton
+ミート＆パワー＆弾道	Contact & Power & Trajectory	Contact & Power & Trajectory		item	1		milton
+ヨシボール	Yoshi Ball	Yoshi Ball	14	original-pitch	7	요시볼	milton
+ヨネボール	Yone Ball	Yone Ball	14	original-pitch	6	요네볼	milton
+ランブルフォール	Rumble Fall	Rumble Fall	23	original-pitch	6	럼블폴	milton
+変化球	Breaking Ball	Breaking	8	pitch	715	변화구	milton
+天使降臨	Angel's Descent	Angel Dscnt	11	original-pitch	6	천사강림	milton
+威圧感（野手）	Intimidation (Fielder)	Intimid. (F)	20	common	3	위압감(야수)	milton
+守備力＆捕球	Fielding & Catching	Fielding & Catching		item	2		milton
+守備力＆捕球＆肩力	Fielding & Catching & Arm	Fielding & Catching & Arm		item	1		milton
+投手威圧感	Pitcher Intimidation	Pitcher Intim.	14	gold	10	투수위압감	milton
+爆速ストレート	Blazing Fastball	Blazing Fastball	20	original-pitch	9	폭속스트레이트	milton
+獅子憤刃	Lion's Fury Blade	Lion Blade	11	original-pitch	5	시시훈진	milton
+超真魔球改	Super True Magic Ball Kai	True Magic Kai	14	original-pitch	8	초진마구	milton
+邪眼球	Evil Eye Ball	Evil Eye	8	original-pitch	4	자간큐	milton
+野手威圧感	Fielder Intimidation	Fielder Intim.	14	gold	8	야수위압감	milton

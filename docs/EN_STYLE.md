@@ -1,6 +1,7 @@
 # Guía de estilo — inglés
 
-> F3 · 2026-10-17 · Decisiones de Milton marcadas con ✅; el resto son propuestas por confirmar.
+> F3 · 2026-10-17 · Glosario revisado por Milton (668 entradas). Decisiones suyas marcadas con ✅; la
+> sección de voz de personajes sigue como propuesta y se ajusta con las primeras traducciones de F4.
 > Glosarios: `glossary/abilities.tsv`, `glossary/terms.tsv`, `glossary/names.tsv`.
 
 ## Principios
@@ -18,6 +19,7 @@
 | Tema | Regla |
 |---|---|
 | Honoríficos ✅ | Se conservan con guion: `Yabe-kun`, `Hayakawa-san`, `Ikari-senpai`, `Mizuki-chan`. `監督` en tratamiento directo → `Coach` (propuesta) |
+| Protagonista ✅ | El nombre por defecto `パワプロ` del personaje del jugador (Success/My Life) → **Pijudo** (`Pijudo-kun`). Como marca o título (`パワプロ2024`, `パワプロショップ`) sigue siendo **Pawapuro**: decidir por contexto |
 | Nombres ✅ | Originales romanizados (Hepburn). Modos: Success, My Life, Pennant, Eikan Nine, Pawafes. Marca: **Pawapuro**, nunca "Power Pros" |
 | Orden de nombres | Ficticios: apellido + nombre, como en japonés (`Ikari Mamoru`). Jugadores reales: como aparezcan en el juego (normalmente solo el apellido) |
 | Vocales largas | Sin macrón ni duplicar: `Tojo`, `Ryo`, `Kyoko`. Excepción establecida: `Shuuto` (lanzamiento) |
