@@ -26,3 +26,6 @@ __pycache__/
 data/en/units.jsonl
 data/en/unique.jsonl
 data/en/review/
+
+# Assets de release generados por tools/en/make_release.sh
+dist/
